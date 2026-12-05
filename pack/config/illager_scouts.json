@@ -1,0 +1,10 @@
+{
+  "leadDays": 2,
+  "villageSearchRadius": 160,
+  "fleeDistance": 12,
+  "golemFleeDistance": 20,
+  "extraPatrolMembersMin": 1,
+  "extraPatrolMembersMax": 3,
+  "evokerChanceHard": 0.25,
+  "vindicators": 2
+}

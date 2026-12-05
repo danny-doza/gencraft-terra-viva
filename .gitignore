@@ -1,0 +1,14 @@
+.local.json
+.env*
+.work/
+dist/
+pack/build/
+pack/.pakku/
+pack/mods/
+pack/resourcepacks/
+pack/shaderpacks/
+pack/neoforge-installer.jar
+**/.DS_Store
+**/__pycache__/
+**/credentials*
+*.log

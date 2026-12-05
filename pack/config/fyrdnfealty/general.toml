@@ -1,0 +1,64 @@
+# Currency and logging.
+[General]
+	# Wallet used for taxes, war payments and wagers. AUTO uses SDM Shop if installed, then EconomyPlus,
+	# then the item currency. The other values use only that wallet and fall back to the item currency
+	# when it is missing.
+	# Default: AUTO
+	#Allowed Values: AUTO, ECONOMY_PLUS, SDM_SHOP, ITEM
+	EconomyProvider = "AUTO"
+	# SDM Shop currency that claimed taxes are paid in. It must exist on your server.
+	# Default: sdmcoin
+	SDMCurrencyName = "sdmcoin"
+	# Item used as money when no economy mod is used.
+	# Default: minecraft:emerald
+	CurrencyItemName = "minecraft:emerald"
+	# How much goes in the log: 0 errors and warnings, 1 short summaries, 2 everything.
+	# Default: 0
+	# Range: 0 ~ 2
+	LogLevel = 0
+
+# Protection for colonists and colony animals.
+["Colony Protection"]
+	# Players can only hurt colonists of their own colony, or of a colony they are at war with or raiding.
+	# Monsters are not affected.
+	# Default: true
+	EnableColonistKillProtection = true
+	# Players can only hurt animals inside a colony's claim if the colony lets them attack. Covers melee,
+	# arrows, tridents and spells. Owners can still use their tamed pets.
+	# Default: true
+	EnableColonyAnimalProtection = true
+	# Stops colonies from making trespassers float. Players in a war or raid are never lifted either way.
+	# Default: true
+	SuppressColonyLevitation = true
+
+# How many members of a colony must be online before it can be attacked.
+["Member Presence"]
+	# A colony can only be warred on or raided while enough of its members are online. When off, a war
+	# needs the owner online and raids follow AllowOfflineRaids in raids.toml.
+	# Default: true
+	RequireMembersOnline = true
+	# Members that must be online. The owner and officers count.
+	# Default: 1
+	# Range: 1 ~ 50
+	MinMembersOnline = 1
+	# Members of the owner's faction count too.
+	# Default: true
+	CountFactionMembers = true
+
+# A player's or faction's main colony.
+[Capitals]
+	# Hours a player without a faction waits between capital changes. Faction leaders wait 48 hours.
+	# Default: 168
+	# Range: 0 ~ 8760
+	CapitalSwapCooldownHours = 168
+	# Outposts fly the capital's flag and use its colony color. A change at the capital updates every
+	# outpost, and a change at an outpost is put back. A capital is a player's first colony or a faction's
+	# oldest colony.
+	# Default: true
+	EnableCapitalBannerSync = true
+
+# Crafting recipes for colony huts.
+["Hut Recipes"]
+	# Removes the crafting recipes for every MineColonies hut, so huts have to come from a shop.
+	# Default: false
+	DisableHutRecipes = false

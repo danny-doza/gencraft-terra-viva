@@ -1,0 +1,11 @@
+[chat]
+	#Mute all colony chatter in YOUR chat only: MineColonies announcements (raids, research,
+	#deaths, citizen news), the autopilot's village milestones and its alert horn ('Help your village
+	#defend!', 'Your village is infected!'). Toggled in-game with /colonyautopilot chat on|off. Other
+	#players are unaffected. Three warnings still come through, on purpose: the one-time Progression Mode
+	#notice, the rednight countdown and the monster arrivals' countdown (arrivals.*); so do the autopilot's
+	#direct words to you (the satchel's pointer at your first join, the Spore grace notice at your first
+	#spore creature of your own, its answers to your own commands and clicks). MineColonies'
+	#answers to your own clicks and commands (a refused colony founding, 'no permission', the /mc
+	#replies) are hidden with the rest: if a click seems to do nothing, turn the chat back on.
+	muteColonyChat = false

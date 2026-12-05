@@ -1,0 +1,36 @@
+version = 1
+enableSodiumMenu = true
+cloudCulling = true
+signTextCulling = true
+rainCulling = true
+dontCull = []
+useBlockStateCulling = true
+useCustomItemFrameRenderer = true
+itemFrameMapCulling = true
+useItemFrameLOD = true
+itemFrameLODRange = 16
+useItemFrame3FaceCulling = true
+itemFrame3FaceCullingRange = 2.0
+paintingCulling = true
+leavesCullingMode = "CHECK"
+leavesCullingAmount = 2
+includeMangroveRoots = false
+endGatewayCulling = false
+beaconBeamCulling = true
+useOnModdedBlocksByDefault = true
+
+[modCompatibility]
+lootr = true
+farmersdelight = true
+supplementaries = true
+weather2 = true
+railways = true
+endermanoverhaul = true
+create = true
+amendments = true
+creeperoverhaul = true
+quark = true
+mts = true
+moonlight = true
+biomesoplenty = true
+minecraft = true

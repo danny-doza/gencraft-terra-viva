@@ -1,0 +1,136 @@
+# farmstead_footprints client settings
+# Pick a preset; lines starting with '#key' follow the preset.
+# Remove the '#' in front of a key to set it yourself; your value then wins over the preset.
+# Presets: default, vanilla_plus, cinematic, performance
+# Reload in game with /footprints reload
+
+preset = "default"
+configVersion = 1
+
+[general]
+
+# Master switch. Off: no prints are made or drawn.
+# default: true
+#enabled = true
+
+# Once at start-up, ask Modrinth (or CurseForge if Modrinth does not answer) whether a newer Footprints is out and say so in the log. Sends nothing about you.
+# default: true
+#checkUpdates = true
+
+[footprints]
+
+# Prints of players, yourself included.
+# default: true
+#players = true
+
+# Prints of animals and monsters.
+# default: true
+#mobs = true
+
+# How many prints can exist at once. The oldest disappear first when the limit is reached.
+# range: 64 .. 16384, default: 2048
+#maxPrints = 2048
+
+# Blocks from the camera within which prints are made and drawn.
+# range: 8 .. 128, default: 48
+#renderDistance = 48
+
+# Multiplies how long prints stay before they fade (snow 5 min, sand 3 min at 1.0).
+# range: 0.1 .. 10.0, default: 1.0
+#lifetimeMultiplier = 1.0
+
+# How strongly prints show.
+# range: 0.1 .. 1.0, default: 0.95
+#opacity = 0.95
+
+# Entities that never leave prints, by id or #tag (flying and footless ones by default).
+# default: ["minecraft:armor_stand", "minecraft:bat", "minecraft:bee", "minecraft:phantom", "minecraft:vex", "minecraft:allay", "minecraft:ghast", "minecraft:happy_ghast", "minecraft:blaze", "minecraft:breeze", "minecraft:wither", "minecraft:ender_dragon", "minecraft:slime", "minecraft:magma_cube", "minecraft:silverfish", "minecraft:endermite", "minecraft:snow_golem", "minecraft:shulker"]
+#entityBlacklist = ["minecraft:armor_stand", "minecraft:bat", "minecraft:bee", "minecraft:phantom", "minecraft:vex", "minecraft:allay", "minecraft:ghast", "minecraft:happy_ghast", "minecraft:blaze", "minecraft:breeze", "minecraft:wither", "minecraft:ender_dragon", "minecraft:slime", "minecraft:magma_cube", "minecraft:silverfish", "minecraft:endermite", "minecraft:snow_golem", "minecraft:shulker"]
+
+# Makes every print bigger or smaller.
+# range: 0.25 .. 4.0, default: 1.0
+#sizeMultiplier = 1.0
+
+# Raises prints above the ground, in blocks. Raise it a little if a shader pack's deep ground hides them.
+# range: -0.05 .. 0.5, default: 0.0
+#lift = 0.0
+
+# DETAILED: smooth prints with a hollow and a raised lip. PIXEL: prints pressed into the block's own texture pixels, a dent drawn the way vanilla textures are drawn.
+# one of: detailed, pixel, default: "detailed"
+#style = "detailed"
+
+# Sneaking feet leave shallow prints, or none at all (stealth).
+# one of: shallow, none, default: "shallow"
+#sneaking = "shallow"
+
+# Invisible players and mobs leave prints too.
+# default: false
+#invisible = false
+
+# Prints per mob, overriding the built-in ones: "<id or #tag> = shape:<name> size:<x> legs:<2|4|6|8> stride:<blocks> stance:<blocks> length:<blocks>", any part optional. Shapes: boot, bare, paw, cat, hoof, cloven, bird, big, bear, or the file name of your own picture in config/farmstead_footprints/textures. Example: "minecraft:fox = shape:paw size:0.8".
+# default: []
+#profiles = []
+
+[effects]
+
+# After water or rain, feet leave damp prints on hard ground too (stone, planks) that dry in half a minute.
+# default: true
+#wetPrints = true
+
+# How long feet stay wet after leaving water or rain, in seconds.
+# range: 1 .. 120, default: 10
+#wetSeconds = 10
+
+# Prints under open sky age this many times faster while it rains or snows. 1: weather does nothing.
+# range: 1.0 .. 20.0, default: 3.0
+#rainWear = 3.0
+
+# A puff of snow, sand or dust from under the feet on loose ground.
+# one of: off, players, all, default: "all"
+#dust = "all"
+
+# How strongly damp prints on hard ground show, as a multiplier. 0 hides them.
+# range: 0.0 .. 2.0, default: 1.0
+#wetOpacity = 1.0
+
+# Droplets fly from wet feet for a few seconds after leaving water.
+# one of: off, players, all, default: "all"
+#splash = "all"
+
+# Rings spread on the water where players and mobs wade.
+# default: true
+#ripples = true
+
+# Boats leave a foam wake on the water and throw spray when fast.
+# default: true
+#boatWake = true
+
+# Bubbles trail behind swimmers.
+# default: true
+#swimBubbles = true
+
+# Fast minecarts throw sparks from the rails, more on powered rails.
+# default: true
+#railSparks = true
+
+# A print goes when the block under it is broken or replaced.
+# default: true
+#removeWhenBroken = true
+
+# How old prints go: CRUMBLE wears them from the edges in over the second half of their life, FADE just fades them out.
+# one of: crumble, fade, default: "crumble"
+#decay = "crumble"
+
+[surfaces]
+
+# Any block softer than this takes prints, so modded soil and sand work out of the box (sand 0.5, grass and gravel 0.6, wool 0.8). 0: only the blocks listed below.
+# range: 0.0 .. 5.0, default: 0.7
+#hardnessGate = 0.7
+
+# Blocks that always take prints, by id or #tag.
+# default: ["#minecraft:wool"]
+#include = ["#minecraft:wool"]
+
+# Blocks that never take prints, by id or #tag; wins over the list above and the hardness rule.
+# default: ["#minecraft:leaves", "#minecraft:impermeable", "#minecraft:ice", "#minecraft:beds", "#minecraft:pressure_plates", "#minecraft:trapdoors", "#minecraft:beehives", "minecraft:scaffolding", "minecraft:slime_block", "minecraft:honey_block", "minecraft:tnt", "minecraft:target", "minecraft:composter", "minecraft:daylight_detector", "minecraft:glowstone", "minecraft:sea_lantern", "minecraft:redstone_lamp", "minecraft:magma_block", "minecraft:cactus", "minecraft:netherrack", "minecraft:big_dripleaf", "minecraft:turtle_egg", "minecraft:sniffer_egg", "minecraft:frogspawn"]
+#exclude = ["#minecraft:leaves", "#minecraft:impermeable", "#minecraft:ice", "#minecraft:beds", "#minecraft:pressure_plates", "#minecraft:trapdoors", "#minecraft:beehives", "minecraft:scaffolding", "minecraft:slime_block", "minecraft:honey_block", "minecraft:tnt", "minecraft:target", "minecraft:composter", "minecraft:daylight_detector", "minecraft:glowstone", "minecraft:sea_lantern", "minecraft:redstone_lamp", "minecraft:magma_block", "minecraft:cactus", "minecraft:netherrack", "minecraft:big_dripleaf", "minecraft:turtle_egg", "minecraft:sniffer_egg", "minecraft:frogspawn"]

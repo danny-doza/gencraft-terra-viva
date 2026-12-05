@@ -1,0 +1,15 @@
+{
+  "immersiveEmi": true,
+  "automaticInventoryOverlay": true,
+  "reducedPaperMotion": false,
+  "recipeDiscovery": false,
+  "automaticFieldGuideScale": true,
+  "fieldGuideScalePercent": 100,
+  "deskHelpSeenPlayers": [
+    "b30b2f0d-9d40-49f1-a66a-66f7a8906801"
+  ],
+  "preparationItem": "",
+  "preparationRecipeId": "",
+  "preparationRecipePage": 0,
+  "bookmarks": []
+}

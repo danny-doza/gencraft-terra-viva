@@ -1,0 +1,319 @@
+# Declaring and fighting wars.
+[War]
+	# Town Hall level both colonies need for a war. 1 means any built Town Hall.
+	# Default: 1
+	# Range: 1 ~ 5
+	WarMinTownHallLevel = 1
+	# Minutes to prepare before the fighting starts. Both sides can gather allies.
+	# Default: 10
+	# Range: 10 ~ 30
+	JoinPhaseDurationMinutes = 10
+	# Minutes a war lasts.
+	# Default: 120
+	# Range: 1 ~ 1440
+	WarDurationMinutes = 120
+	# Seconds before an unanswered peace offer expires.
+	# Default: 300
+	# Range: 30 ~ 3600
+	PeaceProposalTimeoutSeconds = 300
+	# Hours before a colony can declare war on the same colony again. 0 turns it off.
+	# Default: 24
+	# Range: 0 ~ 720
+	WarRepeatCooldownHours = 24
+	# Lives each player has in a war.
+	# Default: 5
+	# Range: 1 ~ 100
+	PlayerLivesInWar = 5
+	# Players keep their items when they die on their last life.
+	# Default: true
+	KeepInventoryOnLastLife = true
+	# An offline fighter loses a life every this many minutes while nobody from their faction is online.
+	# Default: 2
+	# Range: 1 ~ 60
+	OfflineLifeLossMinutes = 2
+	# Most players on one side, however they joined. The two leaders always count.
+	# Default: 10
+	# Range: 2 ~ 50
+	MaxWarParticipantsPerSide = 10
+	# How many more players one side may have than the other when the war starts. The bigger side is cut
+	# down to fit.
+	# Default: 2
+	# Range: 0 ~ 10
+	WarRosterAllowance = 2
+	# Moves fighters into the LuckPerms group named war while a war runs. Needs LuckPerms and that group.
+	# Default: false
+	EnableLPGroupSwitching = false
+
+# What winners and losers get when a war ends.
+["War Outcome"]
+	# Share of the losers' money paid to the winners. Keep it equal to WarDefeatPercentage so no money is
+	# made or lost.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	WarVictoryPercentage = 0.2
+	# Share of their money each loser loses. Keep it equal to WarVictoryPercentage.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	WarDefeatPercentage = 0.2
+	# Share of their money every fighter loses in a stalemate.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	WarStalematePercentage = 0.1
+	# Tax cycles a colony earns nothing after losing a war or a stalemate. 0 turns it off.
+	# Default: 3
+	# Range: 0 ~ 20
+	WarTaxFreezeCycles = 3
+	# Largest tax cut war exhaustion and the war tax can make together. 0.5 means 50%.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	MaxCombinedWarPenaltyPercent = 0.5
+	# The winner takes the losing colony.
+	# Default: true
+	EnableColonyTransfer = true
+
+# A won colony is held for a while before it changes owner.
+["Colony Occupation"]
+	# When EnableColonyTransfer is on, a won colony is occupied first. The occupier collects its tax and
+	# the owner has time to win it back.
+	# Default: true
+	EnableOccupationSystem = true
+	# Real days the owner has to win an occupied colony back.
+	# Default: 7
+	# Range: 1 ~ 90
+	OccupationDurationDays = 7
+	# Share of an occupied colony's tax that goes to the occupier. 0.5 means half.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	OccupationTaxPercentage = 0.5
+
+# The losing colony becomes the winner's vassal.
+["War Vassals"]
+	# When EnableColonyTransfer is off, the losing colony becomes a vassal that pays tribute to the
+	# winner.
+	# Default: true
+	EnableWarVassalization = true
+	# Hours a war vassal pays tribute. 0 lasts until the overlord releases it.
+	# Default: 168
+	# Range: 0 ~ 8760
+	WarVassalizationDurationHours = 168
+	# Share of the vassal's tax paid as tribute, in percent.
+	# Default: 15
+	# Range: 1 ~ 100
+	WarVassalizationTributePercentage = 15
+	# Share of the loser's war chest paid once to the winner's war chest, in percent. 0 turns it off.
+	# Default: 50
+	# Range: 0 ~ 100
+	WarVassalizationTreasuryGrabPercent = 50
+	# Share of the losing player's money paid once to the winner, in percent. Needs an economy mod. 0
+	# turns it off.
+	# Default: 25
+	# Range: 0 ~ 100
+	WarVassalizationPlayerBalanceGrabPercent = 25
+	# A colony that turns down a vassal offer is attacked by the overlord, if the overlord is online and
+	# meets the war rules.
+	# Default: false
+	EnableVassalDeclineWar = false
+
+# Extra risk for both sides of a war.
+["High Stakes War"]
+	# Outposts, every colony but a player's first, can be attacked while their owner is offline.
+	# Default: true
+	EnableOutpostVulnerability = true
+	# The attacker puts their own colony at stake. If the defender wins, the attacker's colony is
+	# occupied.
+	# Default: true
+	EnableColonyWager = true
+
+# Attackers can demand money instead of fighting.
+[Extortion]
+	# Defenders can pay the attacker instead of fighting.
+	# Default: true
+	EnableExtortionSystem = true
+	# Share of the defender's money asked for when the attacker does not choose. 0.15 means 15%.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	DefaultExtortionPercentage = 0.15
+	# Minutes the defender has to answer before the war starts.
+	# Default: 5
+	# Range: 1 ~ 30
+	ExtortionResponseTimeMinutes = 5
+	# Hours a colony that paid is safe from new demands.
+	# Default: 24
+	# Range: 1 ~ 168
+	ExtortionImmunityHours = 24
+
+# Money a colony sets aside to pay for a war.
+["War Chest"]
+	# Colonies need money in their war chest to declare war.
+	# Default: true
+	EnableWarChest = true
+	# War chest needed to declare, as a share of the target's stored tax. 0.25 means 25%.
+	# Default: 0.25
+	# Range: 0.0 ~ 2.0
+	WarChestMinPercentOfTarget = 0.25
+	# War chest needed to declare, as a share of the attacker's own stored tax. The higher of the two is
+	# used.
+	# Default: 0.1
+	# Range: 0.0 ~ 2.0
+	WarChestMinPercentOfOwnTax = 0.1
+	# Most a war chest can hold.
+	# Default: 25000
+	# Range: > 1000
+	WarChestMaxCapacity = 25000
+	# The cost of each minute of war is WarChestDrainPercent of MaxTaxRevenue. When off, it is
+	# WarChestDrainPerMinute.
+	# Default: true
+	WarChestDrainUsePercent = true
+	# Share of MaxTaxRevenue each minute of war costs the attacker, paid from the war chest and then
+	# stored tax. 0.002 is 20 a minute at a cap of 10000.
+	# Default: 0.002
+	# Range: 0.0 ~ 1.0
+	WarChestDrainPercent = 0.002
+	# Cost of each minute of war when WarChestDrainUsePercent is off.
+	# Default: 10
+	# Range: 0 ~ 10000
+	WarChestDrainPerMinute = 10
+	# How much of the war cost the defender is spared. 1 means the defender pays nothing. A defender never
+	# loses because its money ran out.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	WarDefenderDrainReduction = 1.0
+	# The attacker surrenders when it can no longer pay for the war.
+	# Default: true
+	WarChestAutoSurrenderEnabled = true
+
+# Lower tax during and after a war.
+["War Exhaustion"]
+	# Colonies earn less tax during a war and recover over time after it.
+	# Default: true
+	EnableWarExhaustion = true
+	# Tax cut during a war. 0.3 means 30% less.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	WarTaxReductionPercent = 0.3
+	# Hours after a war until tax is back to normal.
+	# Default: 48
+	# Range: 0 ~ 720
+	PostWarRecoveryHours = 48
+
+# Lower tax for colonies that lose many wars.
+["War Reparations"]
+	# Colonies that lose wars often earn less tax for a while.
+	# Default: true
+	EnableWarReparations = true
+	# Wars lost within 7 days that start the penalty.
+	# Default: 3
+	# Range: 1 ~ 20
+	ReparationsTriggerLossesCount = 3
+	# Tax cut during the penalty. 0.2 means 20% less.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	ReparationsTaxPenaltyPercent = 0.2
+	# Hours the penalty lasts.
+	# Default: 72
+	# Range: 1 ~ 720
+	ReparationsDurationHours = 72
+
+# Protection for poor colonies that lost a war.
+["War Weariness"]
+	# A colony that loses a war while its stored tax is low cannot be warred on for a while.
+	# Default: true
+	EnableWarWeariness = true
+	# Stored tax at or below which the protection applies.
+	# Default: 500
+	# Range: > 0
+	WarWearinessThreshold = 500
+	# Hours the protection lasts.
+	# Default: 24
+	# Range: 1 ~ 168
+	WarWearinessImmunityHours = 24
+
+# Attackers who run too far from the battle forfeit the war.
+["War Retreat"]
+	# Blocks from the colony border the attackers may go before the retreat countdown starts. Coming back
+	# stops it.
+	# Default: 1024
+	# Range: 128 ~ 16384
+	WarRetreatRadius = 1024
+	# Seconds attackers may stay outside WarRetreatRadius before they forfeit. They are warned on screen.
+	# Default: 30
+	# Range: 5 ~ 600
+	WarRetreatGraceSeconds = 30
+	# Seconds a fighter has to get back after dying before the countdown can run again. 0 turns it off.
+	# Default: 180
+	# Range: 0 ~ 3600
+	WarRespawnReturnSeconds = 180
+
+# Blocks destroyed during a war.
+["War Damage"]
+	# Let the Explosion't mod restore blocks destroyed in wars, when it is installed.
+	# Default: false
+	DeferRestorationToExplosiont = false
+
+# What enemies may do inside a colony during wars and raids.
+["Enemy Permissions"]
+	# Wars and raids change what enemies may do in the colony. When off, the Town Hall permissions stay as
+	# they are.
+	# Default: true
+	EnableWarActions = true
+	# Town Hall actions enemies may use during a war. Actions not listed stay locked for the Hostile rank,
+	# even if the owner allows them. Add OPEN_CONTAINER to let enemies open chests.
+	WarActions = ["PLACE_BLOCKS", "BREAK_BLOCKS", "TOSS_ITEM", "PICKUP_ITEM", "ATTACK_CITIZEN", "FILL_BUCKET", "SHOOT_ARROW", "RIGHTCLICK_BLOCK", "RIGHTCLICK_ENTITY", "ATTACK_ENTITY", "EXPLODE", "HURT_CITIZEN", "HURT_VISITOR", "THROW_POTION"]
+	# Town Hall actions raiders may use during a raid. Actions not listed stay locked for the Hostile
+	# rank, even if the owner allows them. Add OPEN_CONTAINER to let raiders open chests.
+	RaidActions = ["TOSS_ITEM", "PICKUP_ITEM", "ATTACK_CITIZEN", "FILL_BUCKET", "SHOOT_ARROW", "RIGHTCLICK_BLOCK", "RIGHTCLICK_ENTITY", "ATTACK_ENTITY", "EXPLODE", "HURT_CITIZEN", "HURT_VISITOR", "THROW_POTION"]
+	# Town Hall actions a player may use while claiming an abandoned colony. Actions not listed stay
+	# locked for the Hostile rank.
+	ClaimingActions = ["PLACE_BLOCKS", "BREAK_BLOCKS", "TOSS_ITEM", "PICKUP_ITEM", "ATTACK_CITIZEN", "FILL_BUCKET", "SHOOT_ARROW", "RIGHTCLICK_BLOCK", "RIGHTCLICK_ENTITY", "ATTACK_ENTITY", "EXPLODE", "HURT_CITIZEN", "HURT_VISITOR", "THROW_POTION", "OPEN_CONTAINER"]
+	# Use the two block lists below during wars and raids.
+	# Default: true
+	EnableBlockInteractionFilter = true
+	# Blocks nobody can use during wars and raids, like minecraft:bedrock, or #modid for every block of a
+	# mod. This list beats every other rule.
+	BlockInteractionBlacklist = ["minecraft:bedrock", "minecraft:command_block", "minecraft:chain_command_block", "minecraft:repeating_command_block", "minecraft:structure_block", "minecraft:jigsaw", "minecolonies:blockhuttownhall"]
+	# Blocks anyone can use during wars and raids, like minecraft:chest, or #modid for every block of a
+	# mod.
+	BlockInteractionWhitelist = ["minecraft:chest", "minecraft:barrel", "minecraft:furnace", "minecraft:blast_furnace", "minecraft:smoker", "minecraft:dropper", "minecraft:dispenser", "minecraft:hopper"]
+	# Use the block lists during wars.
+	# Default: true
+	BlockFilterWars = true
+	# Use the block lists during raids.
+	# Default: true
+	BlockFilterRaids = true
+
+# Money moves to the killer when one player kills another.
+["PvP Kill Economy"]
+	# Killing a player gives the killer a share of the victim's money.
+	# Default: false
+	EnablePvPKillEconomy = false
+	# Share of the victim's money the killer gets. 0.1 means 10%.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	PvPKillRewardPercentage = 0.1
+
+# Works with the Hundred Years Warfare mod. Does nothing without it.
+["Hundred Years Warfare"]
+	# Troops do not attack their commander's colonists or allied colonists, and those colonists do not
+	# fight back. Enemy colonists can still be attacked during a war or raid on their colony.
+	# Default: true
+	EnableHywFriendlyFireProtection = true
+	# During a war, troops on one side attack players of the other side.
+	# Default: true
+	EnableHywAutoHostility = true
+	# Blocks around the contested colony where troops turn hostile.
+	# Default: 160
+	# Range: 16 ~ 1024
+	HywHostilityRadius = 160
+	# Seconds between hostility updates.
+	# Default: 5
+	# Range: 1 ~ 120
+	HywHostilityRefreshSeconds = 5
+	# Members of the same or allied factions are Friendly in troop relations, and enemy factions are
+	# Hostile. Only relations that are still Neutral are changed.
+	# Default: true
+	SyncFactionRelations = true
+	# Town Hall ranks carry over to the owner's troops. Friend, Officer and other manager ranks become
+	# Friendly, and Hostile stays Hostile. Only Neutral relations are changed, and removing a rank puts
+	# the relation back.
+	# Default: true
+	SyncColonyRanks = true

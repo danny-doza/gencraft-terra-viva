@@ -1,0 +1,41 @@
+{
+	// Used to upgrade this file between mod versions. Do not edit.
+	configVersion: 2,
+	separationInfluence: 1.5,
+	separationRange: 1.6,
+	separationAngle: 180.0,
+	alignmentInfluence: 1.0,
+	alignmentAngle: 135.0,
+	cohesionInfluence: 0.7,
+	cohesionAngle: 135.0,
+	// Minimum and maximum cruising speed in blocks per tick.
+	minSpeed: 0.05,
+	maxSpeed: 0.2,
+	// Maximum turning speed in degrees per tick. Lower values give smoother, wider turns.
+	turnRate: 9.0,
+	// How strongly boids meander on their own.
+	randomness: 0.25,
+	// How far (in blocks) a boid looks for flockmates of the same type.
+	neighborRange: 8.0,
+	// Number of nearest flockmates each boid follows. Real flocks track around 7.
+	maxNeighbors: 7,
+	// Boids scatter away from threats, nearby players they can see and whatever hurt them. Panic spreads to nearby flockmates.
+	fleeFromThreats: true,
+	fleeRange: 6.0,
+	fleeInfluence: 3.0,
+	fleeSpeedMultiplier: 1.8,
+	// Mobs that boids flee from, in the same format as includedEntities. The default tag covers dolphins, axolotls, guardians and drowned.
+	threatEntities: [
+		"#boids:fish_predators"
+	],
+	// How strongly boids steer around terrain they see ahead and keep away from the surface and floor. 0 disables it.
+	obstacleAvoidance: 2.5,
+	// Vanilla salmon, cod and tropical fish.
+	includeDefaultFish: true,
+	// Water mobs from other mods whose name looks like a fish (e.g. aquaculture:atlantic_cod).
+	includeModdedFish: true,
+	// Extra mobs to simulate. Accepts ids (minecraft:silverfish), wildcards (aquaculture:*, *_fish) and entity tags (#minecraft:aquatic). Entries without a namespace match any mod.
+	includedEntities: [],
+	// Mobs that are never simulated. Same format as includedEntities, and wins over it.
+	excludeEntities: []
+}

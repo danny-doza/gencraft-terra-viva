@@ -1,0 +1,101 @@
+# When, where and how caravans appear and travel.
+[Spawning]
+	min_spawn_delay_seconds = 600
+	max_spawn_delay_seconds = 1200
+	spawn_chance = 0.65
+	min_distance_between_caravans = 180.0
+	spawn_min_distance = 64.0
+	spawn_max_distance = 140.0
+	despawn_distance = 220.0
+	caravan_lifespan_days = 4
+	village_search_chunk_radius = 24
+	allowed_dimensions = ["minecraft:overworld"]
+	stop_search_distance = 320.0
+	caravan_move_speed = 0.24
+	villager_move_speed = 0.18
+	raider_move_speed = 0.65
+	caravan_wander_min_seconds = 45
+	caravan_wander_max_seconds = 120
+	caravan_wander_min_distance = 40.0
+	caravan_wander_max_distance = 96.0
+	caravan_pause_check_interval_seconds = 18
+	caravan_pause_chance = 0.12
+	caravan_pause_min_seconds = 2
+	caravan_pause_max_seconds = 5
+
+# Who walks in a caravan and what the pack animals carry.
+[Composition]
+	min_villagers = 2
+	max_villagers = 3
+	min_animals = 1
+	max_animals = 2
+	enable_chested_animals = true
+	min_chested_animals = 1
+	max_chested_animals = 2
+	enable_biome_specific_animals = true
+	enable_golem_guard = true
+	golem_spawn_chance = 0.35
+	enable_chested_animal_loot = true
+	chested_loot_wheat_min = 4
+	chested_loot_wheat_max = 14
+	chested_loot_hay_min = 1
+	chested_loot_hay_max = 4
+	chested_loot_emerald_min = 0
+	chested_loot_emerald_max = 3
+	chested_loot_leather_min = 0
+	chested_loot_leather_max = 5
+	enable_biome_chested_animal_loot = true
+	temperate_chest_loot = ["minecraft:wheat,6,16", "minecraft:hay_block,1,4", "minecraft:emerald,1,4"]
+	desert_chest_loot = ["minecraft:cactus,4,14", "minecraft:rabbit_hide,1,5", "minecraft:dead_bush,1,4"]
+	cold_chest_loot = ["minecraft:sweet_berries,4,12", "minecraft:coal,2,10", "minecraft:leather,1,6"]
+
+# How many trades the caravan leader offers.
+[Trading]
+	min_trades = 10
+	max_trades = 10
+
+# Pillager mini-raids on caravans and the rewards for repelling them.
+[Mini_Raid]
+	enable_mini_raids = true
+	check_interval_ticks = 40
+	player_detection_radius = 24.0
+	raid_trigger_seconds = 25
+	raid_chance = 0.06
+	raid_spawn_radius = 22.0
+	min_raiders = 2
+	max_raiders = 5
+	enable_raiders_glow = true
+	raiders_glow_duration_ticks = 200
+	enable_raid_start_sound = true
+	raid_start_sound = "minecraft:event.raid.horn"
+	raid_start_sound_volume = 1.0
+	raid_start_sound_pitch = 1.0
+	xp_reward_for_raid = 8
+	xp_reward_for_advancement = 14
+	min_discount_percent = 50
+	max_discount_percent = 60
+	raid_reward_advancement_id = "bettercaravans:savior_of_caravan"
+	raid_win_sound = "minecraft:ui.toast.challenge_complete"
+	sound_radius = 40.0
+	# One entity ID per entry, including IDs from installed mods. Each raider is drawn from this list. If no entry can spawn a mob, the wave uses pillagers.
+	raider_mob_ids = ["minecraft:pillager"]
+
+# Caravan stop campsites generated in fresh chunks.
+[WorldGen]
+	enable_caravan_stops = true
+	structure_generation_chance = 0.005
+	min_stop_chunk_distance = 32
+	stop_hay_bales_min = 2
+	stop_hay_bales_max = 5
+	stop_barrel_enabled = true
+	stop_barrel_wheat_min = 6
+	stop_barrel_wheat_max = 20
+	stop_barrel_emerald_min = 1
+	stop_barrel_emerald_max = 4
+	stop_min_player_distance = 128
+	stop_placements_per_tick = 2
+	stop_water_avoid_radius = 6
+
+# The /bettercaravans admin command tree.
+[Commands]
+	enable_commands = false

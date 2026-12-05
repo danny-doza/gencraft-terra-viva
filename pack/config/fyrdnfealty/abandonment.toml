@@ -1,0 +1,61 @@
+# Colonies whose owners stopped playing are abandoned.
+["Colony Auto-Abandon"]
+	# Lets the mod change colony owners for abandonment, debt and owner repairs. When off,
+	# EnableColonyAutoAbandon does nothing. Leaving a colony from the book works either way.
+	# Default: true
+	EnableColonyAbandonmentSystem = true
+	# Colonies no owner or officer has visited for ColonyAutoAbandonDays are abandoned and can be claimed.
+	# Default: true
+	EnableColonyAutoAbandon = true
+	# Days without a visit from an owner or officer before a colony is abandoned.
+	# Default: 14
+	# Range: 1 ~ 365
+	ColonyAutoAbandonDays = 14
+	# Warn owners and officers before their colony is abandoned.
+	# Default: true
+	NotifyOwnersBeforeAbandon = true
+	# Days before abandonment that the warnings start. They are shown when the player logs in.
+	# Default: 3
+	# Range: 1 ~ 30
+	AbandonWarningDays = 3
+	# Logging in resets the timer of every colony the player runs. When off, the owner or an officer has
+	# to visit the colony.
+	# Default: false
+	ResetTimerOnOfficerLogin = false
+
+# Taking over an abandoned colony.
+["Abandoned Colony Claiming"]
+	# Players can claim abandoned colonies from the Colonies tab of the book. Claiming starts a fight with
+	# the colony's citizens.
+	# Default: true
+	EnableAbandonedColonyClaiming = true
+	# Guards the claiming player's own colony needs.
+	# Default: 3
+	# Range: 1 ~ 50
+	MinGuardsForClaimingRaid = 3
+	# Buildings the claiming player's own colony needs, as building:level pairs, like
+	# townhall:2,guardtower:1. Empty means none.
+	# Default: townhall:2
+	ClaimingBuildingRequirements = "townhall:2"
+	# A player with no colony can claim one as their first home without the guard and building
+	# requirements.
+	# Default: false
+	AllowColonylessClaimingRaid = false
+	# Minutes the claiming fight lasts.
+	# Default: 5
+	# Range: 1 ~ 60
+	ClaimingRaidDurationMinutes = 5
+	# Hours before a player can claim another colony.
+	# Default: 24
+	# Range: 1 ~ 168
+	ClaimingGracePeriodHours = 24
+	# Mercenaries defend an abandoned colony that has fewer than 5 citizens.
+	# Default: true
+	SpawnMercenariesIfLowDefenders = true
+
+# Leaving a colony from the book.
+[Leaving]
+	# Hours before a player can abandon or disband another colony from the book. 0 turns it off.
+	# Default: 24
+	# Range: 0 ~ 720
+	ColonyLeaveCooldownHours = 24

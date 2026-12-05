@@ -1,0 +1,39 @@
+# Random events that change a colony's tax and happiness each tax cycle.
+["Random Events"]
+	# Random events happen in colonies.
+	# Default: false
+	EnableRandomEvents = false
+	# Tax cycles between two events in the same colony.
+	# Default: 2
+	# Range: 0 ~ 10
+	RandomEventGlobalCooldownCycles = 2
+	# Most events a colony can have at once.
+	# Default: 2
+	# Range: 1 ~ 5
+	RandomEventMaxSimultaneous = 2
+	# Multiplier for the chance of every event.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	RandomEventBaseChanceMultiplier = 1.0
+	# Hours a new colony is safe from events.
+	# Default: 24
+	# Range: 0 ~ 168
+	RandomEventProtectNewColoniesHours = 24
+	# Events that never happen, like ["LABOR_STRIKE", "CROP_BLIGHT"]. Empty allows all of them.
+	#   MERCHANT_CARAVAN: +15% tax, +0.3 happiness
+	#   BOUNTIFUL_HARVEST: +20% tax, +0.4 happiness
+	#   CULTURAL_FESTIVAL: -5% tax, +0.5 happiness
+	#   SUCCESSFUL_RECRUITMENT: +10% tax, +0.2 happiness
+	#   FOOD_SHORTAGE: -15% tax, -0.3 happiness
+	#   DISEASE_OUTBREAK: -20% tax, -0.4 happiness
+	#   BANDIT_HARASSMENT: -10% tax, -0.2 happiness
+	#   CORRUPT_OFFICIAL: -25% tax, -0.1 happiness
+	#   WANDERING_TRADER_OFFER: the owner picks an outcome
+	#   NEIGHBORING_ALLIANCE: the owner picks an outcome
+	#   WAR_PROFITEERING: +35% tax, -0.5 happiness
+	#   GUARD_DESERTION: -30% tax, -0.6 happiness
+	#   LABOR_STRIKE: -40% tax, -0.7 happiness, citizens stop working
+	#   PLAGUE_OUTBREAK: -35% tax, -0.8 happiness, citizens fall sick
+	#   ROYAL_FEAST: +10% tax, +0.6 happiness, citizens are fed
+	#   CROP_BLIGHT: -25% tax, -0.5 happiness, citizens go hungry
+	DisabledEvents = []

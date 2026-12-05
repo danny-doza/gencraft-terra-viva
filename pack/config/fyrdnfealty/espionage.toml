@@ -1,0 +1,133 @@
+# Spying on and sabotaging other colonies.
+[Spies]
+	# Colonies can spend tax on spy missions against other colonies.
+	# Default: true
+	EnableSpySystem = true
+	# Minutes between missions against the same colony.
+	# Default: 60
+	# Range: 1 ~ 1440
+	SpyCooldownMinutes = 60
+	# Missions a player can have running at once.
+	# Default: 3
+	# Range: 1 ~ 10
+	MaxActiveSpiesPerPlayer = 3
+	# Hours before a scout comes home by itself.
+	# Default: 24
+	# Range: 1 ~ 168
+	ScoutMaxDurationHours = 24
+	# Chance a spy is caught, before each mission's own chance is added.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	SpyDetectionBaseChance = 0.05
+
+# Stored tax each mission costs.
+["Spy Costs"]
+	# Scout: shows the target's stored tax.
+	# Default: 100
+	# Range: 0 ~ 100000
+	ScoutCost = 100
+	# Sabotage: cuts the target's next tax cycle.
+	# Default: 1500
+	# Range: 0 ~ 100000
+	SabotageCost = 1500
+	# Bribe Guards: takes guards out of the target's next raid.
+	# Default: 2500
+	# Range: 0 ~ 100000
+	BribeGuardsCost = 2500
+	# Steal Secrets: copies the target's building bonuses for a while.
+	# Default: 1000
+	# Range: 0 ~ 100000
+	StealSecretsCost = 1000
+
+# What a successful mission does.
+["Spy Effects"]
+	# Sabotage: tax cut on the target's next cycle. 0.25 means 25% less.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	SabotageTaxReductionPercent = 0.25
+	# Sabotage: minutes the spy must stay at the target for it to work. A spy caught sooner does nothing.
+	# Default: 30
+	# Range: 1 ~ 240
+	SabotageMinFieldMinutes = 30
+	# Bribe Guards: guards taken out.
+	# Default: 2
+	# Range: 1 ~ 20
+	BribeGuardsDisabledCount = 2
+	# Steal Secrets: hours the bonuses last.
+	# Default: 24
+	# Range: 1 ~ 168
+	StealSecretsDurationHours = 24
+
+# Extra chance each mission is caught, added to SpyDetectionBaseChance.
+["Spy Detection"]
+	# Scout.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	ScoutDetectionChance = 0.05
+	# Sabotage.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	SabotageDetectionChance = 0.25
+	# Bribe Guards.
+	# Default: 0.45
+	# Range: 0.0 ~ 1.0
+	BribeGuardsDetectionChance = 0.45
+	# Steal Secrets.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	StealSecretsDetectionChance = 0.3
+
+# What a scout learns the longer it stays.
+["Spy Intel"]
+	# Minutes until the first report: name, citizens, buildings and war status.
+	# Default: 2
+	# Range: 0 ~ 60
+	IntelEarlyThresholdMinutes = 2
+	# Minutes until the second report: guards, happiness and stored tax.
+	# Default: 10
+	# Range: 1 ~ 120
+	IntelMidThresholdMinutes = 10
+	# Minutes until the third report: the owner's and officers' money and the member list.
+	# Default: 30
+	# Range: 5 ~ 240
+	IntelLateThresholdMinutes = 30
+
+# A caught spy running for the border.
+["Spy Escape"]
+	# Speed of a fleeing spy. 1 is normal speed.
+	# Default: 1.5
+	# Range: 1.0 ~ 3.0
+	FleeSpeedMultiplier = 1.5
+	# Blocks past the colony border a spy must reach to escape.
+	# Default: 5
+	# Range: 1 ~ 50
+	FleeEscapeDistance = 5
+	# Seconds a spy has to escape before it is caught.
+	# Default: 30
+	# Range: 10 ~ 120
+	FleeMaxSeconds = 30
+
+# How long a spy takes to reach the target.
+["Spy Travel"]
+	# Blocks a spy travels each minute.
+	# Default: 200
+	# Range: 50 ~ 2000
+	SpyTravelBlocksPerMinute = 200
+	# Shortest trip in minutes.
+	# Default: 1
+	# Range: 0 ~ 30
+	SpyTravelMinMinutes = 1
+	# Longest trip in minutes.
+	# Default: 15
+	# Range: 1 ~ 60
+	SpyTravelMaxMinutes = 15
+
+# A map of the target's area for spies that come home.
+["Spy Map"]
+	# A spy that comes home brings a map of the target's area.
+	# Default: true
+	SpyMapEnabled = true
+	# Map size: 0 is 128 blocks, 1 is 256, 2 is 512, 3 is 1024, 4 is 2048.
+	# Default: 1
+	# Range: 0 ~ 4
+	SpyMapScale = 1

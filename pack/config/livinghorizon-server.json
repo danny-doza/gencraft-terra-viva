@@ -1,0 +1,15 @@
+{
+  "sharePlayers": true,
+  "playerRange": 0,
+  "teamsOnly": false,
+  "hideSpectators": true,
+  "hideInvisible": true,
+  "hiddenPlayers": [],
+  "hiddenDimensions": [],
+  "shareOfflinePlayers": true,
+  "offlineInTabList": true,
+  "shareMobs": true,
+  "seedMobs": true,
+  "seedMobRange": 512,
+  "shareSeed": false
+}

@@ -1,0 +1,583 @@
+#Where stations are placed and which stations are linked.
+[Network]
+	#Place stations at villages. Off = stations on a seeded grid (Node Density).
+	useVillageNodes = true
+	#Place a station at world spawn. Railways Untold's starter train waits there.
+	spawnStation = true
+	#Which line the spawn station is on. BRANCH: a branch line joins it to the main lines (needs branch lines). MAIN: it is a main-line hub.
+	#Allowed Values: MAIN, BRANCH
+	spawnLine = "BRANCH"
+	#Let every player use /railway nearest, which teleports to the nearest station. When off, only operators can.
+	nearestCommandForAll = false
+	#Let players see the railway map: the map screen of the pause menu, and the network on JourneyMap and Xaero's maps. Read on the server: when off, it sends no map, and players' map buttons and overlays go away. Changing it plans nothing anew.
+	railwayMap = true
+	#Chance for each grid spot to get a station, when stations are on the grid.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	stationChance = 1.0
+	#Minimum distance between two village stations, in blocks. Of villages closer than this, only one gets a station. 0 = no limit.
+	# Default: 400
+	# Range: 0 ~ 10000
+	villageMinSpacing = 400
+	#Grid cell size for stations when villages are not used, in blocks. Smaller = more stations.
+	# Default: 3000
+	# Range: 100 ~ 20000
+	nodeDensity = 3000
+	#Highest surface level (Y) a main-line station can be placed at. Raise it for very tall terrain.
+	# Default: 150
+	# Range: 64 ~ 2031
+	maxNodeHeight = 150
+	#Plan main lines first, then branch lines to the villages they leave out. Off = neighbouring stations are linked directly (Graph Type).
+	useMainLines = true
+	#Without main lines: which station pairs are linked. RNG = sparser network, GABRIEL = denser.
+	#Allowed Values: RNG, GABRIEL
+	graphType = "RNG"
+	#Longest direct link between two stations, in blocks.
+	# Default: 8000
+	# Range: 500 ~ 20000
+	maxConnectDist = 8000
+	#Height difference allowed between two linked stations, as a multiple of what the maximum slope can climb over their distance. Lower = fewer links across steep terrain.
+	# Default: 1.0
+	# Range: 1.0 ~ 5.0
+	climbSlack = 1.0
+
+#Long lines between distant hubs, planned first.
+[MainLines]
+	#Distance between main-line hubs, in blocks. Larger = fewer main lines, more villages left to branch lines.
+	# Default: 8000
+	# Range: 500 ~ 16000
+	hubSpacing = 8000
+	#Minimum distance between two main-line stops, in blocks. Villages in between are left to branch lines. 0 = stop at every village.
+	# Default: 1000
+	# Range: 0 ~ 5000
+	minStopSpacing = 1000
+	#How far a main line may stray from the straight way between its two hubs, in blocks. Larger = wider detours round mountains.
+	# Default: 2000
+	# Range: 500 ~ 20000
+	maxStopSpacing = 2000
+	#Longest stretch of main line without a village, in blocks. Longer stretches get a junction without a station on the way.
+	# Default: 8000
+	# Range: 500 ~ 40000
+	maxCrossingDist = 8000
+	#Cost of climbing, when choosing the way a main line takes. Higher = lines keep to valleys.
+	# Default: 2.0
+	# Range: 0.0 ~ 50.0
+	elevationWeight = 2.0
+	#Carry the end of a main line on to a nearby main station.
+	linkDeadEnds = true
+	#Pathfinding: cost per block of track. Higher = straighter, more direct routes that accept more cuttings, tunnels and bridges.
+	# Default: 1.2
+	# Range: 0.5 ~ 3.0
+	distancePenalty = 1.2
+	#Pathfinding: cost per block of tunnel depth or bridge height. Higher = routes detour more to stay at ground level.
+	# Default: 1.2
+	# Range: 0.0 ~ 20.0
+	terrainFollowPenalty = 1.2
+	#Pathfinding: extra cost of a bend. Higher = longer straights and fewer bends.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	turnPenalty = 1.0
+	#Pathfinding: grid these lines are laid on, as a multiple of Cell Size. Larger = longer straights and wider curves. Only applies to routes computed from now on.
+	# Default: 2
+	# Range: 1 ~ 4
+	gridScale = 2
+	#Lay two parallel tracks along these lines, with two-track stations. Only applies to track placed from now on.
+	dualTrack = true
+	#Build overhead wires along these lines (needs Create: Pantographs & Wires or Create: Electro Energetics). Only applies to track placed from now on.
+	overheadWires = true
+	#Minimum distance between two main-line sea crossings, in blocks. Larger = fewer sea crossings.
+	# Default: 8000
+	# Range: 500 ~ 20000
+	seaCrossingSpacing = 8000
+	#When picking hubs: cost of rough land around a village. Higher = hubs in calmer land.
+	# Default: 4.0
+	# Range: 0.0 ~ 50.0
+	hubReliefWeight = 4.0
+	#When picking hubs: cost of a village's height above the land around it. Higher = hubs in valleys.
+	# Default: 8.0
+	# Range: 0.0 ~ 50.0
+	hubRiseWeight = 8.0
+	#Main-line dead ends longer than this, in hub squares, stay main lines; shorter ones go to branch lines. 0 = all go to branch lines.
+	# Default: 0
+	# Range: 0 ~ 20
+	spurKeepsMain = 0
+	#Let a main station send two lines out of the same end when a line cannot be routed otherwise. Off = trains always run through.
+	allowReversals = false
+	#Main-line hops longer than this, in blocks, are first searched in pieces where their way bends. 0 = always search whole first.
+	# Default: 0
+	# Range: 0 ~ 40000
+	splitHopsAt = 0
+	#Cost of rough land, when choosing the way a main line takes. Higher = lines keep out of rough land.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	reliefWeight = 0.5
+	#Discount on valley floors, when choosing the way a main line takes. Higher = lines follow valleys more. 0 = off.
+	# Default: 0.15
+	# Range: 0.0 ~ 0.9
+	valleyDiscount = 0.15
+	#Discount along coasts, when choosing the way a main line takes. Higher = lines follow coasts more. 0 = off.
+	# Default: 0.1
+	# Range: 0.0 ~ 0.9
+	coastDiscount = 0.1
+
+#Lines through the villages main lines leave out, planned after them.
+[BranchLines]
+	#Build branch lines to the villages main lines leave out. Off = only main lines.
+	enabled = true
+	#Distance between branch-line hubs, in blocks. Smaller = denser branch lines, more villages served.
+	# Default: 3000
+	# Range: 500 ~ 16000
+	hubSpacing = 3000
+	#How far a branch line may stray from the straight way between its two ends, in blocks.
+	# Default: 1500
+	# Range: 500 ~ 20000
+	maxStopSpacing = 1500
+	#Longest branch-line hop between two villages, in blocks.
+	# Default: 4000
+	# Range: 500 ~ 40000
+	maxCrossingDist = 4000
+	#Highest surface level (Y) a branch-line station can be placed at.
+	# Default: 2031
+	# Range: 64 ~ 2031
+	maxStationHeight = 2031
+	#Cost of height difference between two stops, when choosing which villages a line stops at. Higher = lines keep to valleys.
+	# Default: 15.0
+	# Range: 0.0 ~ 50.0
+	elevationWeight = 15.0
+	#Carry the end of a branch line on to a nearby station of another line.
+	linkDeadEnds = true
+	#Pathfinding: cost per block of track. Higher = straighter, more direct routes that accept more cuttings, tunnels and bridges.
+	# Default: 0.9
+	# Range: 0.5 ~ 3.0
+	distancePenalty = 0.9
+	#Pathfinding: cost per block of tunnel depth or bridge height. Higher = routes detour more to stay at ground level.
+	# Default: 1.8
+	# Range: 0.0 ~ 20.0
+	terrainFollowPenalty = 1.8
+	#Pathfinding: extra cost of a bend. Higher = longer straights and fewer bends.
+	# Default: 0.25
+	# Range: 0.0 ~ 5.0
+	turnPenalty = 0.25
+	#Pathfinding: grid these lines are laid on, as a multiple of Cell Size. Larger = longer straights and wider curves. Only applies to routes computed from now on.
+	# Default: 1
+	# Range: 1 ~ 4
+	gridScale = 1
+	#Lay two parallel tracks along these lines, with two-track stations. Only applies to track placed from now on.
+	dualTrack = false
+	#Build overhead wires along these lines (needs Create: Pantographs & Wires or Create: Electro Energetics). Only applies to track placed from now on.
+	overheadWires = false
+	#Minimum distance between two branch-line sea bridges, in blocks. Larger = fewer sea bridges.
+	# Default: 3000
+	# Range: 500 ~ 20000
+	seaCrossingSpacing = 3000
+
+#When the network around players is computed.
+[Scanning]
+	#Radius around players in which the network is planned, in blocks. Larger = lines planned further ahead, slower scans.
+	# Default: 30000
+	# Range: 2000 ~ 100000
+	precomputeRadius = 15000
+	#Distance a player must travel before the area around them is scanned again, in blocks. Smaller = more frequent scans.
+	# Default: 5000
+	# Range: 1000 ~ 50000
+	rescanDistance = 5000
+
+#Speed against quality of scans and route searches.
+[Performance]
+	#Threads used by scans and route searches. 0 = automatic. Read at startup.
+	# Default: 0
+	# Range: 0 ~ 256
+	backgroundThreads = 0
+	#Read the terrain ahead of route searches on the background threads. Faster, same routes.
+	warmSearchTerrain = true
+	#Keep the first complete route found instead of searching for a cheaper one. Much faster, routes noticeably less good.
+	stopAtFirstMeet = false
+	#End the search for a cheaper route sooner. Faster, routes now and then slightly worse.
+	fasterSearchStop = true
+	#Let routes hold a steady grade instead of only following the terrain. Smoother climbs, slower search.
+	verticalCandidates = true
+	#Route lines round structures other than villages. Off = faster first scan.
+	avoidStructures = true
+	#Check villages and structures through the game's full structure generation step, so mods that move or remove structures there are followed. Streams Reflowing does, and waits there while it plans its streams: about 12 s per village instead of 0.2 s.
+	#Off = the check runs vanilla's own steps directly (jigsaw start, biome test, assembly), the same result without such mods; with one, a few villages it would move are planned where vanilla puts them (2 in 57 with Streams Reflowing).
+	exactStructureChecks = false
+	#Find every village by its starting piece alone (milliseconds), plan the lines from those, and lay out in full only the villages a line stops at or passes near. On: much faster scans; lines are planned from where each village starts, at the ground's height there.
+	#Off = every village is laid out in full first and lines are planned from its exact footprint and station sites (the network differs; a change takes effect for villages not checked yet).
+	twoPhaseVillages = true
+	#Check other structures only near the lines' corridors, drawing the corridors again with what was found until nothing new comes near (the same corridors as checking them all). Off = every structure of the scanned area is checked first.
+	structuresNearLines = true
+
+#How routes are searched. Changes only apply to routes computed afterwards.
+[Pathfinding]
+	#Size of a pathfinding cell, in blocks. Larger = faster search, coarser routes.
+	# Default: 64
+	# Range: 16 ~ 256
+	step = 64
+	#Most height the track may gain or lose per cell, in blocks (the steepest grade).
+	# Default: 2
+	# Range: 1 ~ 32
+	slopeThreshold = 2
+	#Discount when a route alternates between short cuts and fills, so it follows steep slopes instead of long tunnels or viaducts. 0 = off.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	terrainHugDiscount = 0.5
+	#Cost each time a route switches between climbing and descending. Higher = steadier grades.
+	# Default: 150.0
+	# Range: 0.0 ~ 10000.0
+	gradeReversalPenalty = 150.0
+	#Cost of a change of grade. Higher = steady climbs instead of steps.
+	# Default: 40.0
+	# Range: 0.0 ~ 1000.0
+	gradeChangePenalty = 40.0
+	#Most the track may be raised or lowered to smooth out stepped climbs, in blocks. 0 = off.
+	# Default: 2
+	# Range: 0 ~ 16
+	gradeSmoothingMaxShift = 2
+	#Cells either side of a change of grade that it is smoothed over. Larger = longer, steadier grades.
+	# Default: 2
+	# Range: 1 ~ 8
+	gradeSmoothingReach = 2
+	#Cost per cell of village a route passes through. Routes go around villages whenever they can.
+	# Default: 4000.0
+	# Range: 0.0 ~ 1000000.0
+	villageCrossPenalty = 4000.0
+	#Cost per cell of another structure a route passes through. 0 = structures are ignored.
+	# Default: 2000.0
+	# Range: 0.0 ~ 1000000.0
+	structureCrossPenalty = 2000.0
+	#Minimum height difference where two tracks cross, in blocks. Grows with tunnel height.
+	# Default: 12
+	# Range: 4 ~ 64
+	crossingClearance = 12
+	#Keep each branch line's route search within two cells of the corridor planned across the land between its stations. Off = the search may take any way in a wide band around the planned line. Main lines always keep to their corridor.
+	followCorridors = false
+	#Height of sea bridge decks above sea level, in blocks.
+	# Default: 30
+	# Range: 0 ~ 64
+	waterClearanceOcean = 30
+	#Preferred track height above rivers and deep inland water, in blocks.
+	# Default: 10
+	# Range: 0 ~ 64
+	waterClearanceRiver = 10
+	#Always cross rivers on a bridge, however shallow. Off = only water deeper than 2 blocks is bridged.
+	riverBridges = true
+	#Cost per block the track sits below the preferred height over water. Higher = bridges climb more to clear the water.
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	waterClearancePenaltyPerBlock = 2.0
+	#Extra cost of track over water. Higher = routes prefer land detours to long crossings.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	waterCrossFraction = 0.5
+	#Longest bridge over deep water away from sea crossings, in cells. 0 = unlimited.
+	# Default: 12
+	# Range: 0 ~ 128
+	bridgeMaxSegments = 12
+	#Bridges over deep water run straight, except within this many cells of a station. 0 = always straight.
+	# Default: 4
+	# Range: 0 ~ 16
+	waterTurnStartSegments = 4
+	#Where a line splits in two, also link the two branches with a curve, so trains can run between all three directions.
+	junctionTriangles = false
+
+#Station layout and how lines reach it.
+[Stations]
+	#Let routes run through stations along their platforms instead of going around them.
+	stationPassThrough = true
+	#Straight track kept at each end of a station's platforms, in blocks.
+	# Default: 16
+	# Range: 4 ~ 64
+	stationEndClearance = 16
+	#Most pathfinding cells a station may span. Station designs too long for this are not used.
+	# Default: 3
+	# Range: 1 ~ 5
+	stationMaxCells = 3
+	#Most ground above a station that is dug away, in blocks. Where the hill is higher, that part of the station is built as a tunnel.
+	# Default: 8
+	# Range: 0 ~ 48
+	stationCutMaxHeight = 8
+	#On two-track lines, add a crossover at each end of two-track stations so trains can switch tracks.
+	stationCrossover = true
+	#Give stations on single-track lines two tracks, so trains can pass each other there. Applies to stations not chosen yet.
+	passingStations = false
+	#Build station buildings. Off = bare platforms. Applies to stations not chosen yet.
+	stationBuildings = true
+
+#Track laying and the corridor around it.
+[Track]
+	#Track material id. auto = dark_oak with Steam 'n' Rails, andesite without. Only applies to track placed from now on.
+	trackMaterial = "auto"
+	#Track gauge. NARROW and WIDE need Steam 'n' Rails. Fixed per world when it is first loaded.
+	#Allowed Values: STANDARD, NARROW, WIDE
+	trackGauge = "STANDARD"
+	#Lay curves as wide as possible, like Create's track placement with sprint (Left Ctrl) held. Off = Create's standard curves.
+	maximiseTurns = true
+	#On two-track lines: distance from the line's centre to each track, in blocks.
+	# Default: 2
+	# Range: 2 ~ 6
+	dualTrackOffset = 2
+	#Free space beside the outer rails, in blocks. Sets the width of cuttings, tunnels, bridge decks and ballast, and where catenary masts and added station blocks stand: on its outermost block, never nearer than 3 blocks to the rails. The space between the two tracks is Dual Track Offset.
+	# Default: 2
+	# Range: 0 ~ 9
+	sideClearance = 2
+	#Extra width beyond the corridor where trees and plants are removed, in blocks.
+	# Default: 2
+	# Range: 0 ~ 8
+	vegetationClearWidth = 2
+
+#Create train signals.
+[Signals]
+	#Place train signals at stations, and along two-track lines and their junctions. Only applies to track placed from now on.
+	signals = true
+	#Signal look. AUTO and SEMAPHORE: a Steam 'n' Rails semaphore if installed, otherwise a nixie tube. NIXIE: nixie tube. CREATE: the signal block alone.
+	#Allowed Values: AUTO, CREATE, SEMAPHORE, NIXIE
+	signalStyle = "AUTO"
+	#Distance between signals on two-track lines, in cells.
+	# Default: 4
+	# Range: 1 ~ 64
+	signalSpacingCells = 4
+	#Trains keep right on dual-track lines. Off = keep left.
+	signalRightHandTraffic = false
+	#How far below the tunnel ceiling hanging semaphores hang, in blocks. They hang lower where trains or wires need room.
+	# Default: 2
+	# Range: 1 ~ 8
+	hangingSemaphoreTopOffset = 2
+
+#Overhead catenary. Needs Create: Pantographs & Wires or Create: Electro Energetics.
+[OverheadWires]
+	#Which mod's catenary to build. AUTO = Pantographs & Wires when installed, else Electro Energetics.
+	#Allowed Values: AUTO, PANTOGRAPHS_AND_WIRES, ELECTRO_ENERGETICS
+	catenaryMod = "AUTO"
+	#Height of the contact wire above the track, in blocks. Only applies to track placed from now on.
+	# Default: 6
+	# Range: 4 ~ 10
+	contactWireHeight = 6
+	#Longest distance between two masts on straight track, in blocks. Curves get closer masts.
+	# Default: 32
+	# Range: 8 ~ 64
+	mastSpacing = 32
+	#Pantographs & Wires mast block to use.
+	mastBlock = "pantographsandwires:h_beam_mast_galvanized"
+	#Pole the Electro Energetics catenary holders hang from.
+	poleBlock = "electroenergetics:concrete_pole"
+
+#Open cuttings through hills.
+[Cuttings]
+	#Extra height cleared above the track in cuttings, in blocks.
+	# Default: 2
+	# Range: 0 ~ 8
+	cutExtraHeight = 2
+	#Steepness of cutting sides, in blocks across per block up (1.0 = 45 degrees, 2.0 = gentler).
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	cutSlope = 1.0
+	#Widest a cutting side may slope out, in blocks. Beyond that a retaining wall is built.
+	# Default: 10
+	# Range: 2 ~ 24
+	cutMaxWidth = 10
+	#Tallest retaining wall in a cutting, in blocks.
+	# Default: 12
+	# Range: 2 ~ 32
+	retainingWallMaxHeight = 12
+
+#Tunnel bores and portals.
+[Tunnels]
+	#Main block of tunnel linings and portal facades. Only applies to tunnels built from now on.
+	tunnelMainBlock = "minecraft:stone_bricks"
+	#Damaged block mixed into the lining and facades (tunnelWeathering). Empty = none.
+	tunnelDamagedBlock = "minecraft:cracked_stone_bricks"
+	#Mossy block growing toward the foot of the lining and facades (tunnelWeathering). Empty = none.
+	tunnelMossyBlock = "minecraft:mossy_stone_bricks"
+	#Keystone over the crown of a portal facade. Empty = the main block.
+	tunnelKeystoneBlock = "minecraft:chiseled_stone_bricks"
+	#Slab of a portal facade's string course and cap. Empty = the main block.
+	tunnelSlabBlock = "minecraft:stone_brick_slab"
+	#Amount of damaged and mossy blocks in the lining and facades. 0 = none.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	tunnelWeathering = 1.0
+	#Build a masonry facade at tunnel entrances.
+	tunnelPortalFacade = true
+	#Light tunnels with the tunnel light block. Only applies to tunnels built from now on.
+	tunnelLights = true
+	#Light block of tunnels. Empty = Railways Untold's lighting block.
+	tunnelLightBlock = "minecraft:torch"
+	#Close tunnels off from the caves they cross. Off = tunnels open onto caves. Only applies to tunnels built from now on.
+	tunnelSealCaves = false
+	#Extra interior height of tunnels, in blocks.
+	# Default: 1
+	# Range: 0 ~ 8
+	tunnelExtraHeight = 1
+	#Shortest tunnel, in blocks. Shorter ones are dug as open cuttings.
+	# Default: 16
+	# Range: 0 ~ 64
+	tunnelMinLength = 16
+	#Two tunnels closer than this are joined into one, in blocks.
+	# Default: 24
+	# Range: 0 ~ 64
+	tunnelMergeGap = 24
+
+#Ground built up under the track.
+[Embankments]
+	#Build embankments that blend into the surrounding terrain. Off = Railways Untold's plain fill.
+	naturalEmbankments = true
+	#Steepness of embankment sides, in blocks across per block down (1.0 = 45 degrees).
+	# Default: 1.5
+	# Range: 1.0 ~ 4.0
+	embankmentSlope = 1.5
+	#Widest an embankment side may spread, in blocks. Beyond that a retaining wall is built.
+	# Default: 8
+	# Range: 2 ~ 16
+	embankmentMaxWidth = 8
+	#Build masonry retaining walls where the ground is too steep for a slope, beside embankments and cuttings.
+	retainingWalls = true
+
+#Where lines cross the sea.
+[Sea]
+	#Water narrower than this, in blocks, is bridged wherever a line meets it. Wider water is only crossed at sea crossings.
+	# Default: 256
+	# Range: 128 ~ 2048
+	freeCrossingWidth = 256
+	#Longest sea crossing built as a bridge, in blocks. Longer ones are undersea tunnels, on main lines only.
+	# Default: 2000
+	# Range: 256 ~ 8000
+	seaBridgeMaxLength = 2000
+	#Main lines cross the sea by an undersea tunnel where a bridge would be too long. Off = such crossings are not built.
+	underseaTunnels = true
+	#A sea crossing is left out where land joins its two shores within this many times its length. Higher = fewer crossings.
+	# Default: 4.0
+	# Range: 1.0 ~ 8.0
+	crossingDetourRatio = 4.0
+	#Water narrower than this share of a sea crossing's width counts as part of the way round it.
+	# Default: 0.75
+	# Range: 0.1 ~ 1.0
+	crossingNarrowerShare = 0.75
+
+#Bridges and arch viaducts.
+[Bridges]
+	#Height above the ground from which the track is carried on a bridge, in blocks.
+	# Default: 5
+	# Range: 1 ~ 64
+	bridgeMinGap = 5
+	#Build masonry arch viaducts under bridges. Off = Railways Untold's plain piers.
+	bridgeArches = true
+	#Main block of bridges and retaining walls. Only applies to bridges and walls built from now on.
+	bridgeMainBlock1 = "minecraft:stone_bricks"
+	#Stairs of main block 1, for the arch curves and the cornice. Empty = plain blocks there.
+	bridgeMainBlock1Stairs = "minecraft:stone_brick_stairs"
+	#Main block 2: rougher stone patched in everywhere.
+	bridgeMainBlock2 = "minecraft:cobblestone"
+	#Stairs of main block 2.
+	bridgeMainBlock2Stairs = "minecraft:cobblestone_stairs"
+	#Damaged block 1: sprinkled everywhere.
+	bridgeDamagedBlock1 = "minecraft:cracked_stone_bricks"
+	#Stairs of damaged block 1. Empty = main block 1's stairs.
+	bridgeDamagedBlock1Stairs = ""
+	#Damaged block 2: worn plain stone, sprinkled more thinly.
+	bridgeDamagedBlock2 = "minecraft:stone"
+	#Stairs of damaged block 2.
+	bridgeDamagedBlock2Stairs = "minecraft:stone_stairs"
+	#Mossy block 1: grows in on the lower part of the masonry, more toward the ground.
+	bridgeMossyBlock1 = "minecraft:mossy_stone_bricks"
+	#Stairs of mossy block 1.
+	bridgeMossyBlock1Stairs = "minecraft:mossy_stone_brick_stairs"
+	#Mossy block 2: grows in with mossy block 1, mostly at the very foot.
+	bridgeMossyBlock2 = "minecraft:mossy_cobblestone"
+	#Stairs of mossy block 2.
+	bridgeMossyBlock2Stairs = "minecraft:mossy_cobblestone_stairs"
+	#Top block: dressed stone mixed into the top of the masonry, fading out below.
+	bridgeTopBlock = "minecraft:polished_andesite"
+	#Stairs of the top block.
+	bridgeTopBlockStairs = "minecraft:polished_andesite_stairs"
+	#Amount of the other palette blocks mixed into main block 1. 0 = none.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	bridgeWeathering = 1.0
+	#Build a railing along both edges of stone bridge decks. Off = open deck edges. Only applies to bridges built from now on.
+	bridgeRailing = true
+	#Block of the bridge railing.
+	bridgeRailingBlock = "minecraft:stone_brick_wall"
+	#Light stone bridges with the bridge light block. Only applies to bridges built from now on.
+	bridgeLights = false
+	#Light block of bridges. Empty = no lights.
+	bridgeLightBlock = "minecraft:lantern"
+	#Distance between bridge lights along the deck, in blocks.
+	# Default: 16
+	# Range: 2 ~ 64
+	bridgeLightSpacing = 16
+	#Run a stair cornice under the deck edge (straight bridges only).
+	archCornice = true
+	#Distance between piers, in blocks, when Arch Span Per Height is 0.
+	# Default: 24
+	# Range: 6 ~ 96
+	archSpan = 24
+	#Arch span as a multiple of its height, so arches fit the valley. 0 = fixed Arch Span.
+	# Default: 1.4
+	# Range: 0.0 ~ 3.0
+	archSpanPerHeight = 1.4
+	#Narrowest arch, in blocks.
+	# Default: 10
+	# Range: 6 ~ 32
+	archSpanMin = 10
+	#Widest arch over land, in blocks.
+	# Default: 64
+	# Range: 12 ~ 96
+	archSpanMax = 64
+	#How strongly tall piers are avoided. Higher = piers move to shallower ground.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	archPierHeightCost = 1.0
+	#Minimum pier thickness, in blocks.
+	# Default: 3
+	# Range: 1 ~ 8
+	archPierThickness = 3
+	#Pier thickness = span / this. Lower = thicker piers.
+	# Default: 8
+	# Range: 4 ~ 24
+	archPierSpanRatio = 8
+	#Arch height as a fraction of its span (0.5 = semicircle).
+	# Default: 0.5
+	# Range: 0.1 ~ 0.6
+	archRise = 0.5
+	#Minimum masonry rows above the top of an arch.
+	# Default: 2
+	# Range: 1 ~ 5
+	archCrownThickness = 2
+	#Masonry rows above an arch = span / this. Lower = thicker deck.
+	# Default: 12
+	# Range: 4 ~ 32
+	archCrownSpanRatio = 12
+	#Height of one tier of stacked arches, in blocks. 0 = always a single tier.
+	# Default: 0
+	# Range: 0 ~ 64
+	archTierHeight = 0
+	#Widest span over deep water, in blocks, so boats can pass. 0 = off.
+	# Default: 124
+	# Range: 0 ~ 160
+	archNavigationSpan = 124
+	#Height of the wide water arches as a fraction of their span (Water Span Style ARCH).
+	# Default: 0.15
+	# Range: 0.1 ~ 0.6
+	archNavigationRise = 0.15
+	#Masonry rows above the wide water arches (Water Span Style ARCH).
+	# Default: 2
+	# Range: 1 ~ 10
+	archNavigationCrownThickness = 2
+	#How a bridge spans deep water. STEEL: steel girders on stone piers. ARCH: a wide, flat masonry arch.
+	#Allowed Values: STEEL, ARCH
+	waterSpanStyle = "STEEL"
+	#Deck of the steel spans.
+	steelDeckBlock = "create:industrial_iron_block"
+	#Chords, posts and cross-beams of the steel spans.
+	steelGirderBlock = "create:metal_girder"
+	#Lattice between the chords of the steel girders.
+	steelLatticeBlock = "minecraft:iron_bars"
+	#Where a steel span meets the stone arches or the shore, build a broad pier rising into towers on both sides of the track.
+	steelPortalPiers = true
+
+#Tools for testing. Leave off for normal play.
+[Debug]
+	#Show detailed scan and pathfinding messages in chat, and log slow server ticks.
+	debug = false
+	#Outline pathfinding cells with particles.
+	debugCellRenderer = false

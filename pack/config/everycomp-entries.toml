@@ -1,0 +1,285 @@
+		[types.cake.createaddition]
+			chocolate_cake = true
+			honey_cake = true
+
+		[types.lantern.supplementaries]
+			redstone_lantern = true
+
+		[types.wood_type.biomesoplenty]
+			fir = true
+			pine = true
+			maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.wood_type.burnt]
+			smoldering_bamboo = true
+
+		[types.wood_type.cataclysm]
+			chorus = true
+
+		[types.wood_type.quark]
+			azalea = true
+			ancient = true
+			blossom = true
+
+		[types.wood_type.domum_ornamentum]
+			cactus = true
+			cactus_extra = true
+
+		[types.wood_type.vinery]
+			dark_cherry = true
+
+		[types.wood_type.spawn]
+			rotten = true
+			date = true
+
+		[types.leaves_type.biomesoplenty]
+			null = true
+			origin = true
+			flowering_oak = true
+			cypress = true
+			snowblossom = true
+			rainbow_birch = true
+			fir = true
+			pine = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.leaves_type.burnt_dt]
+			burnt = true
+			smoldering = true
+			smoldering_oak = true
+			smoldering_acacia = true
+			smoldering_birch = true
+			smoldering_cherry = true
+			smoldering_dark_oak = true
+			smoldering_jungle = true
+			smoldering_mangrove = true
+			smoldering_spruce = true
+			dynamic_smoldering_soul = true
+			dynamic_burnt_soul = true
+
+		[types.leaves_type.dtbop]
+			yellow_maple = true
+			willow = true
+			umbran = true
+			spruce_undergrowth = true
+			spruce_twiglet = true
+			spruce_poplar = true
+			sparse_oak = true
+			sparse_acacia = true
+			snowblossom_twiglet = true
+			snowblossom = true
+			red_maple = true
+			redwood = true
+			rainbow_birch = true
+			poplar = true
+			pine = true
+			palm = true
+			orange_maple = true
+			oak_twiglet = true
+			mega_dark_oak = true
+			maple_twiglet = true
+			mangrove_twiglet = true
+			mahogany = true
+			magic_poplar = true
+			jungle_twiglet = true
+			jacaranda = true
+			hellbark_bush = true
+			hellbark = true
+			flowering_oak_undergrowth = true
+			flowering_oak = true
+			fir = true
+			dying = true
+			dark_poplar = true
+			dark_oak_twiglet = true
+			cypress_willow = true
+			cherry_twiglet = true
+			aspen = true
+			acacia_undergrowth = true
+			acacia_twiglet = true
+
+		[types.leaves_type.dtquark]
+			warm_blossom = true
+			sunny_blossom = true
+			serene_blossom = true
+			frosty_blossom = true
+			flowering_azalea = true
+			fiery_blossom = true
+			azalea = true
+			ancient = true
+
+		[types.leaves_type.quark]
+			ancient = true
+			blue_blossom = true
+			lavender_blossom = true
+			orange_blossom = true
+			yellow_blossom = true
+			red_blossom = true
+
+		[types.leaves_type.vinery]
+			grapevine = true
+			dark_cherry = true
+			apple = true
+
+		[types.leaves_type.spawn]
+			date = true
+
+		[types.crystal_type.biomesoplenty]
+			rose_quartz = true
+
+		[types.metal_type.aquaculture]
+			neptunium = true
+
+		[types.metal_type.cataclysm]
+			witherite = true
+			enderite = true
+			ignitium = true
+			ancient_metal = true
+			cursium = true
+			black_steel = true
+
+		[types.metal_type.create]
+			zinc = true
+			brass = true
+
+		[types.metal_type.createaddition]
+			electrum = true
+
+		[types.stone_type.biomesoplenty]
+			black_sandstone = true
+			orange_sandstone = true
+			white_sandstone = true
+			brimstone = true
+
+		[types.stone_type.burnt]
+			sooty_stone = true
+
+		[types.stone_type.create]
+			limestone = true
+			asurine = true
+			crimsite = true
+			ochrum = true
+			veridium = true
+			scoria = true
+			scorchia = true
+
+		[types.stone_type.naturalist]
+			shellstone = true
+
+		[types.stone_type.quark]
+			soul_sandstone = true
+			limestone = true
+			jasper = true
+			shale = true
+			myalite = true
+			permafrost = true
+
+		[entries.wood_type.create]
+			window_pane = true
+			window = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true
+
+		[entries.wood_type.quark]
+			vertical_planks = true
+			post = true
+			chest = true
+			stripped_post = true
+			ladder = true
+			trapped_chest = true
+			bookshelf = true
+			hollow_log = true
+			vertical_slab = true
+
+		[entries.leaves_type.quark]
+			hedge = true
+			leaf_carpet = true
+
+		[entries.metal_type.create]
+			table_cloth = true
+			tile_slab = true
+			encased_large_cogwheel = true
+			door = true
+			ornate_window = true
+			ladder = true
+			sheet = true
+			ornate_window_pane = true
+			valve_handle = true
+			scaffolding = true
+			shingle_slab = true
+			shingle_stairs = true
+			encased_shaft = true
+			belt_funnel = true
+			encased_cogwheel = true
+			tiles = true
+			funnel = true
+			shingles = true
+			tile_stairs = true
+			casing = true
+
+		[entries.metal_type.minecraft]
+			nugget = true
+
+		[entries.stone_type.create]
+			small_brick_wall = true
+			table_cloth = true
+			cut_wall = true
+			small_bricks = true
+			ladder = true
+			scaffolding = true
+			encased_shaft = true
+			belt_funnel = true
+			cut = true
+			polished_cut = true
+			small_brick_slab = true
+			layered = true
+			cut_brick_wall = true
+			pillar = true
+			cut_stairs = true
+			cut_brick_stairs = true
+			alloy = true
+			encased_large_cogwheel = true
+			door = true
+			cut_brick_slab = true
+			polished_cut_slab = true
+			small_brick_stairs = true
+			cut_bricks = true
+			polished_cut_stairs = true
+			encased_cogwheel = true
+			polished_cut_wall = true
+			bars = true
+			cut_slab = true
+			funnel = true
+			casing = true
+
+		[entries.stone_type.quark]
+			polished_vertical_slab = true
+			pillar = true
+			vertical_slab = true
+
+		[entries.mud_type.quark]
+			carved_bricks = true
+			pillar = true
+			brick_lattice = true

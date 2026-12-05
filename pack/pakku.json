@@ -1,0 +1,1024 @@
+{
+    "name": "GenCraft - Terra Viva",
+    "version": "0.0.3",
+    "overrides": [
+        "config",
+        "defaultconfigs",
+        "kubejs",
+        "scripts",
+        "datapacks",
+        "moonlight-global-datapacks",
+        "data"
+    ],
+    "server_overrides": [
+        "neoforge-installer.jar",
+        "start-server.sh",
+        "SERVER-README.txt"
+    ],
+    "client_overrides": [
+        "shaderpacks/*.txt"
+    ],
+    "projects": {
+        "522992": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "419699": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1451998": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "532127": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "527361": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1415721": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1134260": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "1397967": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1619127": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1219053": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "60028": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "523860": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "453763": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "919759": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1723034": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1254143": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "961988": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1533137": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "605375": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "351264": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1128055": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "1601238": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "688768": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "698309": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "1597849": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "549225": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "429235": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "856996": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1119511": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1012211": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "245506": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "559312": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "442508": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1452982": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "238891": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "342584": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "448233": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "410295": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "388172": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "896746": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "580689": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "1246320": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "667299": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "935694": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1015100": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "686911": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1308987": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "238222": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1164949": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1470432": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "323976": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1088877": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "661293": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "390717": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "485681": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "309516": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "790626": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "455585": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "348521": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1818318": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "404465": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1232975": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1597536": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "535489": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1385248": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "533097": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "591388": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "568563": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "237746": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "416089": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1580789": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "915902": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "570354": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1010066": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "639842": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "351473": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1207005": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "610844": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1236964": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1743716": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1245453": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1216624": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "422301": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "289412": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "951221": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "385587": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "361276": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1083780": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1606434": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1414670": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "455508": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "714059": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "252818": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "940057": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1605113": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1163800": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "440897": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "450659": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1139352": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "511770": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "484954": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "220318": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "361579": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "570073": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "630104": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1730768": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "298744": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1395945": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1149272": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "835847": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1734204": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "439890": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1001031": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1104882": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "237749": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1591821": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1204890": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "470193": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "309927": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "900364": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1301705": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "231095": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1091339": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1577440": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1101501": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "391701": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "228525": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "889079": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1546143": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "622967": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "333287": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "827507": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1087831": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "895618": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1305044": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "840254": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "871755": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1281029": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "626761": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "658587": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "324717": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1154622": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1712608": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "964194": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "618298": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1023259": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "291874": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1277025": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1152732": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "1326434": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1799135": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1415723": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1214728": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "955399": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1515841": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1482775": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "628539": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "519759": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "433760": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1337294": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "561885": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "882310": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "889722": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "659674": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "256717": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1550190": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "551586": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "495476": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "960209": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1689768": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "243121": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1082085": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "813608": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1367332": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "638111": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "890127": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "289529": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "949158": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "452299": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "508933": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1142875": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1269169": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "704465": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "561625": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "628972": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "412082": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "574409": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1163206": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "548115": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "303278": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "676721": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1015096": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1001614": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "520110": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1215753": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1580189": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1515836": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1285307": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "844662": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1729578": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "335493": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "326652": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1794591": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "240630": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1015114": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1015112": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "398521": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "306549": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1015123": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "345298": {
+            "side": "SERVER",
+            "update_strategy": "NONE"
+        },
+        "410743": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1288843": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "360438": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1551232": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1505834": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1683945": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1312687": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1220460": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "974855": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1470590": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "363703": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "968398": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1015115": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "686836": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "394468": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1742967": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "478155": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "965702": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "499980": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "661376": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "968868": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "815548": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "817709": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "627986": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1351997": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1312371": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1657611": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1289099": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1182393": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1645653": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "417645": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "328085": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "936015": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1506251": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
+        "1722212": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "367706": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "1550279": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "386753": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "938643": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        },
+        "404468": {
+            "side": "BOTH",
+            "update_strategy": "NONE"
+        }
+    },
+    "export_server_side_projects_to_client": true
+}

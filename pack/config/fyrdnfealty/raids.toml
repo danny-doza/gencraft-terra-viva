@@ -1,0 +1,116 @@
+# Players raiding colonies.
+[Raids]
+	# Town Hall level a colony needs to raid or be raided. 1 means any built Town Hall.
+	# Default: 1
+	# Range: 1 ~ 5
+	RaidMinTownHallLevel = 1
+	# Seconds between calling a raid and the fighting. The colony is warned at once. The raider has to
+	# stay inside the colony.
+	# Default: 60
+	# Range: 60 ~ 600
+	RaidPrepSeconds = 60
+	# Minutes a raid lasts at most.
+	# Default: 5
+	# Range: 1 ~ 1440
+	MaxRaidDurationMinutes = 5
+	# Minutes a player waits after a raid before raiding again.
+	# Default: 120
+	# Range: 1 ~ 1440
+	RaidGracePeriodMinutes = 120
+	# Minutes a colony that lost loot is safe from raids. 0 turns it off.
+	# Default: 360
+	# Range: 0 ~ 10080
+	RaidTargetProtectionMinutes = 360
+	# Colonies can be raided while their owner is offline. Only used when RequireMembersOnline in
+	# general.toml is off.
+	# Default: true
+	AllowOfflineRaids = true
+	# Most players in one raid, the raider included. 1 turns group raids off. Each extra player gives the
+	# colony more militia.
+	# Default: 4
+	# Range: 1 ~ 10
+	RaidPartySize = 4
+
+# What a raider takes, and what a raider loses by dying.
+["Raid Loot"]
+	# Loot grows with the share of defenders killed, up to MaxRaidTaxPercentage. When off, loot grows over
+	# time using RaidTaxIntervalSeconds and RaidTaxPercentages.
+	# Default: true
+	TaxStealPerGuardKilled = true
+	# Most of a colony's stored tax one raid can take. A colony with no defenders loses this much.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	MaxRaidTaxPercentage = 0.25
+	# Seconds per loot step when TaxStealPerGuardKilled is off.
+	# Default: 60
+	# Range: 5 ~ 3600
+	RaidTaxIntervalSeconds = 60
+	# Share of stored tax added at each step when TaxStealPerGuardKilled is off. The total is scaled by
+	# the share of guards killed.
+	RaidTaxPercentages = [0.05, 0.1, 0.15, 0.25]
+	# Share of a raider's money lost when defenders kill them.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	RaidPenaltyPercentage = 0.25
+	# Share of a killed raider's money paid to the colony, for its owner and officers to claim.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	RaidDefenseRewardPercentage = 0.15
+
+# Lower tax for a colony after it is raided.
+["Raid Aftermath"]
+	# Tax cut after being raided. 0.25 means 25% less.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	RaidPenaltyTaxReductionPercent = 0.25
+	# Hours the cut lasts.
+	# Default: 24
+	# Range: 1 ~ 168
+	RaidPenaltyDurationHours = 24
+	# Cost to end the cut early, as a share of stored tax. 0.1 means 10%.
+	# Default: 0.1
+	# Range: 0.0 ~ 2.0
+	RaidRepairCostPercent = 0.1
+
+# How colonies fight back against raids.
+["Colony Defense"]
+	# Citizens take up arms to defend their colony during a raid.
+	# Default: true
+	EnableCitizenMilitia = true
+	# Share of citizens that join the militia. 0.3 means 30%.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	MilitiaConversionPercentage = 0.3
+	# Guards get Resistance during raids.
+	# Default: true
+	EnableGuardResistanceDuringRaids = true
+	# Resistance level guards get. 0 turns it off.
+	# Default: 2
+	# Range: 0 ~ 255
+	GuardResistanceLevel = 2
+	# Every citizen gets the Resistance, not just guards.
+	# Default: false
+	ApplyResistanceToCitizens = false
+
+# Raids started by mobs that walk into a colony.
+["Entity Raids"]
+	# Mobs from EntityRaidWhitelist can start raids.
+	# Default: false
+	EnableEntityRaids = false
+	# Mobs that can start raids, like minecraft:pillager.
+	EntityRaidWhitelist = ["minecraft:pillager"]
+	# Mobs needed near a colony to start a raid.
+	# Default: 1
+	# Range: 1 ~ 50
+	EntityRaidThreshold = 1
+	# Minutes between mob raids on the same colony.
+	# Default: 30
+	# Range: 1 ~ 1440
+	EntityRaidCooldownMinutes = 30
+	# Write mob raid details to the log.
+	# Default: false
+	EnableEntityRaidDebug = false
+	# How much is logged: 1 main events, 2 more detail, 3 everything.
+	# Default: 1
+	# Range: 1 ~ 3
+	EntityRaidDebugLevel = 1

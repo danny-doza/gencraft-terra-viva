@@ -1,0 +1,4 @@
+#The railway on JourneyMap and Xaero's maps.
+[MapMods]
+	#Show the track not built yet on the map mods, with Create's train map (which shows the built track). Off = built track only. The toggle under Create's on the fullscreen maps flips it.
+	showPlannedTrack = true

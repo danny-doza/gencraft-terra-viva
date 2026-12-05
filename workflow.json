@@ -1,0 +1,36 @@
+{
+  "name": "GenCraft - Terra Viva",
+  "project_url": "https://www.curseforge.com/minecraft/modpacks/gencraft-terra-viva",
+  "project_id": 1853808,
+  "source_guid": "2e7d227d-fafb-4e0b-b8f5-5458cc619dd0",
+  "shared_folders": [
+    "config",
+    "defaultconfigs",
+    "kubejs",
+    "scripts",
+    "datapacks",
+    "moonlight-global-datapacks",
+    "data"
+  ],
+  "client_folders": [],
+  "side_overrides": {
+    "1101501": "CLIENT",
+    "1742967": "CLIENT"
+  },
+  "excluded_paths": [
+    "**/cache/**",
+    "**/.cache/**",
+    "**/caches/**",
+    "**/tmp/**",
+    "**/tmp-client/**",
+    "**/logs/**",
+    "**/*.tmp",
+    "**/*.log",
+    "config/sodium-fingerprint.json",
+    "config/voicechat/username-cache.json",
+    "config/voicechat/player-volumes.properties",
+    "config/roadweaver/structure_cache_*.json",
+    "config/livinghorizon/impostors/**",
+    "data/fabricDefaultResourcePacks.dat"
+  ]
+}

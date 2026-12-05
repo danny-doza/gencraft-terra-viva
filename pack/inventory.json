@@ -1,0 +1,2252 @@
+[
+  {
+    "projectID": 522992,
+    "fileID": 7541336,
+    "name": "BlockUI",
+    "path": "mods/blockui-1.0.209-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "eec023231b21a606306cac6c588b5b07f51741f5e5bc831dba709d52332b82ab"
+  },
+  {
+    "projectID": 419699,
+    "fileID": 9608861,
+    "name": "Architectury API",
+    "path": "mods/architectury-13.0.12-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0"
+  },
+  {
+    "projectID": 1451998,
+    "fileID": 9930148,
+    "name": "StructureOverlapless",
+    "path": "mods/overlapless-1.21.1-1.5.0.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "61c2cd3d30a4efb2edd550066dfa5c96434faeace3006be834205d3ff0474b28"
+  },
+  {
+    "projectID": 532127,
+    "fileID": 6400660,
+    "name": "Legendary Tooltips [Neo/Forge]",
+    "path": "mods/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "8ba2bc2cb894e48d8e7520d41c72ef7f429659c3ee58b029f4899c760b958493"
+  },
+  {
+    "projectID": 527361,
+    "fileID": 9394376,
+    "name": "Domum Ornamentum",
+    "path": "mods/domum-ornamentum-1.0.237-snapshot-main.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "1c420344edbf2c78837dfa3137a29bb65cffe24c01b5c57df9546c33ae24bb77"
+  },
+  {
+    "projectID": 1415721,
+    "fileID": 7528193,
+    "name": "Alex's Mobs (Unofficial Port)",
+    "path": "mods/alexsmobs-1.22.17.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "6e502855f79e4c9f2a11d560a9b88a3ab295aa378c44b0f0a0dd95f95d0301a6"
+  },
+  {
+    "projectID": 1134260,
+    "fileID": 7920425,
+    "name": "Loot Integrations: L_Ender 's Cataclysm",
+    "path": "mods/lootintegrations_cataclysm-1.2.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "1dae8ffd53e33f2e2b8aef6151308ca0cea434754f0938422a45fd2278ae6538"
+  },
+  {
+    "projectID": 1397967,
+    "fileID": 9037916,
+    "name": "[QAPI] | Quantified API",
+    "path": "mods/quantified api-omni-2.2.4.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "f3c71df7388f25e836ab99703fd641d5521e9f2092934e2033e0a005993363ae"
+  },
+  {
+    "projectID": 1619127,
+    "fileID": 9310178,
+    "name": "Spider Overhaul",
+    "path": "mods/SpiderOverhaul-0.1.0-NeoForge-v1.21.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "e5421e98b6cf4b6ebfbd5c1082995e00f5884c21db981821a6247c44d96c1c9e"
+  },
+  {
+    "projectID": 1219053,
+    "fileID": 10023220,
+    "name": "Particular ✨ Reforged",
+    "path": "mods/particular-1.21.1-NeoForge-1.6.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "545cbee205f133a3a478dd6a37877ca22b8b4b76e5fae622e3ddc84c2941aa3e"
+  },
+  {
+    "projectID": 60028,
+    "fileID": 9426623,
+    "name": "Aquaculture 2",
+    "path": "mods/Aquaculture-1.21.1-2.7.22.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad"
+  },
+  {
+    "projectID": 523860,
+    "fileID": 9436841,
+    "name": "Villager Recruits: Claim and Siege Update!",
+    "path": "mods/recruits-1.21.1-1.15.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "4d36a1832043b3992e6323a7bb6dc0fce7852eed7ddc0bcd22451856a4115b9d"
+  },
+  {
+    "projectID": 453763,
+    "fileID": 9394023,
+    "name": "Fresh Animations",
+    "path": "resourcepacks/FreshAnimations_v1.11.2_1.20.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e"
+  },
+  {
+    "projectID": 919759,
+    "fileID": 8749909,
+    "name": "Create: Dynamic Village",
+    "path": "mods/dynamicvillage-0.9-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "c6bdbf139e7a5fe3f4b065d4966d1866ba0a7eb24c0eece78e25fd3f9a710cdb"
+  },
+  {
+    "projectID": 1723034,
+    "fileID": 9982569,
+    "name": "Block & Board",
+    "path": "mods/blockandboard-neoforge-1.21.1-0.6.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "8211c74005c8e927a199e1335777bd1a6b361d877e4fd4c550044ab0fd1f9d58"
+  },
+  {
+    "projectID": 1254143,
+    "fileID": 9427087,
+    "name": "Colorwheel",
+    "path": "mods/colorwheel-neoforge-1.3.2-mc1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "6f881290ff7f71e36bba189d87c31fb104c668f01aac19ac0d003fac3cc1cd5f"
+  },
+  {
+    "projectID": 961988,
+    "fileID": 6179576,
+    "name": "Aquaculture Delight (A Farmer's Delight Add-on)",
+    "path": "mods/aquaculturedelight-1.2.0-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "0a0565d1a3801b00801ecec70dcb2c240e68bae9a41ffd4ffa6d0365226b9875"
+  },
+  {
+    "projectID": 1533137,
+    "fileID": 9601142,
+    "name": "Create  Deep Seas [BETA]",
+    "path": "mods/create_submarine-3.4.8.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "fbba14e1fd94420903f6515820378fd76eba935edef6914f36faa42db84816ef"
+  },
+  {
+    "projectID": 605375,
+    "fileID": 9804397,
+    "name": "Integrated Dungeons and Structures",
+    "path": "mods/idas-1.14.0-1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "36df60a527352005bbffd851e1e29bd31ab5e6404d5396dda67cf17bc38dd0af"
+  },
+  {
+    "projectID": 351264,
+    "fileID": 9641139,
+    "name": "Kotlin for Forge",
+    "path": "mods/kotlinforforge-5.13.0-all.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+  },
+  {
+    "projectID": 1128055,
+    "fileID": 8913166,
+    "name": "Loot Integrations: Randomized Loot Compatibility",
+    "path": "mods/lootintegrations_vanilla-1.8.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "610660b2be110fbcd27ee246660bda4154589c40daddf3b2033d57b889e9455e"
+  },
+  {
+    "projectID": 1601238,
+    "fileID": 9872657,
+    "name": "Reactions!",
+    "path": "mods/Reactions-neoforge-0.9.3-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "1290c1ddd34e06341fb3662fcac61c568da247c7bf7c52d7f8ff150a238727ad"
+  },
+  {
+    "projectID": 688768,
+    "fileID": 8241347,
+    "name": "Create: Enchantment Industry",
+    "path": "mods/create-enchantment-industry-2.4.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef"
+  },
+  {
+    "projectID": 698309,
+    "fileID": 9509145,
+    "name": "Explorify – Dungeons & Structures",
+    "path": "mods/Explorify-v1.6.6.mod.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77"
+  },
+  {
+    "projectID": 1597849,
+    "fileID": 8507094,
+    "name": "Teal Lib",
+    "path": "mods/teallib-1.3.teal.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "297004b131df16839a09f97ecd703ea20e89937289e5613d3711e385f9377218"
+  },
+  {
+    "projectID": 549225,
+    "fileID": 7530361,
+    "name": "Framework",
+    "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5"
+  },
+  {
+    "projectID": 429235,
+    "fileID": 7524151,
+    "name": "FerriteCore ((Neo)Forge)",
+    "path": "mods/ferritecore-7.0.3-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+  },
+  {
+    "projectID": 856996,
+    "fileID": 8241767,
+    "name": "Cristel Lib",
+    "path": "mods/cristellib-neoforge-1.21.1-3.1.7.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38"
+  },
+  {
+    "projectID": 1119511,
+    "fileID": 7270526,
+    "name": "Pxl's Paths",
+    "path": "mods/paths-1.4.0-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "338975447c19b07eda05288f4e90dec5dda04970739a55d7bdb0316e3b0a7335"
+  },
+  {
+    "projectID": 1012211,
+    "fileID": 8323152,
+    "name": "Yung Structures Addon for Loot Integrations",
+    "path": "mods/lootintegrations_yungs-1.6.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "15e0b2b1a6e538e2e4f14c1fa9fd272e3ea45d74b0e95d50d3f707a7cef9b9be"
+  },
+  {
+    "projectID": 245506,
+    "fileID": 9624268,
+    "name": "MineColonies",
+    "path": "mods/minecolonies-1.1.1420-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "7afee521fbe6787eda14647542e926210eb528a3da79b4729aca08507d92cc9e"
+  },
+  {
+    "projectID": 559312,
+    "fileID": 9760457,
+    "name": "Easy NPC",
+    "path": "mods/easy_npc_bundle-neoforge-1.21.1-7.21.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "859ee0ae025a4e9554e80612dae1f7025f8d0262a2c6914827a6813aa00c9eed"
+  },
+  {
+    "projectID": 442508,
+    "fileID": 7150870,
+    "name": "When Dungeons Arise - Forge!",
+    "path": "mods/DungeonsArise-1.21.1-2.1.68-release.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "7eee1eca7e3b2c6c1bede055934f391ae2e8349ffe33e106f451176d2cfcf0e4"
+  },
+  {
+    "projectID": 1452982,
+    "fileID": 9777751,
+    "name": "Fancy World Animations [FWA]",
+    "path": "mods/fwa-1.21.1-neoforge-1.3.10.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "4a61037c9acdbce7106c7f42c76ff15764bdc782a8b5db11d8995308dd8ea09f"
+  },
+  {
+    "projectID": 238891,
+    "fileID": 9428116,
+    "name": "Dynamic Surroundings",
+    "path": "mods/dynamicsurroundings-neoforge-1.21.1-0.4.9.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "f66eb89c12b366ab9cf44007e59876c56c115766fd0a961d32fa439dd0998f84"
+  },
+  {
+    "projectID": 342584,
+    "fileID": 9754866,
+    "name": "Collective",
+    "path": "mods/collective-1.21.1-8.88.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "4db27de0aca605045ba3a1229b6f7e21ac2bcbb26c70a892f305978f6ba65800"
+  },
+  {
+    "projectID": 448233,
+    "fileID": 9752280,
+    "name": "Entity Culling Fabric/Forge",
+    "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914"
+  },
+  {
+    "projectID": 410295,
+    "fileID": 5453385,
+    "name": "Konkrete",
+    "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd"
+  },
+  {
+    "projectID": 388172,
+    "fileID": 9939003,
+    "name": "GeckoLib",
+    "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee"
+  },
+  {
+    "projectID": 896746,
+    "fileID": 10047749,
+    "name": "Amendments",
+    "path": "mods/amendments-1.21-2.3.5-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "d90e1ba754bd382c43f1a21f48fb9a4825136b7186373106d8d2129f1cfb046a"
+  },
+  {
+    "projectID": 580689,
+    "fileID": 9600289,
+    "name": "Loot Integrations",
+    "path": "mods/lootintegrations-1.21.1-4.9.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "1414d44d0406c0b68861f76a7e4b36809bd1ee46643ca7d3e98b28170da01d89"
+  },
+  {
+    "projectID": 1246320,
+    "fileID": 9797277,
+    "name": "Fowl Play",
+    "path": "mods/fowlplay-1.2.4-1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "cc80a4dacd8a2eb1a948e7b2c8873a4aab7eb9a04fe3cab1ef194d75b813d34e"
+  },
+  {
+    "projectID": 667299,
+    "fileID": 7437845,
+    "name": "YetAnotherConfigLib",
+    "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
+  },
+  {
+    "projectID": 935694,
+    "fileID": 8881073,
+    "name": "Spawn",
+    "path": "mods/spawn-4.0.8-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "705dabdfb29b163500334a08c095b51ea8800db08b6c96ec430c52b30d6d9842"
+  },
+  {
+    "projectID": 1015100,
+    "fileID": 8894736,
+    "name": "YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY]",
+    "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56"
+  },
+  {
+    "projectID": 686911,
+    "fileID": 9165518,
+    "name": "ImmediatelyFast",
+    "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
+  },
+  {
+    "projectID": 1308987,
+    "fileID": 9760380,
+    "name": "Easy NPC: Core",
+    "path": "mods/easy_npc-neoforge-1.21.1-7.21.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "fd39113223d306408a79ba81610a595e43e54e67e12934d39a985e2ca6e69290"
+  },
+  {
+    "projectID": 238222,
+    "fileID": 9393327,
+    "name": "Just Enough Items (JEI)",
+    "path": "mods/jei-1.21.1-neoforge-19.70.0.469.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33"
+  },
+  {
+    "projectID": 1164949,
+    "fileID": 7808552,
+    "name": "Integrated Cataclysm",
+    "path": "mods/integrated_cataclysm-1.0.6+1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "18b71fc9f2cc2541e1f63dcd5862519fc433c6d7270f397e7afd4e08c56c1f1c"
+  },
+  {
+    "projectID": 1470432,
+    "fileID": 8755353,
+    "name": "Railways Untold",
+    "path": "mods/railwaysuntold-1.21.1-neoforge-1.2.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "91ed2c9c3c120e341be9b39cd9665ac3dc8ea1521d609f4e4f3c5632e884e82a"
+  },
+  {
+    "projectID": 323976,
+    "fileID": 7041300,
+    "name": "Better Animations Collection",
+    "path": "mods/BetterAnimationsCollection-v21.1.1-1.21.1-NeoForge.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "24098c81fb0e94d0bab9c4b33b6f776eb7da8320d7647d2c1a6429699a453154"
+  },
+  {
+    "projectID": 1088877,
+    "fileID": 8130121,
+    "name": "Farmers Structures",
+    "path": "mods/FarmersStructures-1.0.6-1.21.1_neoforge.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "6f6203b2bc94c99bb8e43b690e6801a679b53b8a2143bda17be56d51aa60cbce"
+  },
+  {
+    "projectID": 661293,
+    "fileID": 7055149,
+    "name": "SmartBrainLib (Forge/Fabric/Quilt)",
+    "path": "mods/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b"
+  },
+  {
+    "projectID": 390717,
+    "fileID": 9259631,
+    "name": "Starter Kit",
+    "path": "mods/starterkit-1.21.1-9.0.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "b91192429ccafff38a82f9727b1c32191dde2fcc37130caa35afa77c9b1ff35c"
+  },
+  {
+    "projectID": 485681,
+    "fileID": 6383261,
+    "name": "Chunky (Forge/NeoForge)",
+    "path": "mods/Chunky-NeoForge-1.4.23.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274"
+  },
+  {
+    "projectID": 309516,
+    "fileID": 7919197,
+    "name": "Bountiful",
+    "path": "mods/bountiful-neoforge-8.0.0-beta.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "dca5e0af724e3076b3d950b7ec88cf63c509435cf41371a6e1c7c306cb6a7e51"
+  },
+  {
+    "projectID": 790626,
+    "fileID": 9861439,
+    "name": "ModernFix",
+    "path": "mods/modernfix-neoforge-5.28.0-mc1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a"
+  },
+  {
+    "projectID": 455585,
+    "fileID": 7919192,
+    "name": "Kambrik",
+    "path": "mods/kambrik-neoforge-8.0.0-beta.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "a9b14170f2eeb323261c14bf40137ae78920ce2d61d52c85cdccc45bd9f37c2c"
+  },
+  {
+    "projectID": 348521,
+    "fileID": 5729127,
+    "name": "Cloth Config API (Fabric/Forge/NeoForge)",
+    "path": "mods/cloth-config-15.0.140-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+  },
+  {
+    "projectID": 1818318,
+    "fileID": 10029560,
+    "name": "Minecolonies - Fyrd 'N Fealty ",
+    "path": "mods/FyrdNFealty-NeoForge-1.0.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "4ee62c63176f4144c20d313c9fa073ff4a179a0f3519328c93f2259dcee4e9c8"
+  },
+  {
+    "projectID": 404465,
+    "fileID": 9650381,
+    "name": "FTB Library (NeoForge)",
+    "path": "mods/ftb-library-neoforge-2101.1.40.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50"
+  },
+  {
+    "projectID": 1232975,
+    "fileID": 8122033,
+    "name": "Create: Rustic Structures",
+    "path": "mods/create_rustic_structures-1.0.1-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "96fa8fb53efd33586436d3ac411615754a573fe1f0a6d4c11c8b922126fb8fc6"
+  },
+  {
+    "projectID": 1597536,
+    "fileID": 9617457,
+    "name": "Enchanted Fishing Line",
+    "path": "mods/enchanted_fishing_line-1.1.1-neoforge-1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "d14e7cc142316c70742a7fa65794894be0af1269ee0be9adc787c7f1b12e5f8e"
+  },
+  {
+    "projectID": 535489,
+    "fileID": 9279974,
+    "name": "Sound Physics Remastered",
+    "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982"
+  },
+  {
+    "projectID": 1385248,
+    "fileID": 8073660,
+    "name": "[NoCube's] Realm RPG: Treasure Balloons",
+    "path": "mods/realmrpg_balloons-1.0.0-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "6a0e21427f4fadcf793f9c58f0ab49933cb4ec022377894283fc2ec9b371ffb8"
+  },
+  {
+    "projectID": 533097,
+    "fileID": 9344813,
+    "name": "Concurrent Chunk Management Engine",
+    "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "a04533b015e8e4d411d571c081c3ff7b28fb42ab6dea0046a3cde3e54166befd"
+  },
+  {
+    "projectID": 591388,
+    "fileID": 5962249,
+    "name": "Incendium",
+    "path": "mods/Incendium_1.21.x_v5.4.4.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+  },
+  {
+    "projectID": 568563,
+    "fileID": 9883831,
+    "name": "[ETF] Entity Texture Features - [Fabric & Forge]",
+    "path": "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "58992c1165c78bc611e1e1d4d2a38e8f54dd628d2c4dcdedbdab98668476568d"
+  },
+  {
+    "projectID": 237746,
+    "fileID": 8140264,
+    "name": "Weather, Storms & Tornadoes",
+    "path": "mods/weather2-neoforge-1.21.0-2.8.7.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "a9eefd33a8966767e9eee62aacfcb001466460c5adcce9d71540007e97824e45"
+  },
+  {
+    "projectID": 416089,
+    "fileID": 8601207,
+    "name": "Simple Voice Chat",
+    "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac"
+  },
+  {
+    "projectID": 1580789,
+    "fileID": 9746101,
+    "name": " MineColonies: War 'n Nobility",
+    "path": "mods/warnnobility-neoforge-1.2.0-1.21.1-java21.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "24269238f9f63ccc81f71376180eeda4ad73312000e800c3949a53d508687467"
+  },
+  {
+    "projectID": 915902,
+    "fileID": 10018947,
+    "name": "Euphoria Patches",
+    "path": "mods/EuphoriaPatcher-1.11.3-r5.10.1-neoforge.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "400ab2804638f7a2339571a2ab982b56a8d62620c97b17ae9bcfbd064135c1d0"
+  },
+  {
+    "projectID": 570354,
+    "fileID": 7078265,
+    "name": "Nullscape",
+    "path": "mods/Nullscape_1.21.x_v1.2.14.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "8749c6fdda659335e50116c18e012cdf8699b3789859c82559af2c6f425c93ae"
+  },
+  {
+    "projectID": 1010066,
+    "fileID": 9232207,
+    "name": "Create: Structures Arise",
+    "path": "mods/Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "83b9f671fa9864883f83c19a3972bb5d6449fde2cae8a5d7ceeced2dd52a2947"
+  },
+  {
+    "projectID": 639842,
+    "fileID": 8430183,
+    "name": "Better Combat [Fabric & Forge]",
+    "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a"
+  },
+  {
+    "projectID": 351473,
+    "fileID": 8281685,
+    "name": "Mushroom Quest",
+    "path": "mods/MushroomQuest-NeoForge-1.21.1-v4.3.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "cc4e020bc94814c00384e796696bafa7b67dda2355c978c2246db016d6e6faea"
+  },
+  {
+    "projectID": 1207005,
+    "fileID": 8533496,
+    "name": "Exposure: Polaroid",
+    "path": "mods/exposure_polaroid-neoforge-1.21.1-1.1.6.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "a39485de154de47422671b763677814bfe09227214775c78a0052e5b22b30e61"
+  },
+  {
+    "projectID": 610844,
+    "fileID": 7251787,
+    "name": "Bliss Shaders",
+    "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c"
+  },
+  {
+    "projectID": 1236964,
+    "fileID": 8555764,
+    "name": "Naturalist Delight",
+    "path": "mods/farmerd_naturalist_compat-0.2-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "91a52bbfa9fa86ac01acfb641bf7bf05816cc4293f9677e67ec34ee26bb0a772"
+  },
+  {
+    "projectID": 1743716,
+    "fileID": 9974590,
+    "name": "Living Wind",
+    "path": "mods/LivingWind-NeoForge-1.21.1-v1.4.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "128f6ace6788ec2f029cd0161e5e8a1f35ab9f50de78e4f3c8784702cbf49788"
+  },
+  {
+    "projectID": 1245453,
+    "fileID": 9568125,
+    "name": "Immersive Overlays",
+    "path": "mods/immersiveoverlays-1.8.7-1.21.1-neoforge.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "f3f3e8fdffa4d0dfdd1f1c8743da21db7f855520e0cfc7bbba4b17fedd06e936"
+  },
+  {
+    "projectID": 1216624,
+    "fileID": 8900055,
+    "name": "Create: Dragons Plus",
+    "path": "mods/CreateDragonsPlus-1.11.9.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a"
+  },
+  {
+    "projectID": 422301,
+    "fileID": 9758733,
+    "name": "Sophisticated Backpacks",
+    "path": "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "e2338365cefabf06de418f52c4af9d25a9b4ac1031001da3dd4dc7f32d324cb4"
+  },
+  {
+    "projectID": 289412,
+    "fileID": 9650792,
+    "name": "FTB Quests (NeoForge)",
+    "path": "mods/ftb-quests-neoforge-2101.1.39.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e"
+  },
+  {
+    "projectID": 951221,
+    "fileID": 8918021,
+    "name": "[Let's Do] HerbalBrews",
+    "path": "mods/letsdo-herbalbrews-neoforge-1.1.4.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "c84a3479d520e7a3da3f87272176ac9f3b2308ccc81cac3c51a4aac81c91406a"
+  },
+  {
+    "projectID": 385587,
+    "fileID": 10018768,
+    "name": "Complementary Shaders - Unbound",
+    "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4"
+  },
+  {
+    "projectID": 361276,
+    "fileID": 8968561,
+    "name": "Lootr (Forge & NeoForge)",
+    "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c"
+  },
+  {
+    "projectID": 1083780,
+    "fileID": 9340488,
+    "name": "ExtraLib",
+    "path": "mods/ExtraLib-3.3.1-1.21.1-NeoForge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "9db6115715064f98bc48bdf141537e49c95a74104e50b8a3e5d1ae29c7e6a172"
+  },
+  {
+    "projectID": 1606434,
+    "fileID": 9623121,
+    "name": "Better Mob Combat - Reimagined",
+    "path": "mods/better_mob_combat_reimagined-1.1.22.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "51715388f906a84e1334900ad32feb4dea18aeb857c08537264bcd715fd83ff0"
+  },
+  {
+    "projectID": 1414670,
+    "fileID": 8522154,
+    "name": "Steam 'n' Rails Neoforge",
+    "path": "mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "64b74ddad661deae1cfe7e8334cfa3d39bb8ef7b761f83595ba0476c4a9bb1d5"
+  },
+  {
+    "projectID": 455508,
+    "fileID": 8242804,
+    "name": "Iris Shaders",
+    "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+  },
+  {
+    "projectID": 714059,
+    "fileID": 6467772,
+    "name": "Resourceful Config",
+    "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4"
+  },
+  {
+    "projectID": 252818,
+    "fileID": 8227322,
+    "name": "Dynamic Trees",
+    "path": "mods/dynamictrees-neoforge-1.21.1-1.7.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "ef94737b99e68a0b489b56f901fcc71a3ac8e7a16e3a22ac8413c5f66df566f0"
+  },
+  {
+    "projectID": 940057,
+    "fileID": 6054947,
+    "name": "TerraBlender (NeoForge)",
+    "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8"
+  },
+  {
+    "projectID": 1605113,
+    "fileID": 9524632,
+    "name": "EMF Compat: Core",
+    "path": "mods/emf_compat_core_neoforge_1.21.1_2.4.0.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "2a05e77ca5cc9eaae93aca56983edc4b5eec6db6dfb0f6bf3cd04f4b83dc0572"
+  },
+  {
+    "projectID": 1163800,
+    "fileID": 6347978,
+    "name": "Pretty Rain",
+    "path": "mods/Pretty Rain-1.21.1-NeoForge-1.1.4.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "389d32b1a214dbe9d215a0191c5bd78738c695492bb2e0be4c02a43c4aa8dd97"
+  },
+  {
+    "projectID": 440897,
+    "fileID": 6985143,
+    "name": "Faithless",
+    "path": "resourcepacks/Faithless 1.21.8.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "527eb8a109a0955948cb01d57a05411329103a05c537119dc63dcfe153bd72e0"
+  },
+  {
+    "projectID": 450659,
+    "fileID": 9205243,
+    "name": "Small Ships",
+    "path": "mods/smallships-neoforge-1.21.1-2.0.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "aed11c65cd44a62309f52528727f83d05f74cced5cd93951692972273c340796"
+  },
+  {
+    "projectID": 1139352,
+    "fileID": 8426764,
+    "name": "Extra Bounties",
+    "path": "mods/ExtraBounties-universal.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "b29e7d71e0725a2808d71118987863399fb955d81e0bee5b2270ee908104f61e"
+  },
+  {
+    "projectID": 511770,
+    "fileID": 8552907,
+    "name": "Drippy Loading Screen",
+    "path": "mods/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "f1fcb6cf3cbc7a6055fed0912bf284a7c455a0830de42460943fc5e130072759"
+  },
+  {
+    "projectID": 484954,
+    "fileID": 7526601,
+    "name": "More Villagers",
+    "path": "mods/morevillagers-neoforge-1.21.1-6.0.0.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "6d45d9cde3484f082cf6d2fd4cf66015906b77ce47b172f52578973e584a2d43"
+  },
+  {
+    "projectID": 220318,
+    "fileID": 8288121,
+    "name": "Biomes O' Plenty",
+    "path": "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "99e4edeacfd7c9b0992144988df4f190dcb7955a7cc1e7323715505b3579bc9b"
+  },
+  {
+    "projectID": 361579,
+    "fileID": 6225208,
+    "name": "spark",
+    "path": "mods/spark-1.10.124-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db"
+  },
+  {
+    "projectID": 570073,
+    "fileID": 5973188,
+    "name": "Resourceful Lib",
+    "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261"
+  },
+  {
+    "projectID": 630104,
+    "fileID": 9398803,
+    "name": "MoreCulling",
+    "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "fbde3e7f2d0489c465c6b9f1642e53b9ef9b07126b505ab0193fa8679f0466e1"
+  },
+  {
+    "projectID": 1730768,
+    "fileID": 9869328,
+    "name": "Living Horizon",
+    "path": "mods/livinghorizon-0.19.0-mc1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "6cf328b3936e8b8faadf269695d5cd2b3a6b382a609c61f5cf2b1b90110c368b"
+  },
+  {
+    "projectID": 298744,
+    "fileID": 9680037,
+    "name": "Structurize",
+    "path": "mods/structurize-1.0.840-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "604a4671b401ca40d0ead6547cfbcb58c37efccd1dc88f4d703e064671999e1b"
+  },
+  {
+    "projectID": 1395945,
+    "fileID": 8916941,
+    "name": "Stormie's Spiders",
+    "path": "mods/stormiespiders-neoforge-1.21.1-3.3.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "8915742bb30a78dbb24d7e428c818f0fd15e9cff7e9e48a15bc255d5d921a749"
+  },
+  {
+    "projectID": 1149272,
+    "fileID": 8922518,
+    "name": "Loot Integrations: Integrated Dungeons, Villages & Strongholds & Cataclysm",
+    "path": "mods/lootintegrations_integrated-1.6.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "5a8c17f2daf79fec8be1ab8305c97cf078af52fc36f54f44e1b08125c6a787f8"
+  },
+  {
+    "projectID": 835847,
+    "fileID": 8406701,
+    "name": "Controlify (Controller support)",
+    "path": "mods/controlify-3.0.1+lts+1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "0c8b8d6e57599b516a16f2df2a7314ee96228c94f145f5d7bea2e2ec7b2f90e7"
+  },
+  {
+    "projectID": 1734204,
+    "fileID": 9524859,
+    "name": "Touch'n Motion",
+    "path": "mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "c17d3b7827e4c1f581d890c42dcef73901a17994006ce946908abe27ba3313b9"
+  },
+  {
+    "projectID": 439890,
+    "fileID": 9029800,
+    "name": "Create Crafts & Additions",
+    "path": "mods/createaddition-1.7.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+  },
+  {
+    "projectID": 1001031,
+    "fileID": 9757225,
+    "name": "Burnt",
+    "path": "mods/burnt_basic-1.10.5.4-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "71ff335b2f9e910808c8da5c95fc366dcd23f0c8bbb2af3ea421859e2d774eb9"
+  },
+  {
+    "projectID": 1104882,
+    "fileID": 6533725,
+    "name": "TxniLib",
+    "path": "mods/txnilib-neoforge-1.0.24-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "411e811a6a53a63c2716dbf71cd1167e3a98d000b884458759d6192720be3e18"
+  },
+  {
+    "projectID": 237749,
+    "fileID": 7796187,
+    "name": "CoroUtil",
+    "path": "mods/coroutil-neoforge-1.21.0-1.3.9.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "097434e256a428335cc4e9b718ad7bb9c6804c2c775aa3dd7149a6904adca2bc"
+  },
+  {
+    "projectID": 1591821,
+    "fileID": 8338853,
+    "name": "Spyglass Astronomy Neoforge",
+    "path": "mods/spyglass-astronomy-neoforge-1.21.1-1.0.20.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "242cc35ca3b8366cbf1eb8783149d97e5de748666a80d4d7ef001502bea43149"
+  },
+  {
+    "projectID": 1204890,
+    "fileID": 6489711,
+    "name": "Cerulean",
+    "path": "mods/cerulean-neoforge-1.0.0-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "932e88b73ad3ed4c5092b095c6da1cf416ea9d667096c5ed4e0685d7a6db1b9e"
+  },
+  {
+    "projectID": 470193,
+    "fileID": 9008904,
+    "name": "Connectivity",
+    "path": "mods/connectivity-1.21.1-7.7.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "d2f7cecb93199139c4ff783161c4b9ec106589f72bb3febe85349178e7547cf3"
+  },
+  {
+    "projectID": 309927,
+    "fileID": 9806453,
+    "name": "Curios API",
+    "path": "mods/curios-neoforge-9.6.1-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
+  },
+  {
+    "projectID": 900364,
+    "fileID": 5653504,
+    "name": "TownTalk",
+    "path": "mods/towntalk-1.2.0.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "98139f54cc0f6f4be6d7fa8927cd170df8b14545ae04643436dbd48517589eb4"
+  },
+  {
+    "projectID": 1301705,
+    "fileID": 6776939,
+    "name": "Tumbleweeds",
+    "path": "mods/tumbleweeds-1.1.0+mc1.21-1.21.1.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "31f5cbbd0689b8586863942cabd0fb272e885d3dfaa252f50a2d13ca1f3d6e07"
+  },
+  {
+    "projectID": 231095,
+    "fileID": 9455199,
+    "name": "Chisels & Bits - For Forge",
+    "path": "mods/chisels-and-bits-neoforge-21.1.40.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "69ff7fa25553b6277d4801367531298595095e684c1b49df9eaed1bae61bafde"
+  },
+  {
+    "projectID": 1091339,
+    "fileID": 9498307,
+    "name": "AllTheLeaks (Memory Leak Fix)",
+    "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "05dea4e7a7ca3c6e11804adc79cee3534eb3f2ef1ea49bbf9afb839227e3bba5"
+  },
+  {
+    "projectID": 1577440,
+    "fileID": 8412694,
+    "name": "Tips Compats",
+    "path": "resourcepacks/Tips Compats.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "eea328e559ae5927c6a737b78dbe8d42ff9ce88644d15562c91f0864c95d564d"
+  },
+  {
+    "projectID": 1101501,
+    "fileID": 8228839,
+    "name": "Item Descriptions",
+    "path": "mods/item_descriptions-2.8.0+1.21.1-neoforge.jar",
+    "side": "CLIENT",
+    "side_evidence": "explicit policy",
+    "sha256": "29773325b0aaac251471b7d9fc15ed3b6712c68b429a5354c6097637e053bfab"
+  },
+  {
+    "projectID": 391701,
+    "fileID": 9276950,
+    "name": "Areas",
+    "path": "mods/areas-1.21.1-7.0.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "7a7ee4c06d57fb9012b980ff911405501f6081e838421bc8029aec989b7a81f8"
+  },
+  {
+    "projectID": 228525,
+    "fileID": 7606240,
+    "name": "Bookshelf",
+    "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
+  },
+  {
+    "projectID": 889079,
+    "fileID": 9195559,
+    "name": "Forgified Fabric API",
+    "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "8504d7ceedb7b537ab4b028c17a673e6d428298cc7fc6c330ba843b128361a8c"
+  },
+  {
+    "projectID": 1546143,
+    "fileID": 9736750,
+    "name": "Burnt Dynamic Trees",
+    "path": "mods/burnt_dt-neoforge-1.21.1-1.2.7.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "d50a9385205b141bf95a6e3dc789c49e5c25f883e756eb0627a73349f0df7ddd"
+  },
+  {
+    "projectID": 622967,
+    "fileID": 7355196,
+    "name": "Ribbits",
+    "path": "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "794223f5a91b8b80a962754b5180ec3e2472db6941e9b6c1cdd49324df628389"
+  },
+  {
+    "projectID": 333287,
+    "fileID": 8990482,
+    "name": "First-person Model",
+    "path": "mods/firstperson-neoforge-2.7.3-mc1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "03b8b32edb053156ebdf844311273dc95968238e345150ff63a44a65c5c73741"
+  },
+  {
+    "projectID": 827507,
+    "fileID": 9447179,
+    "name": "Stylecolonies",
+    "path": "mods/stylecolonies-1.15.68-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "c5a6075394a7e83b26f843e266f17762272b640ba5e7cff0f0d1860f058e3b62"
+  },
+  {
+    "projectID": 1087831,
+    "fileID": 9619387,
+    "name": "Structure Layout Optimizer",
+    "path": "mods/structure_layout_optimizer-neoforge-1.0.13.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "6901b4ea78ac7ae91b9ae244b031c897731a32db03f436d22eb00a2ce83f35cf"
+  },
+  {
+    "projectID": 895618,
+    "fileID": 7978626,
+    "name": "Better Days",
+    "path": "mods/betterdays-1.21.1-3.3.6.3-NEOFORGE.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "03acad0637dd5d86361178eb3e87ad8f2ed965e9c84514df4dc4228bb24aa2aa"
+  },
+  {
+    "projectID": 1305044,
+    "fileID": 8881820,
+    "name": "Musgo",
+    "path": "resourcepacks/Musgo 1.21.1 Below.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "6e5dfdf6a9dc807d2b1853fc41e36efe637de149611fa7da3c67d7daee045676"
+  },
+  {
+    "projectID": 840254,
+    "fileID": 8597620,
+    "name": "Legendary Survival Overhaul",
+    "path": "mods/legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "6fca055e218e7d3a482007afe62fae1138463b898357c5d552fc373c77ad9260"
+  },
+  {
+    "projectID": 871755,
+    "fileID": 9529806,
+    "name": "Exposure",
+    "path": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "4d8bbb335523e10fd2d11eeaac3a0356c8c542f61620d5853b2ddfbe39c4276a"
+  },
+  {
+    "projectID": 1281029,
+    "fileID": 8245230,
+    "name": "Fresh Animations: Player Extension",
+    "path": "resourcepacks/FA+Player-v1.1.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33"
+  },
+  {
+    "projectID": 626761,
+    "fileID": 8657120,
+    "name": "Towns and Towers",
+    "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f"
+  },
+  {
+    "projectID": 658587,
+    "fileID": 7389814,
+    "name": "playerAnimator",
+    "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
+  },
+  {
+    "projectID": 324717,
+    "fileID": 8591319,
+    "name": "Jade 🔍",
+    "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
+  },
+  {
+    "projectID": 1154622,
+    "fileID": 9747824,
+    "name": "Every Compat (Stone Zone)",
+    "path": "mods/stonezone-1.21-2.11.23-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "01418155d046c67bff7f759c042a123277810eefbaefc508d48e85f777690ff9"
+  },
+  {
+    "projectID": 1712608,
+    "fileID": 9916443,
+    "name": "Illager Scouts",
+    "path": "mods/illager_scouts-neoforge-1.0.1-mc1.21.1.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "a71f4e7880be2dd184fcbde4821cdf44f691d0fc815747d6fe67dbec7f864e8a"
+  },
+  {
+    "projectID": 964194,
+    "fileID": 9704008,
+    "name": "ExtraQuests [FTB Quests]",
+    "path": "mods/ExtraQuests-2.0.2-1.21.1-NeoForge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "9e5c9efb5ea85d1cf13a375339a40632cb8e6dd7ac3e27d37a22b19ac93896d0"
+  },
+  {
+    "projectID": 618298,
+    "fileID": 9893448,
+    "name": "Sophisticated Core",
+    "path": "mods/sophisticatedcore-1.21.1-1.5.44.2506.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "4c4627c6898424c55c2ee3d0e989aa0ec9a6ea40ad51741fd7ce6713ae580049"
+  },
+  {
+    "projectID": 1023259,
+    "fileID": 6961457,
+    "name": "Prickle",
+    "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
+  },
+  {
+    "projectID": 291874,
+    "fileID": 6182596,
+    "name": "Serene Seasons",
+    "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d"
+  },
+  {
+    "projectID": 1277025,
+    "fileID": 7997964,
+    "name": "Longwings",
+    "path": "mods/Longwings-v0.9.5-1.21.1-NeoForge.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "25402e070d40dc2458ada5f01f812bd5db0c82d3af638263994411bf738553c1"
+  },
+  {
+    "projectID": 1152732,
+    "fileID": 8920586,
+    "name": "Loot Integrations: Towns and Towers",
+    "path": "mods/lootintegration_townsandtowers-1.5.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "4deb73d48eeea0d9d6dd401ecb342d840a4dffaca5c18b88fb6d4cebbda6159c"
+  },
+  {
+    "projectID": 1326434,
+    "fileID": 8027759,
+    "name": "RoadArchitect",
+    "path": "mods/roadarchitect-1.6.6-neoforge+1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "c9182bb9f6b7560199900c8361adde7083672742bf160d23437003f895fa9fc1"
+  },
+  {
+    "projectID": 1799135,
+    "fileID": 9577346,
+    "name": "Farmstead Footprints",
+    "path": "mods/farmstead-footprints-neoforge-0.1.2-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "61be3bc1c4669b466cd8db6fc2d0b4bc66c3c6f9647f84bb27cea9bf986db1fc"
+  },
+  {
+    "projectID": 1415723,
+    "fileID": 7982052,
+    "name": "Citadel (Unofficial Port)",
+    "path": "mods/citadel-1.21.1-2.7.6.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "9e12468c49e5a95b7adbf22b3b4d05bc55565989b89c40b985cd73bdfe63c3c2"
+  },
+  {
+    "projectID": 1214728,
+    "fileID": 9760417,
+    "name": "Easy NPC: Config UI",
+    "path": "mods/easy_npc_config_ui-neoforge-1.21.1-7.21.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "966324db50725c074e7800689bc3cb86bd0f19812a97486bfee2622e5004fc50"
+  },
+  {
+    "projectID": 955399,
+    "fileID": 8109792,
+    "name": "GlitchCore",
+    "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9"
+  },
+  {
+    "projectID": 1515841,
+    "fileID": 9966253,
+    "name": "Birds",
+    "path": "mods/birds-1.21.1-NeoForge-2.0.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "a363c0174fc3122fa214ab0a3aea35b2a8c276cdaf9dd2100b1917733b398fde"
+  },
+  {
+    "projectID": 1482775,
+    "fileID": 10026130,
+    "name": "Better Caravans",
+    "path": "mods/bettercaravans-neoforge-1.21.1-1.3.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "abb6dbd6728f8de408256ed666511e3bbfc349a405b04ee833a6c1dd98e210f4"
+  },
+  {
+    "projectID": 628539,
+    "fileID": 9983854,
+    "name": "Every Compat (Wood Good)",
+    "path": "mods/everycomp-1.21-2.11.63-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "a4673140beae59fae4eb9cb63da6b2aad169626ce67604e55b77e32750059b9e"
+  },
+  {
+    "projectID": 519759,
+    "fileID": 8981424,
+    "name": "Map Atlases [Forge]",
+    "path": "mods/map_atlases-1.21-7.0.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "df61ef92809ce4627a5e4bd395d930997e0d3b4a0b9fa91d0beed5c23d127d6f"
+  },
+  {
+    "projectID": 433760,
+    "fileID": 9396193,
+    "name": "Not Enough Animations",
+    "path": "mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "5b8107cf01128523233287d9b0789f743f9d6186bda651de838e02350b311828"
+  },
+  {
+    "projectID": 1337294,
+    "fileID": 6979492,
+    "name": "RoadArchitect: Encounters",
+    "path": "mods/roadarchitect_encounters-1.1.0-neoforge+1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "50d0c9d3934a5795265ff0b230652ae220f33f9ae6c5a9f3e93cab4d6218eda5"
+  },
+  {
+    "projectID": 561885,
+    "fileID": 9325459,
+    "name": "Just Zoom",
+    "path": "mods/justzoom_neoforge_3.1.0_MC_1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "636885577b2ec47b10abeb62d0f35d5b2267c88ed5c43ed7ea9b3955858cb314"
+  },
+  {
+    "projectID": 882310,
+    "fileID": 8879119,
+    "name": "JadeColonies",
+    "path": "mods/jadecolonies-1.21.1-1.6.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "9af95a28af99711d331f83002a72a81a16df574aa9a9552f324f3138c07768b5"
+  },
+  {
+    "projectID": 889722,
+    "fileID": 8745418,
+    "name": "Create: Numismatics",
+    "path": "mods/CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "d33a33b46f923462ae6806a024851afaefa473ced0e95bf405f8ebc13abce767"
+  },
+  {
+    "projectID": 659674,
+    "fileID": 8929365,
+    "name": "Create Slice & Dice",
+    "path": "mods/sliceanddice-4.3.4-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
+  },
+  {
+    "projectID": 256717,
+    "fileID": 5623731,
+    "name": "Clumps",
+    "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+  },
+  {
+    "projectID": 1550190,
+    "fileID": 8151020,
+    "name": "Expanded Weather2 Dynamics",
+    "path": "mods/expandedweather2dynamics-neoforge-1.21.1-1.0.4.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "edabdacfd21bdf56d0679331160c10db6b1d93d4c3ff4a7a2991218eff0bebeb"
+  },
+  {
+    "projectID": 551586,
+    "fileID": 8931182,
+    "name": "L_Ender 's Cataclysm",
+    "path": "mods/L_Ender's Cataclysm 1.21.1-3.33.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875"
+  },
+  {
+    "projectID": 495476,
+    "fileID": 9331322,
+    "name": "Puzzles Lib",
+    "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2"
+  },
+  {
+    "projectID": 960209,
+    "fileID": 8729162,
+    "name": "Valarian Conquest",
+    "path": "mods/valarian_conquest-4.2.2-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "fad59b0e22fef3cb8ceee2d6d69c0ac9d88e8d18ec4eb2a0044dc7d3529f2eee"
+  },
+  {
+    "projectID": 1689768,
+    "fileID": 9527937,
+    "name": "MezzConfig",
+    "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1"
+  },
+  {
+    "projectID": 243121,
+    "fileID": 9804438,
+    "name": "Quark",
+    "path": "mods/Quark-4.1-489.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "bd7e38bc3ea20b9643b93868bfd1b0dac7673974e7f698395a6183a9c8af651b"
+  },
+  {
+    "projectID": 1082085,
+    "fileID": 10023539,
+    "name": "Horseman",
+    "path": "mods/horseman-neoforge-1.21.1-1.5.14.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "9244e51f634e8b1ae7013eb6a4940ad5c6ae63202012ebb7a5340e9ca8e34dd3"
+  },
+  {
+    "projectID": 813608,
+    "fileID": 9389506,
+    "name": "Fresh Animations: Extensions",
+    "path": "resourcepacks/FA-All_Extensions-v1.10.1.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "10bcd8cfec9c70694ceaf37ec52e4b69f3a9b2fcab2ba67f202d6cbfcb7a38c9"
+  },
+  {
+    "projectID": 1367332,
+    "fileID": 8774265,
+    "name": "Gabou's Libs",
+    "path": "mods/gaboulibs-neoforge-1.9.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "d8612146ba3789495cdbef705c9bc2b807a5c00d9b4eb3da53e75809068e0327"
+  },
+  {
+    "projectID": 638111,
+    "fileID": 6372979,
+    "name": "Prism [Neo/Forge]",
+    "path": "mods/Prism-1.21.1-neoforge-1.0.11.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "b6a1e585416c48d7d9fa53fc12c67122ad1f3a6965202b51d4e2c643ffca61c2"
+  },
+  {
+    "projectID": 890127,
+    "fileID": 8654089,
+    "name": "Sinytra Connector",
+    "path": "mods/connector-2.0.0-beta.17+1.21.1-full.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "5a4ad10e57b8b1690832d9b77fc488fbe5e7cf41ac5a90d9f569bd78fbea25be"
+  },
+  {
+    "projectID": 289529,
+    "fileID": 7284398,
+    "name": "Dynamic Trees - Biomes O' Plenty",
+    "path": "mods/dtbop-3.4.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "a4daa50c3bcd78258ce2b4cb56d435c61c8e5ac2a66ff046facc83fe3a485da9"
+  },
+  {
+    "projectID": 949158,
+    "fileID": 6344382,
+    "name": "Create: Easy Structures",
+    "path": "mods/create_easy_structures-0.2a-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "8d5949114e9dd506c4a8598f789e63678fdf6b2b90f40a8e6ef2babc6f56029f"
+  },
+  {
+    "projectID": 452299,
+    "fileID": 9276318,
+    "name": "Random Village Names",
+    "path": "mods/randomvillagenames-1.21.1-5.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "ba9931053eecca519e1afcf7b1e18b71d2829344738cefb5ad4db71ad8762c92"
+  },
+  {
+    "projectID": 508933,
+    "fileID": 9004764,
+    "name": "Distant Horizons: A Level of Detail mod",
+    "path": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "864e70def5b0d54d619b940b66bb2784e91d3f3fc253064fdc1b3fc5786cbfab"
+  },
+  {
+    "projectID": 1142875,
+    "fileID": 8430037,
+    "name": "Flerovium",
+    "path": "mods/flerovium-neoforge-1.21.1-1.1.2-all.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "2274b5c3e66cda6958b17a968ef8e6ef8710ff8a0a8bb99050fb5a167ba07928"
+  },
+  {
+    "projectID": 1269169,
+    "fileID": 7461802,
+    "name": "Krypton Reno",
+    "path": "mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "05ebe849611daafe533fc57ed9b5156edfa9157ced04d38a7860b1e2075984b9"
+  },
+  {
+    "projectID": 704465,
+    "fileID": 9203990,
+    "name": "[Let's Do] Vinery",
+    "path": "mods/letsdo-vinery-neoforge-1.5.6.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "7e5e4e901a599a499bd510490ec12e72e8547e53b61790778fa7848852c451ec"
+  },
+  {
+    "projectID": 561625,
+    "fileID": 6051279,
+    "name": "Creeper Overhaul",
+    "path": "mods/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "ed83bea2826667fca80a6a8067f89fe7b97eb8b3213bbcb7f0f4e6a6898c0bc9"
+  },
+  {
+    "projectID": 628972,
+    "fileID": 7933578,
+    "name": "Farmer's Knives",
+    "path": "mods/farmersknives-neoforge-1.21.1-4.2.0.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "7e0588633596d1f089e5c199588766809aa4b45ae9c3a6e70a53b7aea7e9f185"
+  },
+  {
+    "projectID": 412082,
+    "fileID": 9724360,
+    "name": "Supplementaries",
+    "path": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0"
+  },
+  {
+    "projectID": 574409,
+    "fileID": 7661859,
+    "name": "Enderman Overhaul",
+    "path": "mods/endermanoverhaul-neoforge-1.21.1-2.0.3.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "fe6c04dcfdbb8815058ebf1102d64cb4c86060a0a1b7350121e4a976d4a92248"
+  },
+  {
+    "projectID": 1163206,
+    "fileID": 8429464,
+    "name": "Immersive Optimization",
+    "path": "mods/immersive_optimization-neoforge-1.21.1-0.2.0.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "c30f5f599558f9776fac7f033b1e9774e5d2f9bba3c00e34d2f8b25022344de7"
+  },
+  {
+    "projectID": 548115,
+    "fileID": 5665477,
+    "name": "Alternate Current",
+    "path": "mods/alternate_current-mc1.21-1.9.0.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "d23731fcb31cf561544fd7a97b0076b3abb42a0ece0631f86de9a1425fe046f5"
+  },
+  {
+    "projectID": 303278,
+    "fileID": 7097877,
+    "name": "Multi-Piston",
+    "path": "mods/multipiston-1.2.58-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "7ca26db4648589b7f76694c249d5096c0c0afb7615fe6adf9f638c6c825c15e7"
+  },
+  {
+    "projectID": 676721,
+    "fileID": 9711672,
+    "name": "Create Aeronautics",
+    "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
+  },
+  {
+    "projectID": 1015096,
+    "fileID": 5812193,
+    "name": "YUNG's Better Mineshafts (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+    "path": "mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0"
+  },
+  {
+    "projectID": 1001614,
+    "fileID": 8345326,
+    "name": "Lionfish API",
+    "path": "mods/lionfishapi-3.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6"
+  },
+  {
+    "projectID": 520110,
+    "fileID": 6423863,
+    "name": "Iceberg [Neo/Forge]",
+    "path": "mods/Iceberg-1.21.1-neoforge-1.3.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "0d620c975619b04110b94a73d5b42d252563ff59c1eae9d21ab2ee7e38460a3c"
+  },
+  {
+    "projectID": 1215753,
+    "fileID": 9771465,
+    "name": "AsyncParticles",
+    "path": "mods/AsyncParticles-21.1.4.14-1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "f5a113296288f3e9b04726f1e4ee0bce82f6dde22db216d9a511e85f501fed56"
+  },
+  {
+    "projectID": 1580189,
+    "fileID": 9875584,
+    "name": "Create Aeronautics Discovery",
+    "path": "mods/aeronauticsdiscovery-2.4.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "526150807c9fd82fee79258c890de729e7a9fc23d5f38f9e06cc32bbd50cc099"
+  },
+  {
+    "projectID": 1515836,
+    "fileID": 9966272,
+    "name": "Boids",
+    "path": "mods/boids-1.21.1-NeoForge-2.0.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "2360c99e59cffbdf912a0c2a08d5ce72d2a9fef41bb8f3e1f81c772aa7f6ff9a"
+  },
+  {
+    "projectID": 1285307,
+    "fileID": 9381071,
+    "name": "Ixeris",
+    "path": "mods/Ixeris-4.6.11-1.21.1-neoforge.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "145c11cb7b0801a8111aea6eb645b8c1b36b1a44ca1d6f6df2bf1db37d082aa9"
+  },
+  {
+    "projectID": 844662,
+    "fileID": 9921707,
+    "name": "[EMF] Entity Model Features [Fabric & Forge]",
+    "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "ca2f7f8d4f0f3a7a7c375451ea94a64beca9132982ecaa0fde93567ef09da16f"
+  },
+  {
+    "projectID": 1729578,
+    "fileID": 10039285,
+    "name": "Rustling Leaves",
+    "path": "mods/rustling_leaves-neoforge-1.21.1-2.9.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "daa8af5c974e10dce12b0cc8778504a1646590f5a8015a52f365dbb6a77e559f"
+  },
+  {
+    "projectID": 335493,
+    "fileID": 7546938,
+    "name": "Dynamic FPS",
+    "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e"
+  },
+  {
+    "projectID": 326652,
+    "fileID": 8889050,
+    "name": "Cupboard",
+    "path": "mods/cupboard-1.21.1-4.2.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a"
+  },
+  {
+    "projectID": 1794591,
+    "fileID": 10023233,
+    "name": "Recipes & Structures [Field Guide Addon]",
+    "path": "mods/recipes-n-structures-1.21.1-neoforge-0.13.6.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "ded7ce68387a208f6499070747ba9b39e2a5a137a3953fc0a277ad933e8ee066"
+  },
+  {
+    "projectID": 240630,
+    "fileID": 9311693,
+    "name": "Just Enough Resources (JER)",
+    "path": "mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "5c905e20206ac94624aee732da19ea9816de0c3f4961a2bc5c2167f04cb15908"
+  },
+  {
+    "projectID": 1015114,
+    "fileID": 6276955,
+    "name": "YUNG's Better Desert Temples (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+    "path": "mods/YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "2c3191ad447092cc7873a06e92f16bd3e2ff9dc31e93268b8893d06dd89e1fd6"
+  },
+  {
+    "projectID": 1015112,
+    "fileID": 5954804,
+    "name": "YUNG's Better Dungeons (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+    "path": "mods/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04"
+  },
+  {
+    "projectID": 398521,
+    "fileID": 8765184,
+    "name": "Farmer's Delight",
+    "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+  },
+  {
+    "projectID": 306549,
+    "fileID": 7126358,
+    "name": "Tips",
+    "path": "mods/tipsmod-neoforge-1.21.1-21.1.3.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "242d7ed8d7b78e12be37c09d38ed0dc25e55d3af9d5f4395400b7c57cb30381b"
+  },
+  {
+    "projectID": 1015123,
+    "fileID": 5924482,
+    "name": "YUNG's Better Jungle Temples (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+    "path": "mods/YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "a0d57b78c7a1891796f342b1f09c214bc27bedf0a3a894f029dfdb2db9f813d0"
+  },
+  {
+    "projectID": 345298,
+    "fileID": 9032703,
+    "name": "Spiders Produce Webs",
+    "path": "mods/spidersproducewebs-1.21.1-3.8.jar",
+    "side": "SERVER",
+    "side_evidence": "file environment tags",
+    "sha256": "eba101a17539b2dcc9fe614065a93e7294886bc8d37b9db05301e49787c6b53d"
+  },
+  {
+    "projectID": 410743,
+    "fileID": 9393360,
+    "name": "Realistic Bees",
+    "path": "mods/realisticbees-1.21.1-5.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "9224761e093f8f19ec719627a818bf85ad2c0a3f170efa881d54f37fd3720a7f"
+  },
+  {
+    "projectID": 1288843,
+    "fileID": 9576395,
+    "name": "Serene Seasons Plus",
+    "path": "mods/NeoForge-Version-Serene-Seasons-Plus-1.21.1-5.2.4.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "ed38bf7727864b69ef1e49986271a2ddeb43e84dc76ca6bbe51cda06c420c85e"
+  },
+  {
+    "projectID": 360438,
+    "fileID": 8330365,
+    "name": "Lithium (Fabric/NeoForge)",
+    "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
+  },
+  {
+    "projectID": 1551232,
+    "fileID": 8132017,
+    "name": "Bare Bones x Subtle Effects",
+    "path": "resourcepacks/Bare Bones x Sublte Effects.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "b2997ae8a6d23fb437342777f30c47180be693d7212a5bb7bbadff636c24785c"
+  },
+  {
+    "projectID": 1505834,
+    "fileID": 9876396,
+    "name": "Dynamic Waters: Realistic Flowing Rivers",
+    "path": "mods/dynamicwaters-14.1.0-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "bf06238ab18c4e2742908107a330d39367444023a1ab0cc13d485fb49de7fb63"
+  },
+  {
+    "projectID": 1683945,
+    "fileID": 8872951,
+    "name": "Yeon's  Bites & Sips | Immersive 3D Eating & Drinking Animations",
+    "path": "mods/yeons-bites-and-sips-neoforge-1.21.1-1.3.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "4d8cf25305e87342a4dee06d1d024bc433c36778e1c9d2553bfa6df8e3e9db72"
+  },
+  {
+    "projectID": 1312687,
+    "fileID": 9255112,
+    "name": "Photon Shader",
+    "path": "shaderpacks/photon_v1.4.zip",
+    "side": "CLIENT",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd"
+  },
+  {
+    "projectID": 1220460,
+    "fileID": 9643902,
+    "name": "Gnetum",
+    "path": "mods/gnetum-3.3.7.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "dc5972c634fa29fbc71a043ada8aa5d047692ee968356d350b99a3e6391ae61d"
+  },
+  {
+    "projectID": 974855,
+    "fileID": 9002815,
+    "name": "Byzantine Styles Pack for Minecolonies",
+    "path": "mods/Byzantine-1.21.1-51.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "9be27c2123d8128b55663b591e91cd90927c9e59de7ad951119afacba7dbfa4c"
+  },
+  {
+    "projectID": 1470590,
+    "fileID": 9980250,
+    "name": "Field Guide",
+    "path": "mods/fieldguide-1.27.1-1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "65772d694c80dcdd0665d45ee966f15b76d5940123202845121365c34da662dc"
+  },
+  {
+    "projectID": 363703,
+    "fileID": 6427515,
+    "name": "Goblin Traders",
+    "path": "mods/goblintraders-neoforge-1.21.1-1.11.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "523aebc80baab377072fe26c5ff9d1c3649764f185131e7849acd99833d406dd"
+  },
+  {
+    "projectID": 968398,
+    "fileID": 9504789,
+    "name": "Create: Copycats+",
+    "path": "mods/copycats-3.0.11-mc.1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759"
+  },
+  {
+    "projectID": 1015115,
+    "fileID": 5924487,
+    "name": "YUNG's Better Ocean Monuments (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+    "path": "mods/YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02"
+  },
+  {
+    "projectID": 686836,
+    "fileID": 8855043,
+    "name": "Tectonic",
+    "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1"
+  },
+  {
+    "projectID": 394468,
+    "fileID": 8756580,
+    "name": "Sodium",
+    "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+  },
+  {
+    "projectID": 1742967,
+    "fileID": 9613476,
+    "name": "[JEIR] | JEI Rewired",
+    "path": "mods/jeirewired-1.3.4-omni.jar",
+    "side": "CLIENT",
+    "side_evidence": "explicit policy",
+    "sha256": "052daac3fea302e14d53621c5b3f4a247f8e1302df748dabade691a12f66dfd3"
+  },
+  {
+    "projectID": 478155,
+    "fileID": 7698617,
+    "name": "Dynamic Trees Plus",
+    "path": "mods/DynamicTreesPlus-neoforge-1.21.1-1.3.2.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "90d0404b3d312bdac8b1133b2ea296e1204d4660937dd37227083ce8ebb91bbf"
+  },
+  {
+    "projectID": 965702,
+    "fileID": 6446551,
+    "name": "Vanillin",
+    "path": "mods/vanillin-neoforge-1.21.1-1.1.3.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "4ea3fa9e7c33abaf9dc135e88b4c07992c6e8f03d61c828b2c6cdfa6be32957c"
+  },
+  {
+    "projectID": 499980,
+    "fileID": 9960768,
+    "name": "Moonlight Lib",
+    "path": "mods/moonlight-1.21.1-3.9.2-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "e76335a75894a88cdb1991c49e7c6955a49c2a89e95207f8c659cd94ad3da87c"
+  },
+  {
+    "projectID": 661376,
+    "fileID": 9804662,
+    "name": "Integrated Villages",
+    "path": "mods/integrated_villages-1.4.0-1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "2d99714760fe10a3b9d6c84af0949ff406c87c26ba66bb7b5bfa4769c54e0dd2"
+  },
+  {
+    "projectID": 968868,
+    "fileID": 9804404,
+    "name": "Zeta",
+    "path": "mods/Zeta-1.1-41.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "b33193ef4fb9ee7a66c45ab9b3d6e0ec2210f7acdd4442122a862ae5d61e3060"
+  },
+  {
+    "projectID": 815548,
+    "fileID": 9804405,
+    "name": "Integrated Stronghold",
+    "path": "mods/integrated_stronghold-1.2.0-1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "e77d205d71d5d62336329fb55b53cd79b2659e2ef383fa340e55eb477c43ec75"
+  },
+  {
+    "projectID": 817709,
+    "fileID": 10047679,
+    "name": "Integrated API",
+    "path": "mods/integrated_api-neoforge-1.21.1-1.10.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "7621a4dc9e76382db4f215564e7eb86b0a3b8328d02610fc5a49cba3485401b6"
+  },
+  {
+    "projectID": 627986,
+    "fileID": 9280587,
+    "name": "Naturalist",
+    "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a"
+  },
+  {
+    "projectID": 1351997,
+    "fileID": 7476105,
+    "name": "Create: Create O' Plenty (Create + Biomes O' Plenty Mod compat)",
+    "path": "mods/CreateOPlenty-NeoForge-Create+6.0.7-3.0.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "8106343cf01ed912ce100c3705cebd29c21d5d98d4ab248a70e905fe5d54eccb"
+  },
+  {
+    "projectID": 1312371,
+    "fileID": 9043865,
+    "name": "Sable",
+    "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+  },
+  {
+    "projectID": 1657611,
+    "fileID": 9825330,
+    "name": "Brute Force Culling Revamped",
+    "path": "mods/brute_force_culling-neoforge-1.21.1-2.0.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "32033b8a7d5630ab463be688d0bbc9d32e4db3cfed2792badcc1a0d55d30d804"
+  },
+  {
+    "projectID": 1289099,
+    "fileID": 9583630,
+    "name": "Every Compat (Gems Realm)",
+    "path": "mods/gemsrealm-1.21-2.11.7-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "3bb79bd7e89e89fe97fe97112019d9b3d3cf442aa24f0f87c04631d17e111891"
+  },
+  {
+    "projectID": 1182393,
+    "fileID": 8390081,
+    "name": "Cosy Critters & Creepy Crawlies",
+    "path": "mods/cosycritters-0.3.3+1.21.1-neoforge.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "2ea00eae316d7c23b36d26beabeb874ac855030084342ced0735d9c54c99fd4c"
+  },
+  {
+    "projectID": 1645653,
+    "fileID": 9729247,
+    "name": "JEI++(JEI Plus)",
+    "path": "mods/jei_plus_plus-1.1.0-1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "45bfb4cdcfcc4f751ab9552ef3be9c878288a1edeb970fc6f193515b33df462d"
+  },
+  {
+    "projectID": 417645,
+    "fileID": 7966681,
+    "name": "Just Enough Professions (JEP)",
+    "path": "mods/JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "b34d6bb434d507874a6ebe49d40169c26f7cad8f51c9ffea615eedb153746696"
+  },
+  {
+    "projectID": 328085,
+    "fileID": 7963363,
+    "name": "Create",
+    "path": "mods/create-1.21.1-6.0.10.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+  },
+  {
+    "projectID": 936015,
+    "fileID": 9170709,
+    "name": "Lithostitched",
+    "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca"
+  },
+  {
+    "projectID": 1506251,
+    "fileID": 10033805,
+    "name": "Windy: Configurable",
+    "path": "mods/Windy_NeoForge-1.21.1-v1.2.1.1.jar",
+    "side": "CLIENT",
+    "side_evidence": "file environment tags",
+    "sha256": "687649a63e9f73af63451224bbd38e3ed3c824799a8b71ae68cd76a971793de6"
+  },
+  {
+    "projectID": 1722212,
+    "fileID": 9778453,
+    "name": "Create: Infinite Railways",
+    "path": "mods/create-infinite-railways-0.3.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "6dfb2f46e7f7a7561a1abfc10392dce93a0d62efab964c3f0ad9832f8fd2b93d"
+  },
+  {
+    "projectID": 367706,
+    "fileID": 9764735,
+    "name": "FancyMenu",
+    "path": "mods/fancymenu_neoforge_3.11.0_MC_1.21.1.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "f17e251ad5eeeb67daf7e0da9b4ceaaf350b768d9b54f342baa8087e7ccddbd4"
+  },
+  {
+    "projectID": 1550279,
+    "fileID": 8189769,
+    "name": "Create Aeronautics Structures",
+    "path": "mods/cr_aero_structures.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "1444fb3a14fca0b05dc04358a9d94bc9f6f3503534bbd45e9150f1f2ee050384"
+  },
+  {
+    "projectID": 386753,
+    "fileID": 8022428,
+    "name": "Dynamic Trees - Quark",
+    "path": "mods/dtquark-2.6.1.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "f0fdb4762ff45fbc9edb24871595ebd13c1567084e07db8396daa78eaaf53fe2"
+  },
+  {
+    "projectID": 938643,
+    "fileID": 5453382,
+    "name": "Melody",
+    "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+    "side": "BOTH",
+    "side_evidence": "unspecified; BOTH fallback",
+    "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871"
+  },
+  {
+    "projectID": 404468,
+    "fileID": 9434081,
+    "name": "FTB Teams (NeoForge)",
+    "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+    "side": "BOTH",
+    "side_evidence": "file environment tags",
+    "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
+  }
+]

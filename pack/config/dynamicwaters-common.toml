@@ -1,0 +1,498 @@
+#How strongly river water pushes players, animals, items and boats.
+["River Flow Speeds"]
+	#RiverFlow speed multiplier for players in the river.
+	# Default: 0.2
+	# Range: 0.0 ~ 10.0
+	playerSpeed = 0.2
+	#RiverFlow speed multiplier for animals. Note: Animals have strong swimming AI, you may want to decrease this.
+	# Default: 0.1
+	# Range: 0.0 ~ 10.0
+	animalSpeed = 0.1
+	#RiverFlow speed multiplier for water animals (squids, fishes, dolphins). Set to 0 to prevent them from being swept away when their AI pauses.
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	waterMobSpeed = 0.0
+	#RiverFlow speed multiplier for dropped items.
+	# Default: 0.2
+	# Range: 0.0 ~ 10.0
+	itemSpeed = 0.2
+	#RiverFlow speed multiplier for generic unidentified entities.
+	# Default: 0.1
+	# Range: 0.0 ~ 10.0
+	defaultSpeed = 0.1
+	#RiverFlow speed multiplier for physics ships: Sable / Aeronautics, Valkyrien Skies.
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	sableShipSpeed = 2.0
+	#How much faster the rivers run in the rain, as a share of their speed (0.25 = a quarter faster),
+	#growing as the rain sets in - only where it rains, not where it snows or never rains.
+	# Default: 0.25
+	# Range: 0.0 ~ 2.0
+	rainCurrentBoost = 0.25
+	#How much faster the rivers run in a thunderstorm, as a share of their speed (in place of
+	#rainCurrentBoost).
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	stormCurrentBoost = 0.5
+	#Give Minecraft's own rivers a current too, when they are the world's lowland rivers
+	#(normalRiverMode = VANILLA): along the river, toward the sea. The server works the direction
+	#out and sends it to players with the chunks, so it works in multiplayer.
+	vanillaRiverFlow = true
+	#The rivers' current follows what players build in the water and dig out of the banks: it
+	#stands still before a dam and for a stretch below it, runs round a pier and faster through
+	#a narrowing, and down a canal that leads back into the river. The water's level never
+	#changes. Off = the current runs as the world laid the river, whatever is built in it.
+	livingCurrent = true
+	#Rivers run at their own pace: fastest down the middle and at the surface, slow along the
+	#banks and by the bed, faster round the outside of a bend than inside it; mountain rivers
+	#faster the steeper they fall, lowland rivers lazier the broader they are, and faster where
+	#they narrow. The water pushes players, boats and items as the square of its speed.
+	#Off = the same current all across and all along every river.
+	realisticCurrent = true
+	#A river carries its current on into the lake or sea it runs into, spreading and fading out
+	#over a few dozen blocks, and a lake's water is drawn into the river that leaves it.
+	#Off = the current stops dead where the river meets still water.
+	riverPlumes = true
+	#The water speeds up toward the edge of a waterfall, the falling water pulls things down it,
+	#and in the pool at its foot the water boils out away from the fall while eddies along the
+	#banks run back toward it, so floating things go round there.
+	waterfallCurrents = true
+	#Now and then the current in the fastest water - rapids, steep mountain reaches - swings a
+	#little from side to side and surges, so a boat there sways.
+	currentWobble = true
+	#Custom flow speeds for specific entities, or for every entity in a tag.
+	#Format: modid:name=speed or #modid:tag=speed (Example: minecraft:pig=0.8, alexmobs:bird=0.0, #minecraft:aquatic=0.0)
+	customEntitySpeeds = ["minecraft:warden=1.0"]
+
+#How rivers look, and the mod's touches on the main menu.
+[Visuals]
+	#Foam on the rivers: drifting down them out to 48 blocks, more in fast water, churned up in
+	#rapids and thrown out where a waterfall lands.
+	enableRiverFoam = true
+	#How much foam (and how many of the old bubbles, if on), in percent of the default: on the
+	#rivers, in rapids and at the foot of the falls. 0 = none.
+	# Default: 100
+	# Range: 0 ~ 300
+	riverFoamAmount = 100
+	#Spray on the rivers: a mist at the foot of every waterfall, faint spray off a bank the
+	#current runs into, and where foam is dashed against a bank or goes over the lip of a fall.
+	enableRiverMist = true
+	#How much spray, in percent of the default: the mist at the foot of the falls and the spray
+	#off the banks. 0 = none.
+	# Default: 100
+	# Range: 0 ~ 300
+	riverMistAmount = 100
+	#The faint spray off a bank where the current runs into it, and where foam is dashed against
+	#it. Off = the mist only at the falls.
+	riverBankSpray = true
+	#The rivers' own water colour: mountain rivers clear and green-blue, lowland rivers and deltas a
+	#little murky (mountainRiverWaterColor, lowlandRiverWaterColor), blended into the biomes'
+	#water like any biome's. Lakes and the sea keep theirs.
+	riverWaterColor = true
+	#The colour mountain rivers' water is taken toward, as #RRGGBB (riverWaterColor).
+	mountainRiverWaterColor = "#2E9FC4"
+	#The colour lowland rivers' and deltas' water is taken toward, as #RRGGBB (riverWaterColor).
+	lowlandRiverWaterColor = "#4279D2"
+	#Your own water colour for a biome, or every biome in a tag, as #RRGGBB - in place of the biome's
+	#own and of the rivers' (riverWaterColor).
+	#Format: modid:biome=#RRGGBB or #modid:tag=#RRGGBB (Example: minecraft:swamp=#4C6559,
+	##minecraft:is_river=#3A8FC0)
+	biomeWaterColors = []
+	#Water colours the mod brings for the biomes of other mods it knows (Regions Unexplored,
+	#Oh The Biomes We've Gone, Terralith), used while that mod is installed. A biome or tag in
+	#biomeWaterColors goes before them.
+	builtInWaterColors = true
+	#Rivers run muddy in the rain, browner in a thunderstorm, and clear again a while after it -
+	#only where it rains, not where it snows or never rains. Client side.
+	muddyRainRivers = true
+	#How often a group of thin ice floes comes floating down a mountain river's open water in
+	#cold land, carried by the current - over a waterfall they drop - until they crack apart a few
+	#minutes later, the small ones first. A blow breaks one; a player goes through it into the water.
+	#OFF = never. RARE = now and then. NORMAL = every few seconds by such a river (default).
+	#OFTEN = more of them. MANY = a steady drift.
+	#Allowed Values: OFF, RARE, NORMAL, OFTEN, MANY
+	riverIceFloes = "NORMAL"
+	#With Serene Seasons or Ecliptic Seasons: from early to late winter, ice floes come down every
+	#river, lowland or mountain, in any land with a winter - not in deserts, nor in the biomes
+	#Serene Seasons keeps tropical seasons in, nor where Ecliptic Seasons has no snow falling at
+	#the time. None in spring. As often as riverIceFloes has them.
+	seasonalIceFloes = true
+	#With Serene Seasons or Ecliptic Seasons: in early spring the snow melts, and the mountain
+	#rivers of any land with a winter run faster and foam more. Not the lowland rivers.
+	springThaw = true
+	#Under a river's water you see far at once: the game's underwater fog, which closes in to a few
+	#blocks as you go under and clears only slowly, is pushed out to the render distance. Lakes
+	#and the sea keep it. Off unless turned on.
+	clearRiverWater = false
+	#The old river particles: bubbles on the rivers, and puffs of cloud in rapids while the foam
+	#is off.
+	oldRiverParticles = false
+	#Show the flowing-water texture on rivers. Off = the water looks still but still pushes entities
+	#(for compatibility with Physics Mod). Press F3+T after changing it.
+	enableRiverVisualFlow = true
+	#Enable the custom main menu panorama for Dynamic Waters.
+	customMainMenuPanorama = true
+	#Show the Dynamic Waters 'D' button on the main menu.
+	showMainMenuButton = true
+
+#How rivers and lakes are generated. Changes apply to newly generated chunks only.
+[Generation]
+	#Which long lowland rivers a world gets. Only one system can own them.
+	#DYNAMIC = Dynamic Waters' own rivers (default): wide channels with canyons and tunnels,
+	#          carrying the minecraft:river biome along their course.
+	#VANILLA = Minecraft's own rivers, exactly as in an unmodded world, with their normal
+	#          minecraft:river biome. Dynamic Waters stops touching lowland river terrain.
+	#NONE    = no lowland rivers at all. Mountain rivers are unaffected.
+	#Takes effect when a world is loaded, not while one is running.
+	#Allowed Values: DYNAMIC, VANILLA, NONE
+	normalRiverMode = "DYNAMIC"
+	#How many lowland rivers a world gets, against the default (HIGH): VERY_LOW about 1/9,
+	#LOW about 4/9, MEDIUM about 2/3, ULTRA about 1.8x, EXTREME about 2.8x, INSANE about 7x.
+	#Allowed Values: VERY_LOW, LOW, MEDIUM, HIGH, ULTRA, EXTREME, INSANE
+	normalRiverDensity = "HIGH"
+	#How likely lowland rivers, mountain rivers and lakes each are in a biome: each entry
+	#"<biomes> -> lowland <chance>, mountain <chance>, lakes <chance>", the first whose biomes
+	#match used; a kind left out is as anywhere. Biomes: an id (minecraft:desert), a tag after #
+	#(#minecraft:is_badlands), an id ending in * (terralith:*) or * for every biome, several apart
+	#by spaces. Chance 0 to 1: 1 = as anywhere, 0 = none. A lowland river runs only through that
+	#share of such a biome's land, a mountain stream needs that much more water to begin, and a
+	#lake is kept in that share of the hollows that would hold one.
+	#E.g. ["minecraft:desert -> lowland 0.2, mountain 0.2, lakes 0"]. New chunks only.
+	biomeWaterChance = []
+	#Terrain height (Y level) above which a lowland river runs as a closed tunnel under the ground
+	#instead of an open canyon. Higher = more open canyons, fewer tunnels. Only with normalRiverTunnels on.
+	# Default: 105.0
+	# Range: 60.0 ~ 2000.0
+	normalRiverCanyonHeight = 105.0
+	#Let lowland rivers run under high ground as closed tunnels (above normalRiverCanyonHeight).
+	#Off = no lowland tunnels at all: where the ground rises high over a lowland river it cuts an
+	#open gorge instead - steep rock walls stepping back in terraces as they rise, wider at the top
+	#than at the water, the river filling its floor. Mountain rivers end in the gorge.
+	#Off by default. New chunks only.
+	normalRiverTunnels = false
+	#Height of a lowland river tunnel's roof over the water at its middle, in blocks, give or take
+	#a few. Only with normalRiverTunnels on. New chunks only.
+	# Default: 16
+	# Range: 8 ~ 40
+	normalTunnelHeight = 16
+	#Width of a dry ledge along each side of the water in a lowland river tunnel, in blocks.
+	#0 = the water reaches the walls. Only with normalRiverTunnels on. New chunks only.
+	# Default: 0
+	# Range: 0 ~ 12
+	normalTunnelLedge = 0
+	#Rare single pillars of rock standing in a lowland river tunnel.
+	#Only with normalRiverTunnels on. New chunks only.
+	normalTunnelPillars = true
+	#Rock rising from the bed and hanging from the roof of a lowland river tunnel, as in a cave.
+	#Only with normalRiverTunnels on. New chunks only.
+	normalTunnelFormations = true
+	#How far inland a big lowland river's delta may begin, in blocks up the river from the coast.
+	#Its arms and creeks spread from there to the sea, so lower = deltas nearer the coast.
+	#0 = no deltas at all; under 90 counts as 90; 512 = as far as the river's size allows.
+	#New chunks only - best set before creating a world, or a delta may not line up with
+	#the terrain already generated.
+	# Default: 256
+	# Range: 0 ~ 512
+	deltaInlandReach = 256
+	#How wide the lowland rivers are: their water's width times this. 1.0 = default.
+	#WARNING: NEW WORLDS ONLY. A world keeps the width it was created with: worlds created
+	#before this option keep 1.0, and changing it later does nothing to an existing world.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	lowlandRiverWidth = 1.0
+	#How deep the lowland rivers are: their bed's depth under the water times this. 1.0 = default.
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	lowlandRiverDepth = 1.0
+	#How far the lowland rivers reach inland from the coast, and so how long they are, with
+	#their branches. NORMAL = as before (default). LONG = half as far again, VERY_LONG = twice
+	#as far, HUGE = as far as they go - for huge continents. Longer rivers take a little
+	#longer to plan. WARNING: NEW WORLDS ONLY, as lowlandRiverWidth: a world keeps the length
+	#it was created with.
+	#Allowed Values: NORMAL, LONG, VERY_LONG, HUGE
+	lowlandRiverLength = "LONG"
+	#How a lowland river is cut into higher ground.
+	#GORGE = steep banks, and a gorge's walls where the ground is high.
+	#VALLEY = a wide, smooth valley: a strip of flat ground at the water, slopes rising gently,
+	#the hills around cut back much further; where they are higher still, the slope goes on up
+	#steeper, as a gorge's wall.
+	#VALLEY_GORGE, GORGE_TUNNEL, VALLEY_GORGE_TUNNEL = each of these where lowlandRiverCutBy puts
+	#it, changing gradually along the river: a tunnel runs closed under the ground, as with
+	#normalRiverTunnels. VALLEY_GORGE is the default. GORGE_TUNNEL and VALLEY_GORGE_TUNNEL are
+	#experimental. Only with normalRiverTunnels off.
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth - and so are the five settings below.
+	#Allowed Values: GORGE, VALLEY, VALLEY_GORGE, GORGE_TUNNEL, VALLEY_GORGE_TUNNEL
+	lowlandRiverValley = "VALLEY_GORGE"
+	#For VALLEY_GORGE, GORGE_TUNNEL and VALLEY_GORGE_TUNNEL: what chooses the cut along a river.
+	#HEIGHT = how high the ground stands over the river: a valley where it is under
+	#lowlandValleyBelow, a tunnel where it is over lowlandTunnelAbove, a gorge between (default).
+	#BIOME = the land's biome along the river: a valley in lowlandValleyBiomes, a tunnel in
+	#lowlandTunnelBiomes, a gorge in every other.
+	#Allowed Values: HEIGHT, BIOME
+	lowlandRiverCutBy = "HEIGHT"
+	#With lowlandRiverCutBy HEIGHT: a valley where the ground over the river stands under this Y,
+	#a gorge (or a tunnel) where it is higher.
+	# Default: 100.0
+	# Range: 64.0 ~ 2000.0
+	lowlandValleyBelow = 100.0
+	#With lowlandRiverCutBy HEIGHT: a tunnel where the ground over the river stands over this Y.
+	# Default: 150.0
+	# Range: 64.0 ~ 2000.0
+	lowlandTunnelAbove = 150.0
+	#With lowlandRiverCutBy BIOME: the biomes a lowland river runs through in a valley. A biome's
+	#id (minecraft:plains), a tag after # (#minecraft:is_forest), or an id ending in * for
+	#every biome it begins (terralith:*). A biome in both lists is a valley.
+	lowlandValleyBiomes = ["#minecraft:is_forest", "#minecraft:is_taiga", "#minecraft:is_savanna", "#minecraft:is_jungle", "minecraft:plains", "minecraft:sunflower_plains", "minecraft:snowy_plains", "minecraft:meadow", "minecraft:cherry_grove", "minecraft:swamp", "minecraft:mangrove_swamp"]
+	#With lowlandRiverCutBy BIOME: the biomes a lowland river runs through in a tunnel, as
+	#lowlandValleyBiomes.
+	lowlandTunnelBiomes = ["minecraft:jagged_peaks", "minecraft:frozen_peaks", "minecraft:stony_peaks", "minecraft:snowy_slopes"]
+	#How often a lowland river divides for a stretch: its water runs in two or three arms round
+	#low islands, then comes together again. Mountain rivers never do. On open grassland it does
+	#more often, round gravel bars (with riverBeaches on).
+	#OFF = never. RARE = here and there. ENOUGH = on one stretch in five (default).
+	#NORMAL = on many a stretch. OFTEN = on more stretches than not. New chunks only.
+	#Allowed Values: OFF, RARE, ENOUGH, NORMAL, OFTEN
+	riverSplits = "ENOUGH"
+	#How often a fallen trunk lies over the water, of the wood of the trees around it: between a
+	#lowland river's islands (only with riverSplits on and normalRiverTunnels off), and across a
+	#narrow stretch of a mountain river from bank to bank. New chunks only.
+	#Allowed Values: OFF, RARE, NORMAL, OFTEN
+	riverFallenLogs = "NORMAL"
+	#Oxbow lakes beside the lowland rivers: an old bend the river has cut off, a still crescent of
+	#water on the outside of a bend, a strip of land from the river, its reeds and lily pads.
+	#Only on low, flat land. New chunks only.
+	oxbowLakes = true
+	#Generate mountain rivers: rivers that follow the terrain's own drainage down from the mountains.
+	#Off = faster world generation.
+	enableWatersheds = true
+	#Density of mountain rivers. Mountain rivers follow the terrain's real drainage: a stream starts wherever enough terrain drains into one spot.
+	#Each step down roughly halves the streams: VERY_LOW = only the largest valleys carry a river, MEDIUM = half
+	#of the default, HIGH = default, INSANE = a dense network of small streams.
+	#Allowed Values: VERY_LOW, LOW, MEDIUM, HIGH, ULTRA, EXTREME, INSANE
+	mountainRiverDensity = "HIGH"
+	#How often there is a mountain river at all: a river with every stream running into it, down to
+	#the sea, a lowland river or a lake. Rarer = fewer rivers, the small ones on their own going
+	#first; a river that is laid keeps all its branches (mountainRiverDensity sets those).
+	#VERY_OFTEN = every one, as before. OFTEN = about four in five (default). SOMETIMES = about
+	#three in four. RARE = about two in three. VERY_RARE = only the rivers that always stay: one
+	#crossing into the next 1024-block planning area, one out of or into a lake, and one over
+	#ground well under the sea's level, which its water fills. New chunks only.
+	#Allowed Values: VERY_OFTEN, OFTEN, SOMETIMES, RARE, VERY_RARE
+	mountainRiverSystems = "OFTEN"
+	#The shortest mountain river laid, in blocks: a river with every stream running into it whose
+	#longest course, from its farthest head to the sea, a lowland river or a lake, is shorter than
+	#this is left out. A river that is laid keeps all its branches, short ones too.
+	#OFF = no limit (default). The same rivers always stay as with mountainRiverSystems: one
+	#crossing into the next 1024-block planning area, one out of or into a lake, and one over
+	#ground well under the sea's level. New chunks only.
+	#Allowed Values: OFF, BLOCKS_64, BLOCKS_128, BLOCKS_256, BLOCKS_512
+	mountainRiverMinLength = "OFF"
+	#How many mountain rivers there are in the middle of the land, far from the sea: fewer streams
+	#there, and a thinner river where they gather. The coasts and the land along a lowland river
+	#are not touched: as many streams run into it as ever. ALL = as everywhere (default). FEWER =
+	#about half the rain in the very middle, FEW = a quarter, VERY_FEW = a tenth, HARDLY_ANY = next
+	#to none: a river here and there. Made for terrain with huge continents. New chunks only.
+	#Allowed Values: ALL, FEWER, FEW, VERY_FEW, HARDLY_ANY
+	mountainRiversInland = "FEWER"
+	#How wide the mountain rivers are: their channel's width times this. 1.0 = default.
+	#WARNING: NEW WORLDS ONLY. A world keeps the width it was created with: worlds created
+	#before this option keep 1.0, and changing it later does nothing to an existing world.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	mountainRiverWidth = 1.0
+	#How deep the mountain rivers are: their bed's depth under the water times this. 1.0 = default.
+	#WARNING: NEW WORLDS ONLY, as mountainRiverWidth.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	mountainRiverDepth = 1.0
+	#How far a mountain river may be carried on to find its way out - a lowland river, the sea,
+	#or another river going there - before it ends in a lake. Mountain rivers are planned in
+	#areas of 1024 x 1024 blocks; a river that runs out of its area into one that has no river
+	#there used to end in a lake with no outlet. With a reach, the next area takes it in and
+	#leads it on.
+	#OFF         = such rivers end in a lake, as before (default). Fastest.
+	#HALF_TILE   = carried on where water to join lies within 512 blocks of the edge.
+	#ONE_TILE    = carried on through the whole next area, 1024 blocks.
+	#TWO_TILES / THREE_TILES = through two or three areas, for huge worlds with land far from
+	#              the sea. Every step makes new chunks slower to generate: about a fifth
+	#              more for one area, twice as long for two or three.
+	#New chunks only.
+	#Allowed Values: OFF, HALF_TILE, ONE_TILE, TWO_TILES, THREE_TILES
+	mountainRiverReach = "OFF"
+	#Let mountain rivers go underground. A river coming down a slope may go into the hillside,
+	#run through the rock and come out further down; see the mountainTunnel options. Where one
+	#meets a lowland river (or the sea) far below the surface it descends gradually and joins it
+	#through a tunnel, instead of dropping in down a vertical shaft from the surface; and any
+	#stretch running deep under the ground gets a roof rather than an open canyon. A lowland river
+	#running as a tunnel under a mountain drains the mountain streams into itself; they reach it
+	#underground. Off = the old sheer drop, and mountain rivers ignore lowland tunnels.
+	#New chunks only.
+	mountainRiverTunnels = false
+	#How often a mountain river goes into a hillside, on slopes with room for a tunnel.
+	#OFTEN = wherever the ground has room for one. Only with mountainRiverTunnels on. New chunks only.
+	#Allowed Values: RARE, NORMAL, OFTEN
+	mountainTunnelFrequency = "NORMAL"
+	#Longest a mountain river runs level through the rock, in blocks, before its way in.
+	#The tunnel ends sooner where the ground lets it. Only with mountainRiverTunnels on. New chunks only.
+	# Default: 256
+	# Range: 64 ~ 640
+	mountainTunnelLength = 256
+	#How far under its old level a mountain river goes in a tunnel, in blocks. Deeper = more rock
+	#over it and longer tunnels, on steeper ground. Only with mountainRiverTunnels on. New chunks only.
+	# Default: 32
+	# Range: 16 ~ 64
+	mountainTunnelDepth = 32
+	#Height of a mountain river tunnel's roof over the water, in blocks. A wide river's tunnel
+	#is taller than this. Only with mountainRiverTunnels on. New chunks only.
+	# Default: 8
+	# Range: 5 ~ 24
+	mountainTunnelHeight = 8
+	#Width of the dry ledge along each side of the water in a mountain river tunnel, in blocks.
+	#Only with mountainRiverTunnels on. New chunks only.
+	# Default: 3
+	# Range: 1 ~ 8
+	mountainTunnelLedge = 3
+	#How often a steep mountain stream breaks into a flat pool and a vertical waterfall.
+	#Wherever the ground itself breaks off there is a waterfall at every setting; the rest are
+	#cut into the stream's slope, never built up on it.
+	#CLIFFS = only where the ground breaks off; elsewhere a steep stream runs down as rapids.
+	#FEW    = a waterfall every 50-90 blocks of steep stream.
+	#NORMAL = every 20-40 blocks (default).
+	#MANY   = wherever the slope has room for one, every few blocks on a steep stream.
+	#New chunks only.
+	#Allowed Values: CLIFFS, FEW, NORMAL, MANY
+	mountainRiverWaterfalls = "NORMAL"
+	#Now and then a hollow in the rock behind a tall waterfall: a ledge over the pool below it,
+	#reached through the falling water. New chunks only.
+	waterfallCaves = true
+	#How often a wide mountain river runs round a low island for a stretch, where it runs level
+	#and no waterfall is near. Only rivers about ten blocks wide and wider.
+	#OFF = never. RARE = here and there. ENOUGH = now and then (default). NORMAL = often.
+	#OFTEN = wherever there is room. New chunks only.
+	#Allowed Values: OFF, RARE, ENOUGH, NORMAL, OFTEN
+	mountainRiverIslands = "ENOUGH"
+	#How mountain rivers freeze in cold land. Lakes, the sea and the lowland rivers in their
+	#frozen river biome freeze either way.
+	#OPEN = none of their running water freezes.
+	#CALM = their calm stretches freeze like still water; waterfalls and rapids stay open, so
+	#       the falling water does not run out over the ice (default).
+	#FULL = all of it, waterfalls and rapids too: their running water freezes and stops running.
+	#Allowed Values: OPEN, CALM, FULL
+	mountainRiverIce = "CALM"
+	#Give the middle of a mountain river the river biome (the frozen river biome in cold land).
+	#Banks, beds and plants stay those of the land round the river; it shows in the weather, the
+	#mobs, the colours and the F3 screen. Only with dynamic lowland rivers. New chunks only.
+	mountainRiverBiome = true
+	#Fill natural terrain depressions in the mountains with lakes, at whatever height the basin sits.
+	enableMountainLakes = true
+	#How many lakes the mountains get, against the default (HIGH): VERY_LOW about 1/8 of them,
+	#LOW about 1/3, MEDIUM about 2/3; ULTRA about 1.2x, EXTREME about 1.7x, INSANE about 2x, as
+	#ever smaller and rounder hollows hold one. New chunks only.
+	#Allowed Values: VERY_LOW, LOW, MEDIUM, HIGH, ULTRA, EXTREME, INSANE
+	lakeDensity = "HIGH"
+	#Give the lakes' water the river biome (the frozen river biome in cold land), as mountainRiverBiome
+	#gives it to the rivers: shores and plants stay those of the land round the lake; it shows in
+	#the weather, the mobs, the colours and the F3 screen. Only with dynamic lowland rivers.
+	#New chunks only.
+	lakeBiome = true
+	#List of biome IDs that will be treated like oceans by Dynamic Waters: no river flow and no river carving.
+	#Use the full biome resource location, e.g. minecraft:warm_ocean or mymod:dead_sea.
+	#Supports wildcard suffixes when the entry ends with '*', e.g. mymod:*
+	biomeBlacklist = []
+	#Rounded boulders in the lowland rivers, along their shallows, and very rarely a rock in a
+	#mountain stream's rapids. New chunks only.
+	riverBoulders = true
+	#Now and then a natural rock arch over a river running between high rock walls, of the
+	#walls' own rock, the river running free under it. New chunks only.
+	riverArches = false
+	#Fords in the lowland rivers: now and then the river runs shallow across, a block deep,
+	#with round boulders across it and room for a boat between them, and often a log sunk on
+	#the bed beside them. Off unless turned on. New chunks only.
+	riverFords = false
+	#A strip of shore along the lowland rivers and round their islands: a block or two of ground at
+	#the water's level, and the bed just under it, by the biome: podzol and coarse dirt with cobbles
+	#at the water in a wood, gravel and clay on grassland (the whole bed gravel), sand by the sea,
+	#red sand and terracotta in the badlands. The gently running stretches of the mountain rivers
+	#get the same on their banks. New chunks only.
+	riverBeaches = true
+	#On the bank's top behind a river's shore: grass, tall grass, ferns and flowers by the biome,
+	#in wooded land bushes of its trees' leaves; sugar cane at the water, small dripleaf in the
+	#shallows. Only with riverBeaches on. New chunks only.
+	riverbankPlants = true
+	#How thickly the riverbank plants grow: 1.0 = default, 0.5 = half as many, 2.0 = twice as
+	#many (as far as there is room). New chunks only.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	riverbankPlantDensity = 1.0
+	#Which plants grow on the bank's top behind a river's shore, by the land: each entry
+	#"<lands> -> <plant> <weight>, <plant> <weight>, ...", the first whose lands match the
+	#biome used. Lands: a biome's id (minecraft:plains), a tag after # (#minecraft:is_forest),
+	#an id ending in * (terralith:*), * for any, or a kind of land as the shores have it:
+	#@forest @grassland @lush @cold @dry @desert @badlands @beach. Plants: any plant block,
+	#another mod's too (a tall one is set in its two halves); the weights are shares of the
+	#plants. How many bank columns get one at all: riverbankPlantDensity. New chunks only.
+	riverbankPlantMixes = ["@desert @badlands -> minecraft:dead_bush 1", "@grassland -> minecraft:tall_grass 70, minecraft:oxeye_daisy 1.5, minecraft:cornflower 1.5, minecraft:azure_bluet 1, minecraft:dandelion 1, minecraft:poppy 0.7, minecraft:allium 0.7, minecraft:peony 0.4, minecraft:lilac 0.4, minecraft:short_grass 22.8", "@cold -> minecraft:tall_grass 55, minecraft:fern 10, minecraft:large_fern 4, minecraft:short_grass 31", "@lush -> minecraft:tall_grass 55, minecraft:fern 10, minecraft:large_fern 5, minecraft:blue_orchid 2, minecraft:short_grass 28", "@dry -> minecraft:tall_grass 60, minecraft:short_grass 40", "* -> minecraft:tall_grass 65, minecraft:fern 7, minecraft:large_fern 3, minecraft:dandelion 1, minecraft:poppy 1, minecraft:short_grass 23"]
+	#The leaves of the bushes on the bank's top in wooded land, by the land: each entry
+	#"<lands> -> <leaves>", lands as riverbankPlantMixes, the first that matches used.
+	#<leaves>: a leaves block (any mod's), "auto" = the leaves of the biome's own trees,
+	#found in what it grows - another mod's biomes and trees alike - or "none" = no bushes.
+	#New chunks only.
+	riverbankBushLeaves = ["minecraft:jungle minecraft:sparse_jungle -> minecraft:jungle_leaves", "* -> auto"]
+	#The bank's top also grows other mods' plants a biome grows - its grasses, ferns and
+	#flowers, found in what it grows - in the share the biome has them, besides the plants
+	#riverbankPlantMixes names: another mod's biomes, and vanilla ones that mod adds plants to.
+	#Without other mods, nothing changes. New chunks only.
+	riverbankOwnPlants = true
+	#How often a lowland river's shore breaks up for a stretch into tufts of grass and earth with
+	#puddles and runnels of the river's water between them, in temperate land. Only with
+	#riverBeaches on. OFF, RARE, NORMAL (default), OFTEN. New chunks only.
+	#Allowed Values: OFF, RARE, NORMAL, OFTEN
+	raggedShores = "NORMAL"
+	#The biomes where a lowland river's islands are gravel bars - low, flat and all gravel, no
+	#trees - and where it divides round them more often. Elsewhere its islands are of the land,
+	#trees and all. A biome's id (minecraft:plains), a tag after # (#minecraft:is_forest), or an id
+	#ending in * (terralith:*). Empty = no gravel bars. Only with riverBeaches on. New chunks only.
+	gravelBarBiomes = ["minecraft:plains"]
+	#Lay riverbank palettes on the ground rivers (lowland and mountain) and lakes cut: the bed
+	#sorted by the current - gravel and cobbles where the water runs hard, sand, clay and silt
+	#where it slackens - spots of shingle, sand, roots or mud along the shore, sand and gravel bars
+	#inside the bends; each laid in spots on one ground, by the biome. A lowland river keeps its
+	#river biome but takes the palette of the land it runs through. The palettes are JSON files in
+	#config/dynamicwaters/riverbanks/; edit them in game (Riverbank palettes) or see the README
+	#there. New chunks only.
+	riverbankPalettes = true
+	#Plants in and along the rivers (lowland and mountain) and lakes: kelp in the lakes, seagrass
+	#in the mountain rivers and lakes, lily pads and reeds along calm water, a few sea pickles in
+	#warm waters - by the biome, a list for the lowland rivers, one for the mountain rivers and one
+	#for the lakes. The sets are JSON files in config/dynamicwaters/water_plants/; edit them in game
+	#(Water plants) or see the README there. Off = none of them. New chunks only.
+	waterPlants = true
+
+#River ambience.
+[Sounds]
+	#The sounds of running water: a river's rush, a stream's babble, the splash of rapids and small
+	#falls, a waterfall's roar - each from the water nearest you, quieter the further away. Lakes
+	#and the sea are still and quiet. Played on the Ambient/Environment volume.
+	enableRiverSound = true
+	#How loud the sounds of running water are, in percent of the recordings' own loudness. Default 50.
+	# Default: 50
+	# Range: 0 ~ 200
+	riverSoundVolume = 50
+
+#The welcome message, and compatibility with other mods.
+[General]
+	#Show the welcome message when joining the world.
+	showWelcomeMessage = true
+	#With a terrain mod installed that has a preset of its own (Tectonic, Lithosphere, Still Life): ask
+	#once, on the main menu, whether to use it. The presets are in the config screen at any time.
+	presetQuestion = true
+	#The terrain mods already asked about (presetQuestion). Empty it to be asked again.
+	presetsAsked = ["tectonic"]
+	#Automatically disable underground rivers from the Tectonic mod to improve performance and compatibility with Dynamic Waters.
+	disableTectonicUndergroundRivers = true
+	#With Distant Horizons: the rivers and lakes in its far land too. Its far land is drawn roughly
+	#from the terrain alone, without generating chunks, and had none of them; on, they are laid
+	#into it, a river a line however far off. Distant Horizons takes a little longer over the
+	#far land, the rivers' plan being worked out there as well.
+	distantHorizonsRivers = true

@@ -1,0 +1,58 @@
+# Player factions.
+[Factions]
+	# Use the built-in factions. Not used when Holdfast provides the factions.
+	# Default: true
+	EnableFactionSystem = true
+	# Players must be in a faction to place a Town Hall. Existing colonies and ops are not affected.
+	# Default: true
+	RequireFactionForTownHall = true
+	# Most players in one faction.
+	# Default: 15
+	# Range: 2 ~ 100
+	MaxFactionMembers = 15
+	# Most allies a faction can have. Allies cannot war on or raid each other.
+	# Default: 1
+	# Range: 0 ~ 20
+	FactionAllianceLimit = 1
+	# Days a leader can be offline before leadership passes to the most senior officer who has been
+	# online, or else to the member online most recently. The old leader stays on as an officer. Days the
+	# server was off do not count. 0 turns it off.
+	# Default: 7
+	# Range: 0 ~ 365
+	FactionLeaderInactiveDays = 7
+	# Days a member can be offline before they are removed from their faction. Their colonies leave with
+	# them. If every member is away this long, the faction is disbanded. Players in a war or raid are
+	# removed when it ends. Days the server was off do not count. 0 turns it off.
+	# Default: 7
+	# Range: 0 ~ 365
+	FactionMemberInactiveDays = 7
+
+# A shared pool that faction members pay tax into.
+["Faction Tax Pool"]
+	# Members' colonies pay a share of their tax into the faction pool. The leader sets the share.
+	# Default: true
+	EnableSharedTaxPool = true
+	# Share of tax paid into the pool when a faction is created, in percent. 0 takes nothing until the
+	# leader sets it.
+	# Default: 0
+	# Range: 0 ~ 100
+	DefaultPoolContributionPercent = 0
+	# Most the pool can hold.
+	# Default: 100000
+	# Range: > 1000
+	MaxPoolBalance = 100000
+
+# Town Hall ranks set from each owner's faction.
+["Faction Ranks"]
+	# Members of the owner's faction become Officers, allied factions Friendly, and anyone else loses
+	# Officer or Friendly. Rank changes in the Town Hall are refused. Works with the built-in factions and
+	# Holdfast.
+	# Default: true
+	Enabled = true
+	# Ticks between rank updates. 20 ticks is 1 second.
+	# Default: 1200
+	# Range: 20 ~ 72000
+	SyncIntervalTicks = 1200
+	# Players of enemy factions get the Hostile rank, so guards attack them.
+	# Default: true
+	HostileToEnemies = true

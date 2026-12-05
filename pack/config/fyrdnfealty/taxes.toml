@@ -1,0 +1,647 @@
+# How colonies earn tax.
+[Taxes]
+	# Minutes between tax cycles.
+	# Default: 60
+	# Range: 1 ~ 1440
+	TaxIntervalMinutes = 60
+	# Most tax a colony can store. A full colony stops earning.
+	# Default: 10000
+	# Range: > 1
+	MaxTaxRevenue = 10000
+	# Least a colony earns after every penalty, as a share of its normal tax. 0.3 means 30%.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	MinTaxGenerationPercent = 0.3
+	# A colony stops earning when no owner or officer has visited it for ColonyInactivityHoursThreshold.
+	# Default: true
+	EnableColonyInactivityTaxPause = true
+	# Hours without a visit from an owner or officer before a colony stops earning.
+	# Default: 168
+	# Range: 1 ~ 8760
+	ColonyInactivityHoursThreshold = 168
+
+# Happy colonies earn more tax and unhappy ones less.
+[Happiness]
+	# Citizen happiness changes how much tax a colony earns.
+	# Default: true
+	EnableHappinessTaxModifier = true
+	# Tax multiplier for the unhappiest colony.
+	# Default: 0.5
+	# Range: 0.1 ~ 1.0
+	HappinessTaxMultiplierMin = 0.5
+	# Tax multiplier for the happiest colony.
+	# Default: 1.5
+	# Range: 1.0 ~ 2.0
+	HappinessTaxMultiplierMax = 1.5
+
+# Extra tax for colonies with guard towers.
+["Guard Tower Bonus"]
+	# Guard towers a colony needs before the bonus starts.
+	# Default: 1
+	# Range: 1 ~ 100
+	RequiredGuardTowersForBoost = 1
+	# Extra tax for each guard tower from the minimum on. 0.08 means 8% per tower, up to 80%.
+	# Default: 0.08
+	# Range: 0.0 ~ 2.0
+	GuardTowerTaxBoostPercentage = 0.08
+
+# What happens when a colony owes more than it has.
+[Debt]
+	# Most debt a colony can build up. 0 means no limit.
+	# Default: 2000
+	# Range: > 0
+	DebtLimit = 2000
+	# When a colony in debt is raided, the raider gets this much for each guard killed and it is added to
+	# the colony's debt. Only used when DebtLimit is above 0.
+	# Default: 200
+	# Range: 1 ~ 10000
+	TaxStealPerGuard = 200
+	# Tax cycles in a row in debt before bandits and guard desertion hit the colony. 0 turns it off.
+	# Default: 3
+	# Range: 0 ~ 100
+	DebtEventCycles = 3
+	# Tax cycles in a row at DebtLimit before the colony is abandoned. 0 turns it off.
+	# Default: 10
+	# Range: 0 ~ 200
+	DebtAbandonmentCycles = 10
+	# A colony at DebtLimit cannot declare war.
+	# Default: true
+	DebtBlocksWar = true
+	# A colony at DebtLimit cannot send spies.
+	# Default: true
+	DebtBlocksSpy = true
+	# Happiness multiplier for citizens of a colony in debt. Below 1 makes them unhappier, 1 or more does
+	# nothing.
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	DebtHappinessFactor = 0.6
+
+# Policies a colony picks to trade tax against happiness.
+["Tax Policies"]
+	# Colonies can pick a tax policy.
+	# Default: true
+	EnableTaxPolicies = true
+	# Tax change under the Low policy. -0.25 means 25% less.
+	# Default: -0.25
+	# Range: -1.0 ~ 0.0
+	LowPolicyRevenueModifier = -0.25
+	# Happiness change under the Low policy, on the 0 to 10 happiness scale.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	LowPolicyHappinessModifier = 0.2
+	# Tax change under the High policy. 0.25 means 25% more.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	HighPolicyRevenueModifier = 0.25
+	# Happiness change under the High policy, on the 0 to 10 happiness scale.
+	# Default: -0.15
+	# Range: -1.0 ~ 0.0
+	HighPolicyHappinessModifier = -0.15
+	# Tax change under the War Economy policy. 0.5 means 50% more.
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	WarPolicyRevenueModifier = 0.5
+	# Happiness change under the War Economy policy, on the 0 to 10 happiness scale.
+	# Default: -0.25
+	# Range: -1.0 ~ 0.0
+	WarPolicyHappinessModifier = -0.25
+
+# Tax each building earns every tax cycle: the base tax, plus the extra tax times the building's
+# level. Keys are building ids.
+["Building Taxes"]
+	# Alchemist, base tax.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	alchemist = 12.0
+	# Alchemist, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	alchemistUpgrade = 5.0
+	# Concrete Mixer, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	concretemixer = 10.0
+	# Concrete Mixer, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	concretemixerUpgrade = 4.0
+	# Fletcher, base tax.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	fletcher = 9.0
+	# Fletcher, extra tax per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	fletcherUpgrade = 3.0
+	# Lumberjack, base tax.
+	# Default: 11.0
+	# Range: 0.0 ~ 10000.0
+	lumberjack = 11.0
+	# Lumberjack, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	lumberjackUpgrade = 5.0
+	# Rabbit Hutch, base tax.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	rabbithutch = 8.0
+	# Rabbit Hutch, extra tax per level.
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	rabbithutchUpgrade = 2.0
+	# Shepherd, base tax.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	shepherd = 9.0
+	# Shepherd, extra tax per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	shepherdUpgrade = 3.0
+	# Smeltery, base tax.
+	# Default: 15.0
+	# Range: 0.0 ~ 10000.0
+	smeltery = 15.0
+	# Smeltery, extra tax per level.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	smelteryUpgrade = 6.0
+	# Swine Herder, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	swineherder = 10.0
+	# Swine Herder, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	swineherderUpgrade = 4.0
+	# Town Hall, base tax.
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	townhall = 20.0
+	# Town Hall, extra tax per level.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	townhallUpgrade = 8.0
+	# Warehouse Deliveryman, base tax.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	warehousedeliveryman = 12.0
+	# Warehouse Deliveryman, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	warehousedeliverymanUpgrade = 5.0
+	# Bakery, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	bakery = 10.0
+	# Bakery, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	bakeryUpgrade = 4.0
+	# Blacksmith, base tax.
+	# Default: 18.0
+	# Range: 0.0 ~ 10000.0
+	blacksmith = 18.0
+	# Blacksmith, extra tax per level.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	blacksmithUpgrade = 8.0
+	# Builder, base tax.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	builder = 8.0
+	# Builder, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	builderUpgrade = 4.0
+	# Chicken Herder, base tax.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	chickenherder = 9.0
+	# Chicken Herder, extra tax per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	chickenherderUpgrade = 3.0
+	# Composter, base tax.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	composter = 6.0
+	# Composter, extra tax per level.
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	composterUpgrade = 2.0
+	# Cook, base tax.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	cook = 12.0
+	# Cook, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	cookUpgrade = 5.0
+	# Cowboy, base tax.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	cowboy = 9.0
+	# Cowboy, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	cowboyUpgrade = 4.0
+	# Crusher, base tax.
+	# Default: 13.0
+	# Range: 0.0 ~ 10000.0
+	crusher = 13.0
+	# Crusher, extra tax per level.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	crusherUpgrade = 6.0
+	# Deliveryman, base tax.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	deliveryman = 12.0
+	# Deliveryman, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	deliverymanUpgrade = 5.0
+	# Farmer, base tax.
+	# Default: 11.0
+	# Range: 0.0 ~ 10000.0
+	farmer = 11.0
+	# Farmer, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	farmerUpgrade = 5.0
+	# Fisherman, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	fisherman = 10.0
+	# Fisherman, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	fishermanUpgrade = 4.0
+	# Residence, base tax.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	home = 5.0
+	# Residence, extra tax per level.
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	homeUpgrade = 2.0
+	# Library, base tax.
+	# Default: 13.0
+	# Range: 0.0 ~ 10000.0
+	library = 13.0
+	# Library, extra tax per level.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	libraryUpgrade = 6.0
+	# University, base tax.
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	university = 20.0
+	# University, extra tax per level.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	universityUpgrade = 10.0
+	# Warehouse, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	warehouse = 10.0
+	# Warehouse, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	warehouseUpgrade = 4.0
+	# Tavern, base tax.
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	tavern = 14.0
+	# Tavern, extra tax per level.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	tavernUpgrade = 6.0
+	# Miner, base tax.
+	# Default: 11.0
+	# Range: 0.0 ~ 10000.0
+	miner = 11.0
+	# Miner, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	minerUpgrade = 5.0
+	# Sawmill, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	sawmill = 10.0
+	# Sawmill, extra tax per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	sawmillUpgrade = 3.0
+	# Stonemason, base tax.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	stonemason = 12.0
+	# Stonemason, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	stonemasonUpgrade = 4.0
+	# Florist, base tax.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	florist = 8.0
+	# Florist, extra tax per level.
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	floristUpgrade = 2.0
+	# Enchanter, base tax.
+	# Default: 15.0
+	# Range: 0.0 ~ 10000.0
+	enchanter = 15.0
+	# Enchanter, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	enchanterUpgrade = 5.0
+	# Hospital, base tax.
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	hospital = 20.0
+	# Hospital, extra tax per level.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	hospitalUpgrade = 8.0
+	# Glassblower, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	glassblower = 10.0
+	# Glassblower, extra tax per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	glassblowerUpgrade = 3.0
+	# Dyer, base tax.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	dyer = 9.0
+	# Dyer, extra tax per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	dyerUpgrade = 3.0
+	# Mechanic, base tax.
+	# Default: 11.0
+	# Range: 0.0 ~ 10000.0
+	mechanic = 11.0
+	# Mechanic, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	mechanicUpgrade = 4.0
+	# Plantation, base tax.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	plantation = 12.0
+	# Plantation, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	plantationUpgrade = 4.0
+	# Graveyard, base tax.
+	# Default: 7.0
+	# Range: 0.0 ~ 10000.0
+	graveyard = 7.0
+	# Graveyard, extra tax per level.
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	graveyardUpgrade = 2.0
+	# Beekeeper, base tax.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	beekeeper = 9.0
+	# Beekeeper, extra tax per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	beekeeperUpgrade = 3.0
+	# Nether Worker, base tax.
+	# Default: 15.0
+	# Range: 0.0 ~ 10000.0
+	netherworker = 15.0
+	# Nether Worker, extra tax per level.
+	# Default: 6.0
+	# Range: 0.0 ~ 10000.0
+	netherworkerUpgrade = 6.0
+	# Stone Smeltery, base tax.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	stonesmeltery = 12.0
+	# Stone Smeltery, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	stonesmelteryUpgrade = 5.0
+	# Sifter, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	sifter = 10.0
+	# Sifter, extra tax per level.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	sifterUpgrade = 4.0
+	# Postbox, base tax.
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	postbox = 8.0
+	# Postbox, extra tax per level.
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	postboxUpgrade = 2.0
+	# Stash, base tax.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	stash = 5.0
+	# Stash, extra tax per level.
+	# Default: 1.0
+	# Range: 0.0 ~ 10000.0
+	stashUpgrade = 1.0
+	# School, base tax.
+	# Default: 15.0
+	# Range: 0.0 ~ 10000.0
+	school = 15.0
+	# School, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	schoolUpgrade = 5.0
+	# Mystical Site, base tax.
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	mysticalsite = 20.0
+	# Mystical Site, extra tax per level.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	mysticalsiteUpgrade = 10.0
+	# Simple Quarry, base tax.
+	# Default: 15.0
+	# Range: 0.0 ~ 10000.0
+	simplequarry = 15.0
+	# Simple Quarry, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	simplequarryUpgrade = 5.0
+	# Medium Quarry, base tax.
+	# Default: 20.0
+	# Range: 0.0 ~ 10000.0
+	mediumquarry = 20.0
+	# Medium Quarry, extra tax per level.
+	# Default: 7.0
+	# Range: 0.0 ~ 10000.0
+	mediumquarryUpgrade = 7.0
+	# Large Quarry, base tax.
+	# Default: 25.0
+	# Range: 0.0 ~ 10000.0
+	largequarry = 25.0
+	# Large Quarry, extra tax per level.
+	# Default: 9.0
+	# Range: 0.0 ~ 10000.0
+	largequarryUpgrade = 9.0
+	# Kitchen, base tax.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	kitchen = 12.0
+	# Kitchen, extra tax per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	kitchenUpgrade = 5.0
+	# Gatehouse, base tax.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	gatehouse = 10.0
+	# Gatehouse, extra tax per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 10000.0
+	gatehouseUpgrade = 3.0
+
+# Upkeep each military building costs every tax cycle: the base cost, plus the extra cost times the
+# building's level.
+["Military Upkeep"]
+	# Barracks, base upkeep.
+	# Default: 15.0
+	# Range: 0.0 ~ 10000.0
+	barracksMaintenance = 15.0
+	# Barracks, extra upkeep per level.
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	barracksMaintenanceUpgrade = 5.0
+	# Guard Tower, base upkeep.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	guardtowerMaintenance = 10.0
+	# Guard Tower, extra upkeep per level.
+	# Default: 3.0
+	# Range: 0.0 ~ 1000.0
+	guardtowerMaintenanceUpgrade = 3.0
+	# Barracks Tower, base upkeep.
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	barrackstowerMaintenance = 14.0
+	# Barracks Tower, extra upkeep per level.
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	barrackstowerMaintenanceUpgrade = 6.0
+	# Archery, base upkeep.
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	archeryMaintenance = 12.0
+	# Archery, extra upkeep per level.
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	archeryMaintenanceUpgrade = 6.0
+	# Combat Academy, base upkeep.
+	# Default: 14.0
+	# Range: 0.0 ~ 10000.0
+	combatacademyMaintenance = 14.0
+	# Combat Academy, extra upkeep per level.
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	combatacademyMaintenanceUpgrade = 6.0
+
+# Upgrades a colony buys with its stored tax.
+["Colony Upgrades"]
+	# Colonies can buy upgrades with stored tax.
+	# Default: true
+	EnableColonyUpgrades = true
+	# Highest level of each upgrade.
+	# Default: 5
+	# Range: 1 ~ 20
+	UpgradeMaxLevel = 5
+	# Cost multiplier for each further level. 1.5 means each level costs 50% more than the one before.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	UpgradeCostScalingFactor = 1.5
+
+# Stored tax each upgrade costs at its first level.
+["Upgrade Costs"]
+	# Militia, first level.
+	# Default: 50
+	# Range: 1 ~ 100000
+	UpgradeMilitiaCostBase = 50
+	# Raid Force, first level.
+	# Default: 125
+	# Range: 1 ~ 100000
+	UpgradeRaidForceCostBase = 125
+	# Defense, first level.
+	# Default: 100
+	# Range: 1 ~ 100000
+	UpgradeDefenseCostBase = 100
+	# Fortification, first level.
+	# Default: 75
+	# Range: > 1
+	UpgradeFortificationCostBase = 75
+	# Tax Efficiency, first level.
+	# Default: 150
+	# Range: > 1
+	UpgradeTaxEfficiencyCostBase = 150
+	# Spy Capacity, first level.
+	# Default: 100
+	# Range: 1 ~ 100000
+	UpgradeSpyCapacityCostBase = 100
+	# Spy Speed, first level.
+	# Default: 60
+	# Range: 1 ~ 100000
+	UpgradeSpySpeedCostBase = 60
+	# Spy Evasion, first level.
+	# Default: 100
+	# Range: 1 ~ 100000
+	UpgradeSpyEvasionCostBase = 100
+	# Counter Intelligence, first level.
+	# Default: 125
+	# Range: > 1
+	UpgradeCounterIntelCostBase = 125
+
+# What each upgrade level gives.
+["Upgrade Effects"]
+	# Militia: extra militia per level. 0.1 means 10% more.
+	# Default: 0.1
+	# Range: 0.01 ~ 1.0
+	UpgradeMilitiaMultiplierPerLevel = 0.1
+	# Raid Force: extra loot from raids per level. 0.1 means 10% more.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	UpgradeRaidForceMultiplierPerLevel = 0.1
+	# Defense: extra Resistance levels for guards per level.
+	# Default: 1
+	# Range: 1 ~ 5
+	UpgradeDefenseBonusPerLevel = 1
+	# Fortification: less raid and siege damage per level. 0.05 means 5% less, up to 75%.
+	# Default: 0.05
+	# Range: 0.0 ~ 0.5
+	UpgradeFortificationDamageReductionPerLevel = 0.05
+	# Tax Efficiency: extra tax per level. 0.05 means 5% more.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	UpgradeTaxEfficiencyPercentPerLevel = 0.05
+	# Spy Capacity: extra spies at once per level.
+	# Default: 1
+	# Range: 1 ~ 10
+	UpgradeSpyCapacityPerLevel = 1
+	# Spy Speed: faster spy travel per level. 0.2 means 20% faster.
+	# Default: 0.2
+	# Range: 0.01 ~ 1.0
+	UpgradeSpySpeedMultiplierPerLevel = 0.2
+	# Spy Evasion: lower chance a spy is caught per level. 0.05 means 5% less.
+	# Default: 0.05
+	# Range: 0.01 ~ 0.5
+	UpgradeDetectionReductionPerLevel = 0.05
+	# Counter Intelligence: chance per level to catch an arriving spy. 0.1 means 10%, up to 90%.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	UpgradeCounterIntelDetectChancePerLevel = 0.1
